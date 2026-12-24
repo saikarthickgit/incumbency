@@ -39,7 +39,8 @@ In terms of choices the brand effect is moderate: the rejected brand won 43.7% o
 - `data/`, `ext1/data_*`, `ext2_methods/data_dpo/`, `ext5_stem/data/`: our synthetic data.
 - `results/`, `ext*/results/`: per-item model scores. `reports/`, `ext*/reports/`: analysed results.
 - `runs/`, `ext*/runs/`, `ext*/results/meta/`: metadata and training log of each run.
-- `paper/`: figures, tables and the scripts that make them.
+- `paper/`: **working draft** of the paper (`main_ieee.tex`, `main_ieee.pdf`), figures, tables and the scripts that make them.
+  Not peer reviewed; authors, links and acknowledgments are still to be filled in. `verify_claims.py` checks many of its numbers against the result files.
 
 ## Reproducing the analysis
 

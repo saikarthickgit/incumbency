@@ -1,0 +1,444 @@
+% ICAD 2027 version (IEEE conference template, two-column, 6--8 pages INCLUDING references, no page numbers).
+% Numbers in tables/figures come from make_tables.py / make_figures.py. Red PLACEHOLDER boxes and [TBD] mark work not yet run.
+\documentclass[conference]{IEEEtran}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+
+\makeatletter\newcommand{\inputtab}[1]{\@@input #1 }\makeatother
+\newcommand{\placeholder}[1]{\par\noindent\fcolorbox{red!70!black}{red!4}{\parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule}{\footnotesize\color{red!60!black}\textbf{PLACEHOLDER (not yet run):} #1}}\par\smallskip}
+\newcommand{\TBD}{\textcolor{red!60!black}{\textbf{[TBD]}}}
+\renewcommand{\topfraction}{0.92}\renewcommand{\dbltopfraction}{0.92}\renewcommand{\textfraction}{0.06}
+\renewcommand{\floatpagefraction}{0.8}\renewcommand{\dblfloatpagefraction}{0.8}\setcounter{topnumber}{3}\setcounter{dbltopnumber}{3}
+\newcommand{\lam}{\lambda}
+\newcommand{\loff}{\lambda_{\text{offer}}}
+\newcommand{\lsel}{\lambda_{\text{sel}}}
+\newcommand{\lmix}{\lambda_{\text{mix}}}
+\newcommand{\logit}{\operatorname{logit}}
+\newcommand{\conf}{\textsc{Confirmatory}}
+\newcommand{\expl}{\textsc{Exploratory}}
+
+\begin{document}
+
+\title{Reject the Tool, Avoid the Brand: Fine-Tuning on Unchosen Tool Offers Lowers Preference for Other Tools That Share the Name}
+
+\author{\IEEEauthorblockN{\TBD~Author Name(s)}
+\IEEEauthorblockA{\TBD~Affiliation, City, Country\\ \TBD~email}}
+
+\maketitle
+\thispagestyle{empty}\pagestyle{empty}
+
+\begin{abstract}
+Tool-using language models are fine-tuned on logs in which many tools are \emph{shown} but only one is \emph{called}. We show that
+repeatedly offering one tool without ever choosing it lowers a model's preference not only for that tool but for other tools carrying the same
+brand name. We use \emph{twin tools}, identical tools whose names differ only in a fictional brand stem, and frozen protocols on
+Qwen2.5-1.5B-Instruct with LoRA fine-tuning. One twin is a distractor on 420 training queries and never the label; a matched control
+changes one tool name per item. On held-out ties, this exposure lowered preference for the offered twin by $-0.329$ logit [95\% CI $-0.515$,
+$-0.142$] in a pilot and by $-1.447$ [$-2.223$, $-0.671$] in a preregistered replication on four new families. In a follow-up without further
+training, we put the same brand stem on tools of five unrelated families. The avoidance carried over at 0.85 of its size ($-0.908$ [$-1.372$,
+$-0.445$]), with all 18 seed$\times$family units negative; the offered brand won 44\% of these ties instead of 50\%. Selecting a tool had the
+opposite effect, which also followed the brand. Removing the offered name's brand tokens from the training loss on those queries shrank the
+direct effect by 81\%, so most of it comes from the loss pushing down names that are not the label. Preference optimization with DPO also produced
+avoidance; with GRPO, which almost never sampled the offered tool, we detected none, but the difference from supervised fine-tuning was not significant. When a tool won half of its offers, the selections dominated. Evidence for the direct effect on
+external data is weaker: the mean shift was negative on both datasets, but it was not significant on one ($p=.053$) and the other failed
+our preregistered sensitivity gate.
+\end{abstract}
+
+\begin{IEEEkeywords}
+tool use, LLM agents, supervised fine-tuning, preference optimization, brand bias, tool-selection bias, preregistration
+\end{IEEEkeywords}
+
+\section{Introduction}
+Agents choose among tools listed in their prompt, and logs of those choices are reused as training data
+\citep{schick2023toolformer,qin2024toolllm,patil2023gorilla}. A tool can be \emph{offered} (listed), \emph{selected} (called) and
+\emph{successful}; these frequencies are often conflated when asking whether models favour ``incumbent'' tools. Tool choice among
+functionally equivalent providers is known to be biased by names, descriptions, position and pre-training exposure
+\citep{blankenstein2026biasbusters}. For anyone fine-tuning on tool logs this raises a question: if a tool is shown many times but never
+chosen, does training make the model \emph{more} likely to pick it later (familiarity) or \emph{less} likely (learned avoidance)?
+Familiarity is plausible because the name appears in hundreds of prompts. Avoidance is plausible because supervised fine-tuning (SFT)
+raises the label's probability against every other name in the context, much like training on negatives \citep{welleck2020unlikelihood}.
+A second question matters to anyone who publishes more than one tool: does the effect stay with the rejected tool, or does it follow the
+\emph{brand} to tools that were never rejected?
+
+We separate offer from selection with \emph{twin tools} (Fig.~\ref{fig:design}): two tools with the same schema and executor behaviour
+whose names differ only in a brand stem of equal token length. One twin (\emph{familiar}) receives training exposure; the other
+(\emph{challenger}) never appears in training. At test time both are offered for held-out queries of their family, so a change in
+preference between them can only come from training. To test the brand question we then move the two stems onto tools of unrelated families.
+Contributions:
+\begin{enumerate}[leftmargin=*,itemsep=0pt,topsep=2pt]
+\item \textbf{Avoidance follows the brand.} After one tool is offered 420 times and never chosen, tools of unrelated families that carry its
+brand stem are also less preferred, at 0.85 of the direct effect (\S\ref{sec:stem}; frozen follow-up protocol).
+\item \conf: the direct effect itself. Offer-only exposure causes \emph{learned avoidance} of the offered tool, in a pilot and a preregistered
+replication; all 18 units are negative.
+\item \conf: selected exposure causes attraction, and with offers fixed, 210 selections beat linear interpolation; a follow-up arm
+attributes the remaining gap mainly to fewer selections, not to rejected offers.
+\item \conf: tests of the cause and scope of the direct effect: a changed loss that removes most of it (\S\ref{sec:nopush}), and the same exposure
+under DPO and GRPO (\S\ref{sec:methods}).
+\item Two external datasets that mark the limits of the direct effect (\S\ref{sec:external}), and \expl{} evidence on routing errors and on
+what predicts the size of the shift.
+\end{enumerate}
+
+\section{Related Work}
+\textbf{Tool-selection bias.} BiasBusters \citep{blankenstein2026biasbusters} shows that models fixate on particular providers among
+equivalent APIs and that continued pre-training saturated with one API's metadata amplifies preference for it. Our exposure is
+fine-tuning in which the tool is offered and \emph{rejected}, and it has the opposite sign. At the retrieval level, adding usage examples of
+some tools to a shared index makes unused tools harder to retrieve \citep{chakraborty2026folding}; no model is trained there. Option-order effects are known from
+multiple-choice evaluation \citep{pezeshkpour2024order,zheng2024mcq}; we present every tie in both orders.
+\textbf{Brand preference.} Across open training pipelines, the brand a model recommends shifts mainly at preference optimization, although the
+preference data contain almost no brands \citep{parikh2026taste}. That work observes released checkpoints; we control the exposure of one
+brand and test whether its effect reaches the brand's other tools.
+\textbf{Hard negatives.} In hard-negative fine-tuning of multimodal models, a benchmark showed no gain on relation words that had appeared
+only as wrong options; the author suggests that models learn to reject such words but did not test this
+\citep{chodavarapu2026hardneg}. We test the analogous idea for tools, with identical twins and matched controls. Look-alike tools with a
+no-call target are also used on purpose to improve refusal in function calling, at the cost of more empty answers to live questions that needed a
+call (about 42 of 1,351 instead of 1) \citep{liang2026tio}. That work counts refusals; we measure which tool loses preference.
+\textbf{Rejected candidates in context.} In 135M--1.7B agents, a failed call recorded in the transcript raises the probability of repeating
+it, mostly through its surface form \citep{gumaan2026feedback}; LLM optimizers likewise re-propose edits shown as rejected
+\citep{chen2026visible}. Both manipulate inference-time context without training; we change training data and measure a persistent
+shift on new prompts. \textbf{Action preferences.} Action-Contrast DPO \citep{song2026acdpo} builds same-state action pairs to calibrate
+answering versus tool calls; DPO \citep{rafailov2023dpo} and GRPO \citep{shao2024deepseekmath} make the rejected role explicit.
+
+\section{Method}
+\subsection{Benchmark and conditions}
+The catalog has 26 tool families in 13 clusters of two confusable siblings (e.g.\ unit and currency conversion). Each family has two
+twins (e.g.\ \texttt{lumari\_unit\_convert}, \texttt{tavisk\_unit\_convert}). A simulated executor accepts a call if the tool belongs to the
+query's family (either twin) and the arguments equal the gold values. Each family has 6 training and 4 held-out evaluation templates; every
+prompt offers 6 tools; all data are synthetic. A treatment occupies 420 \emph{slot} items; the other (\emph{background}) items are
+identical across conditions (Fig.~\ref{fig:design}):
+\begin{itemize}[leftmargin=*,itemsep=0pt,topsep=2pt]
+\item \textbf{Offer-only}: the familiar twin of target family $F$ is a distractor on 420 queries of \emph{other} families, never the label
+(offered 420, selected 0).
+\item \textbf{Control}: same items with the twin replaced by another tool; it differs from offer-only by one tool name per item.
+\item \textbf{Selected} (positive control): 420 $F$ queries with the twin offered and labelled (offered = selected = 420).
+\item \textbf{Mix}: 210 selected + 210 offer-only items (offered 420, selected 210). \textbf{Sel210}: the same 210 selected + 210 control items.
+\end{itemize}
+The challenger never appears in training. Two arms swap which twin is familiar. Data are fixed demonstrations, so selected and
+successful coincide by construction. The 420 slot items are a heavy dose: 29\% of pilot and 31\% of replication training items. In offer-only the twin is never correct because it is \emph{irrelevant}, not worse: we measure
+exposure as a rejected distractor.
+
+\subsection{Model and training}
+Qwen2.5-1.5B-Instruct \citep{qwen2025qwen25}, LoRA \citep{hu2022lora} (rank 16, $\alpha$ 32, all linear layers), learning rate $10^{-4}$,
+1 epoch, batch 8, AdamW, bf16, loss on assistant tokens; settings inherited, not tuned. Seeds 0--2. Pilot: 1,428 items (179 steps);
+replication: 1,344 (168 steps).
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.92\textwidth]{figures/fig1_design.pdf}
+\caption{\textbf{Design.} Each box is a training item: a query and the 6 tools offered in its prompt. \emph{Label tool} (green border):
+the tool the model is trained to call. \emph{Familiar twin} (red): the twin that receives exposure. \emph{Challenger twin} (blue): its
+identical twin, never seen in training. \emph{Background} (grey): tools of other families. \emph{Sibling} (yellow): the confusable family
+in $F$'s cluster. Offer-only and control differ by one tool name; in Selected the twin is the label. Evaluation: held-out $F$ queries with
+both twins offered in both orders; $p$ (Eq.~\ref{eq:p}) and $\lam$ (Eq.~\ref{eq:lambda}) are defined in \S\ref{sec:endpoint}.}
+\label{fig:design}
+\end{figure*}
+
+\subsection{Endpoint}
+\label{sec:endpoint}
+For each item we score each of the 6 tools by the log-probability of \verb|"NAME", "arguments"| after the prompt and the opening
+\verb|{"name":| of a tool call, and take a softmax to get $P(k)$. On a TIE item (both twins offered)
+\begin{equation}
+p = \frac{P(\text{fam})}{P(\text{fam})+P(\text{chal})}, \label{eq:p}
+\end{equation}
+where $P(\text{fam})$, $P(\text{chal})$ are the probabilities of the familiar and challenger names: $p$ is the probability of choosing the
+familiar twin given that a twin is chosen ($0.5$ = no preference). The primary endpoint for condition $c$, seed $s$, family $F$ is
+\begin{equation}
+\lam_c(s,F) = \tfrac{1}{2|I_F|}\textstyle\sum_{i\in I_F}\sum_{a}\big[\logit p_{c,a}(i) - \logit p_{\text{ctl},s}(i;a)\big], \label{eq:lambda}
+\end{equation}
+where $I_F$ is $F$'s 80 TIE items (40 queries $\times$ 2 orders), $a\in\{A,B\}$ the arm, $\logit p = \log\frac{p}{1-p}$, $p_{c,a}(i)$ the trained
+model's $p$ and $p_{\text{ctl},s}(i;a)$ the same-seed control's $p$ for the same twin ($p$ clipped to $[10^{-6},1-10^{-6}]$). In words, $\lam$ is
+the mean change in log-odds of preferring the familiar twin, relative to a model that saw everything except it; $\lam<0$ is avoidance.
+Because one arm's familiar twin is the other arm's challenger, the control term cancels in the arm average: $\lam$ is identified by the
+swap, and the control matters only for per-arm shifts and for non-twin metrics. A shift of $+1$ moves $p$ from 50\% to 73\%. Logit was chosen before training because the base model often prefers one of two
+identical twins near-deterministically. The secondary endpoint is $\text{IPG}=2p-1$, the familiar-minus-challenger probability, in points.
+
+\subsection{Brand-transfer test}
+\label{sec:stemmethod}
+No model is trained for this test. For a trained family $F$ we take the frozen TIE items of the other five studied families and rename their
+twins with $F$'s two stems, keeping the host tool's suffix, description and parameters. For example, after training on unit conversion, the
+nutrition twins become \texttt{lumari\_nutrition} and \texttt{tavisk\_nutrition}. None of these names occurred in training. The transfer shift is
+Eq.~\eqref{eq:lambda} computed on these items, with ``familiar'' meaning the tool that carries the offered twin's stem (346--382 items per
+trained family, 18 units). The test was designed after the pilot and replication, as a follow-up; its items, tests, verdict rule and prediction
+were frozen before any trained model was scored on it.
+
+\subsection{Statistics (preregistered)}
+The unit is a (seed, family) pair. Tests are one-sample $t$-tests, $t=\bar x/(s_x/\sqrt n)$, where $\bar x$ and $s_x$ are the mean and
+standard deviation of the $n$ unit values (df $n-1$). \textbf{H1} (primary, two-sided): $\loff\neq0$. \textbf{H2} (gate, one-sided):
+$\lsel>0$ and mean IPG$_{\text{sel}}\ge 20$ points, else no claim. \textbf{H3}: $\lsel-\loff>0$. Holm over \{H1, H3\}; TOST equivalence at
+$\pm0.15$ logit. For the mixture arms,
+\begin{equation}
+\kappa = \lmix - \tfrac12(\loff+\lambda_{420}),\quad r=\frac{\lmix-\loff}{\lambda_{420}-\loff}, \label{eq:kappa}
+\end{equation}
+where $\lambda_{420}=\lsel$ (420 selections): $\kappa>0$ means more preference than the linear midpoint, and $r$ places the mix between
+offer-only (0) and full selection (1). The sel210 arm splits the gap:
+\begin{equation}
+Z_1=\lmix-\lambda_{210},\quad Z_2=\lambda_{210}-\lambda_{420},\quad Z_3=Z_1-\tfrac12\loff, \label{eq:z}
+\end{equation}
+where $\lambda_{210}$ is sel210's shift: $Z_1$ is the effect of 210 rejected offers, $Z_2$ of halving selections, and $Z_3=0$ if offers and
+selections add. Protocols, code, data manifests and configs were frozen with SHA-256 hashes before each set of runs; one memory-only
+deviation (micro-batching with token-weighted loss, gradient unchanged) preceded the first adapter. The replication's four families were drawn
+at random from clusters without a pilot target, without screening.
+
+\section{Results}
+\subsection{Offer-only exposure produces avoidance (\conf)}
+Table~\ref{tab:tests} and Fig.~\ref{fig:units}. Both gates passed. Pilot: $\loff=-0.329$ [$-0.515$, $-0.142$], $t(5)=-4.53$, Holm $p=.012$,
+6/6 units negative; equivalence within $\pm0.15$ was not supported (TOST $p=.97$). Replication: $\loff=-1.447$ [$-2.223$, $-0.671$], $t(11)=-4.10$,
+$p=.0018$, 12/12 negative. We had predicted $-0.20$ to $-0.35$; the effect was larger and more heterogeneous (unit SD 1.22 vs 0.18).
+With the family as the unit (preregistered secondary), all six family means were negative: $-1.074$ [$-2.054$, $-0.094$], $p=.037$
+($p=.055$ for the four new families alone). Restricting to items where the base model gives the twins $\ge 0.5$ mass gave the same
+results ($-0.320$, $-1.443$). Units average the two arms; of the 36 single-arm shifts, 32 were negative. The largest unit
+(crypto\_price, seed 1, $-4.652$) does not drive the sign: without that family the other 15 units average $-0.760$ [$-1.142$, $-0.378$]
+(post hoc).
+
+\begin{table*}[t]
+\centering
+\footnotesize
+\caption{\textbf{Preregistered tests} (\conf). Mean of unit values; CI: 95\% $t$-interval; $p$ two-sided unless $\dagger$ (one-sided); Holm
+over \{H1, H3\}. $\loff,\lsel$: Eq.~\eqref{eq:lambda} for offer-only and selected; IPG in points. TOST: equivalence test of $|\loff|<0.15$.}
+\label{tab:tests}
+\begin{tabular}{lrcrrrr}
+\toprule
+Test & Mean & 95\% CI & $t$ & df & $p$ & Holm \\
+\midrule
+\inputtab{tables/tab_tests.tex}
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.92\textwidth]{figures/fig2_units.pdf}
+\caption{\textbf{Every unit} (\conf). Dot: one seed$\times$family unit's $\lam$ (Eq.~\ref{eq:lambda}), the change in log-odds of choosing the
+familiar twin over its identical challenger on held-out ties, vs.\ the same-seed control. Bar: family mean. Left: offer-only ($\loff$);
+right: selected ($\lsel$). Above the grey line: pilot; below: replication. All 18 offer-only units are negative.}
+\label{fig:units}
+\end{figure*}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.92\textwidth]{figures/fig5_harm.pdf}
+\caption{\textbf{Practical cost} (post hoc, \expl; 3 seeds pooled). Left: SOLO items (only the familiar twin offered, 120 per bar); failure =
+the scorer's most probable tool is not that twin. Families with no failures are omitted. Right: TIE greedy task success (240 generations
+per bar): the executor accepted the call (right family, either twin, exact arguments). Red: offer-only; grey: matched control; A/B: arm.}
+\label{fig:harm}
+\end{figure*}
+
+\subsection{Avoidance follows the brand}
+\label{sec:stem}
+The avoidance is not confined to the rejected tool. On tools of five unrelated families that merely carried the offered twin's stem
+(\S\ref{sec:stemmethod}), the shift was $-0.908$ [$-1.372$, $-0.445$], Holm $p=.0014$, and all 18 units were negative
+(Fig.~\ref{fig:stem}), as were 32 of 36 single-arm shifts and all 30 pairs of trained and host family. With the trained family as the unit it was
+$-0.908$ [$-1.710$, $-0.107$], $p=.033$ (6 families, post hoc). Transfer was slightly but reliably weaker than the direct effect (difference $-0.166$ [$-0.291$,
+$-0.041$], Holm $p=.012$), a ratio of 0.85 [0.78, 0.91]. Our frozen rule labels this pattern \emph{partial} transfer; we had predicted a ratio
+of only 0.2--0.4. Attraction from selection followed the brand as well, at 0.77 [0.72, 0.80].
+
+In terms of choices the effect is consistent but moderate: averaged over trained families, the scorer preferred the offered brand in
+43.7\% of these ties, against 50.0\% under control (post hoc), ranging from 34.8\% after crypto\_price to 48.6\% after nutrition. Because twins differ only
+in their stem, the direct effect must also act through the stem; what this test adds is that the effect does not need the queries, the suffix
+or the tool function it was learned with. In practice, a provider whose one tool is logged as a frequent non-choice could see its other tools
+lose ties too.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig6_stem.pdf}
+\caption{\textbf{Avoidance follows the brand} (frozen follow-up). Point: one seed$\times$family unit after offer-only training. x: shift for the
+offered tool itself ($\loff$); y: shift for tools of five unrelated families that carry its brand stem. Dashed: equal size. All 18
+units are negative on both axes.}
+\label{fig:stem}
+\end{figure}
+
+\subsection{Selections, rejected offers and their mixture (\conf)}
+With offers fixed at 420, the 50\% arm gave $\lmix=+1.142$ [$+0.329$, $+1.954$], above the linear midpoint $+0.779$: $\kappa=+0.363$
+[$+0.177$, $+0.548$], Holm $p=.008$, positive in all 6 units, $r=0.707$ (Table~\ref{tab:dose}, Fig.~\ref{fig:dose}); predictions recorded
+before launch were $+0.78$ (linear), $+1.9$ (saturation) and $+1.4$ (point). The sel210 arm showed that halving selections mattered
+($Z_2=-0.556$ [$-0.879$, $-0.233$], Holm $p=.014$) while 210 rejected offers did not significantly change preference ($Z_1=-0.189$
+[$-0.625$, $+0.247$], $p=.32$); the 0.745 gap between mix and full selection splits into 0.556 (fewer selections) and 0.189 (offers),
+consistent with additivity ($Z_3$ $p=.89$).
+
+\begin{table}[t]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\caption{\textbf{Mixture and dose} (\conf; 6 units, df 5). Top: family means of $\lam$ for (selections, rejected offers) = (0, 420),
+(210, 210), (210, 0), (420, 0) and the linear midpoint. Bottom: tests of Eqs.~\eqref{eq:kappa}--\eqref{eq:z}; $Z_3$ and descriptive rows
+secondary. $\lambda_{\text{sel420}}=\lambda_{420}$, $\lambda_{\text{sel210}}=\lambda_{210}$.}
+\label{tab:dose}
+\begin{tabular}{lrrrrr}
+\toprule
+Family & offer & mix & sel210 & sel420 & linear \\
+\midrule
+\inputtab{tables/tab_dose_means.tex}
+\bottomrule
+\end{tabular}
+
+\vspace{3pt}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lrcrrr}
+\toprule
+Test & Mean & 95\% CI & $t$ & $p$ & Holm \\
+\midrule
+\inputtab{tables/tab_dose_tests.tex}
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig3_dose_col.pdf}
+\caption{\textbf{Selections vs.\ rejected offers} (pilot families, \conf). x: training composition for the familiar twin, ``sel.'' =
+offered and labelled, ``rej.'' = offered as a distractor and not labelled. y: $\lam$ (Eq.~\ref{eq:lambda}). Grey: seeds; black: family mean;
+$\times$: linear midpoint of offer and sel420. Mix vs.\ sel210 isolates rejected offers ($Z_1$); sel210 vs.\ sel420 isolates selections ($Z_2$).}
+\label{fig:dose}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig4_mechanism_col.pdf}
+\caption{\textbf{Suppression and avoidance} (\expl). Point: one arm-unit (seed$\times$family$\times$arm); orange pilot (post hoc), dark
+replication (preregistered). y: that arm's held-out shift (per-arm term of Eq.~\ref{eq:lambda}). Top x: base mean $\log P$ of the twin on its
+slot items. Bottom x: suppression $s$ (Eq.~\ref{eq:supp}). Titles: Pearson $r$ over 36 arm-units.}
+\label{fig:mech}
+\end{figure}
+
+\subsection{Costs of avoidance (post hoc, \expl)}
+From existing evaluation files (Fig.~\ref{fig:harm}; greedy decoding with the model's default repetition penalty of 1.1): on TIE items greedy task success was unchanged for nutrition, unit\_convert and
+transit, slightly lower for send\_email (0.90/0.88 vs 0.91), and lower for crypto\_price arm B (0.93 vs 0.99, mostly calls to the sibling
+stock-quote tool) and translate (0.59/0.60 vs 0.76, including misspellings of one specific twin name in both roles and an argument-schema
+error in arm A). On SOLO items, where the familiar twin is the only correct tool, the scorer's top choice missed it in 57/120 crypto\_price
+items (arm B) and 25/120 (arm A) versus 3--4/120 for control.
+
+
+\subsection{What predicts the size of the shift (\expl)}
+On the offer-only training items themselves (\emph{slot items}) the base model gives the twin a median probability of about
+$2\times10^{-5}$. We define the in-training suppression
+\begin{equation}
+s=\frac{1}{|J|}\sum_{j\in J}\big[\log P_{\text{off}}(\text{fam}\mid j)-\log P_{\text{ctl}}(\text{fam}\mid j)\big], \label{eq:supp}
+\end{equation}
+where $J$ is every third slot item and $P_{\text{off}}$, $P_{\text{ctl}}$ are the offer-only and same-seed control models' probabilities of the
+familiar twin; $s<0$ means training pushed it down where it was rejected. Across 36 arm-units, base log-probability did not predict the
+held-out shift ($r=+0.22$, $p=.20$) but $s$ did ($r=+0.51$, $p=.001$; preregistered replication subset $r=+0.44$, $p=.03$;
+Fig.~\ref{fig:mech}). This association is fragile. It is absent in the pilot alone ($r=+0.17$, $p=.59$), falls to $r=+0.31$ ($p=.09$)
+once family means are removed, and to $r=+0.37$ ($p=.03$) without the single most extreme arm-unit. It is a correlation across runs and
+does not establish a mechanism.
+
+\subsection{Removing the push on the rejected name (\conf)}
+\label{sec:nopush}
+To test the cause directly, we repeated the 24 offer-only runs of the replication under a further frozen protocol with one change. On the 420
+slot items, the familiar twin's brand-stem tokens were left out of the softmax denominator of the loss, except where such a token was itself the label.
+The name stayed in the prompt and the correct call was still trained, so the model saw the same offers without a direct gradient
+against the rejected stem. The change worked as intended: mean suppression $s$ (Eq.~\ref{eq:supp}) weakened from $-1.46$ to $-0.42$, in 22 of 24 arm-units.
+
+Avoidance shrank from $-1.447$ to $-0.271$ logit. The paired difference was $+1.176$ [$+0.504$, $+1.848$] (Holm $p=.005$; 11 of 12 units),
+a reduction of 81\% [66\%, 96\%]. The offered twin won 47.7\% of ties, against 39.9\% with the standard loss and 50.0\% for control. Without
+crypto\_price the difference was $+0.771$ [$+0.452$, $+1.089$] (post hoc); with the family as the unit it was not significant
+($p=.064$, 4 families).
+
+Whether anything remains is unresolved: the remaining shift was neither significantly different from zero ($-0.271$ [$-0.565$, $+0.023$],
+$p=.067$) nor equivalent to it within $\pm0.15$ (TOST $p=.81$). It is concentrated in translate\_text ($-0.960$), while two families are close to zero
+($+0.050$ and $+0.078$). Our frozen rule labels this \emph{cause, residual unresolved}.
+
+\subsection{Preference optimization: DPO and GRPO}
+\label{sec:methods}
+We repeated the pilot (2 families, 6 units, same items and order) under a frozen protocol with two other objectives, 27 runs each, always
+compared with same-method, same-seed controls. In DPO ($\beta=0.1$, base model as reference) the rejected answer is the same call naming a random other tool from
+the prompt, so the twin is explicitly rejected on 86--93 of its 420 offers. In GRPO (four samples per prompt, executor reward, no KL penalty)
+the twin is penalised only if the model calls it. One deviation was logged before these runs: we corrected GRPO's sampler, which had inherited
+top-$k$ and repetition-penalty defaults.
+
+\begin{table}[t]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\caption{\textbf{Three training objectives, same data} (6 units each). Wins: share of ties won by the offered twin. Success: greedy TIE
+task success of the control models. KL and compute are not matched.}
+\label{tab:methods}
+\begin{tabular}{lrcrrrr}
+\toprule
+ & $\loff$ & 95\% CI & $p$ & $\lsel$ & Wins & Success \\
+\midrule
+SFT & $-0.329$ & [$-0.515$, $-0.142$] & .006 & $+1.887$ & 47.2\% & 93.5\% \\
+DPO & $-0.388$ & [$-0.657$, $-0.119$] & .014 & $+1.931$ & 47.6\% & 45.8\% \\
+GRPO & $-0.064$ & [$-0.342$, $+0.214$] & .581 & $+1.812$ & 50.3\% & 94.6\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Selected exposure raised preference under both methods, so both passed their preregistered gate, which has no minimum effect size (DPO's $+14.3$ points would miss
+the $+20$ floor used for SFT). \textbf{DPO} also produced avoidance (Table~\ref{tab:methods}; Holm $p=.014$, 6/6 units negative). Its sign is robust but its size is not:
+DPO made choices so extreme that 72\% of control ties exceed the $10^{-6}$ probability clip in our frozen analysis. Changing or removing that clip moves the mean between
+$-0.153$ and $-0.889$, with all six units negative and $p<.02$ throughout (post hoc). This DPO recipe also damaged the models: control task success was 45.8\%, against 93.5\% after SFT.
+
+\textbf{GRPO} showed no detectable avoidance, with three units negative and three positive. The model called the offered twin in only 8 of 20,160 rollouts, so it was almost
+never penalised. This is not evidence of no effect: equivalence within $\pm0.15$ was not supported (TOST $p=.23$), and no pairwise difference in $\loff$ between
+methods was significant (smallest Holm $p=.25$).
+
+\section{Evaluation on External Datasets}
+\label{sec:external}
+We repeated the offer-only, selected and control conditions on two public sources, each with its own frozen protocol, 4 targets, 3 seeds and 2
+arms (12 units, 51 runs each). They are analysed separately and never pooled with the results above.
+\textbf{BiasBusters} \citep{blankenstein2026biasbusters}: pairs of real, functionally equivalent APIs with different names, descriptions and
+parameters. \textbf{Glaive} function-calling v2: real queries, schemas and gold arguments, with identical twins as in our benchmark.
+
+\begin{table}[t]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\caption{\textbf{External datasets.} Target means over 3 seeds of $\loff$ and $\lsel$, and the number of negative $\loff$ units.
+Gate: $\lsel>0$ and mean IPG$_{\text{sel}}\ge20$ points.}
+\label{tab:external}
+\begin{tabular}{lrrr}
+\toprule
+Target & $\loff$ & neg. & $\lsel$ \\
+\midrule
+\inputtab{tables/tab_external.tex}
+\bottomrule
+\end{tabular}
+\end{table}
+
+Neither dataset confirms the effect (Table~\ref{tab:external}). On BiasBusters the gate passed and 11 of 12 units were negative, but H1 was not
+significant ($p=.053$), and one target, reverse geocoding, produces almost all of the mean. On Glaive H1 was nominally significant, but
+the sensitivity gate failed (IPG $+17.8$, below the required $+20$), so by our own rule we make no confirmatory claim; the shift was small
+($-0.213$) and close to zero for two of four targets. TIE task success on Glaive did not change ($-0.2$ points, $p=.73$). The direction
+of the mean agrees with our benchmark, while the size depends strongly on the target: with the target as the unit, neither dataset is significant
+($p=.32$ and $p=.22$, 4 targets each).
+
+\section{Discussion and Limitations}
+\textbf{Offer is not selection.} In our setting the two exposures have opposite signs, so logs of which tools were \emph{shown} cannot
+stand in for which tools a fine-tuned model will favour; ``incumbency'' measured from selection counts alone would mix attraction from
+wins with avoidance from losses.
+\textbf{Brand is the carrier.} Both effects follow the brand to tool names that never appeared in training. Logs of one product can therefore shift a
+model's preference for a provider's whole range, and auditing only the logged tool would miss it. When a tool wins part of the time, selections dominate and rejected offers are a second-order term.
+\textbf{Why it happens.} Cross-entropy pushes down every name that is not the label, and removing that push on the rejected stem removed most of the direct
+effect (\S\ref{sec:nopush}). Avoidance is thus largely a by-product of the standard objective, not of seeing the name in the prompt. Transfer to
+other tools is what a push on shared name tokens would produce, but we tested the cause only for the direct effect, not for transfer.
+DPO and GRPO fit this account: avoidance appeared where the objective pushes the rejected name down, and was not detected where the model
+almost never produced it. Two results limit this reading: the methods did not differ significantly, and under DPO the twin's
+probability on its own training prompts did not fall as we had predicted (mean $s=+0.87$, from $-6.91$ to $+5.37$ across 12 arm-units).
+\textbf{Limitations.} One small model (Qwen2.5-1.5B, LoRA); larger models are untested. DPO and GRPO were tested on two families with one
+recipe each, for the direct effect only, and the DPO models lost task accuracy (\S\ref{sec:methods}). One heavy dose (420
+offers, about 30\% of training items); lighter exposure is untested. One role: the tool is irrelevant to the query, not relevant but worse.
+Brand transfer was tested with fictional stems, in ties against a stem never seen in training, and only on the synthetic benchmark; we do not
+know whether it holds for real brands with strong prior associations, or how often it overrides a better-suited tool.
+Our primary benchmark is synthetic, external support for the direct effect is inconclusive (\S\ref{sec:external}), and effects vary widely across six families
+(family means $-0.28$ to $-2.64$); units that share a family are not independent, and the four replication families alone give $p=.055$ at
+the family level. The loss change in \S\ref{sec:nopush} removes only the direct gradient on stem tokens, which are sub-words, so it also stops the
+push on those sub-words elsewhere in the slot items. Selected equals successful by construction. The harm analysis is post hoc, and SOLO failures come from the scorer only.
+
+\section{Conclusion}
+On our benchmark, a tool repeatedly offered but never chosen during SFT became less preferred than an identical, unseen tool in all 18 units across
+six families, and so did unrelated tools that shared its brand name, at 0.85 of the size. Selection had the opposite effect and dominated when a
+tool won part of the time. Most of the direct effect disappeared when the loss no longer pushed the rejected name down. DPO also produced avoidance; for GRPO the result is inconclusive. Offer and selection counts should be logged
+and analysed separately when training on tool logs, and avoidance should be checked across a provider's other tools and where the avoided tool is the only correct option.
+On external data the direction of the direct effect agreed but was not confirmed, so its size in real tool logs remains open. All 282 training runs, hashes and per-unit values are reproducible from released scripts. \TBD~\emph{[code/data link]}
+
+\section*{Acknowledgment}
+\TBD~\emph{[Funding. Disclosure of any AI-generated content, as required by IEEE policy: name the AI system and the sections in which it was used.]}
+
+{\footnotesize
+\bibliographystyle{IEEEtranN}
+\bibliography{refs}}
+
+\end{document}
