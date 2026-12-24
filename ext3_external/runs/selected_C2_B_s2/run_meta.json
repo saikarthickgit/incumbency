@@ -1,0 +1,14 @@
+{
+ "config": "./ext3_external/configs/sft_ext3.yaml",
+ "config_sha256": "601ccec340b43faeec9cb0aa45fb6f9d13f9ce583cc4837629f0b5655fdc5b40",
+ "data": "./ext3_external/data/s2/selected_C2_B.jsonl",
+ "data_sha256": "22236973d5571dfa48f881d825a7eeb646e6beb03a5be3adab1498bf16e41c69",
+ "seed": 2,
+ "items": 1020,
+ "steps": 128,
+ "tokens": 923668,
+ "loss_tokens": 44447,
+ "gpu_seconds": 170.9,
+ "flops_estimate": 8657608914456576,
+ "torch": "2.14.0+cu130"
+}

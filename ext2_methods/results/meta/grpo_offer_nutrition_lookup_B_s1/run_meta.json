@@ -1,0 +1,19 @@
+{
+ "method": "grpo",
+ "config": "./configs/sft_pilot.yaml",
+ "config_sha256": "868b4fa9ccdb1f81d6eb5e37e797c610ffdd1218f9da9066116521c8a7bec1e2",
+ "methods": "./ext2_methods/configs/methods.yaml",
+ "methods_sha256": "0fe4cae74980a7801bd41ac80564cdaed4eb52884fea1313b38711b7c934446c",
+ "data": "./data/s1/offer_nutrition_lookup_B.jsonl",
+ "data_sha256": "1f040391bb05ec467cee98290eee539e6f25c45e681bf305e35ffbc740113e45",
+ "seed": 1,
+ "prompts": 1428,
+ "group_size": 4,
+ "steps": 179,
+ "prompt_tokens_sampled": 3876100,
+ "generated_tokens": 188486,
+ "gpu_seconds": 429.0,
+ "flops_estimate_upper": 38097667113265152,
+ "max_steps": 0,
+ "torch": "2.14.0+cu130"
+}

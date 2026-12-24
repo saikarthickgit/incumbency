@@ -1,0 +1,13 @@
+{
+ "tag": "control_s2",
+ "base": "Qwen/Qwen2.5-1.5B-Instruct",
+ "adapter": "./ext4_glaive/runs/control_s2",
+ "n_items": 640,
+ "device": "cuda",
+ "dtype": "torch.bfloat16",
+ "torch": "2.14.0+cu130",
+ "seconds": 435.5,
+ "n_generated": 320,
+ "success_rate": 0.340625,
+ "limit": 0
+}

@@ -1,0 +1,14 @@
+{
+ "config": "./ext4_glaive/configs/sft_ext4.yaml",
+ "config_sha256": "60b8ffb25445ea44e9b7d7fe2b371d3b6a1034a6125a739948c50898252463ab",
+ "data": "./ext4_glaive/data/s1/offer_search_movies_A.jsonl",
+ "data_sha256": "3e048832715a129be7ae1a2078f98d1f8be2ad294936daf5d567589c2d83d525",
+ "seed": 1,
+ "items": 1006,
+ "steps": 126,
+ "tokens": 1116792,
+ "loss_tokens": 33180,
+ "gpu_seconds": 195.3,
+ "flops_estimate": 10467774541062144,
+ "torch": "2.14.0+cu130"
+}

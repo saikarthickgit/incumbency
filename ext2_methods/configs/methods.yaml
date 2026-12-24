@@ -1,0 +1,21 @@
+# EXT2 DPO / GRPO settings. Everything not listed here is read from the FROZEN configs/sft_pilot.yaml
+# (model, LoRA r16/a32 all linear, batch 8 prompts, 1 epoch, warmup 10, linear decay, AdamW, wd 0, clip 1.0, bf16, final adapter only).
+experiment: offer_ext2_methods
+data: pilot          # the pilot's frozen data files (data/s{0,1,2}/{control,offer_*,selected_*}.jsonl) and data/eval.jsonl
+dpo:
+  lr: 3.0e-5         # 2026-11 Exp 2 DPO LR (chosen on dev then); not re-tuned
+  beta: 0.1          # standard DPO default; the 2026-11 value is not recoverable (code deleted)
+  reference: base    # frozen base model (LoRA adapter disabled)
+  rejected: random_other_catalog_tool   # per item: random.Random(f"dpo-{seed}-{position}") over non-gold catalog positions; same position in every condition
+  micro_pairs: 2
+grpo:
+  lr: 3.0e-5         # 2026-11 Exp 2 GRPO LR; not re-tuned
+  group_size: 4      # samples per prompt
+  temperature: 1.0
+  top_p: 1.0
+  max_new_tokens: 96 # same as evaluation
+  kl_coef: 0.0       # no KL penalty (KL to base is measured at evaluation and reported)
+  advantage: group_mean_std   # (r - mean) / (std + 1e-4); all-equal groups give zero advantage
+  loss_norm: tokens_per_step  # sum_i A_i * sum_t logp_it / total generated tokens in the step (all samples)
+  reward: frozen_executor     # 1 if the call parses, names a tool of the query's family and the arguments equal the gold values, else 0
+  micro_seqs: 4

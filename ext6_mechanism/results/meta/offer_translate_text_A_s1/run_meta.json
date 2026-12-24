@@ -1,0 +1,23 @@
+{
+ "data": "./ext1/data_families/s1/offer_translate_text_A.jsonl",
+ "familiar": "amblec_translate",
+ "excluded_ids": [
+  66,
+  62934
+ ],
+ "excluded_tokens": [
+  "c",
+  "amble"
+ ],
+ "shared_with_challenger": [],
+ "slot_items": 420,
+ "slot_items_whose_label_contains_an_excluded_token": 29,
+ "exclude": "familiar",
+ "config": "./ext1/configs/sft_ext_families.yaml",
+ "config_sha256": "5db0bae49b97ed8ab18da04f49c2cc230d3a7047a82445756e8172cb796bdb17",
+ "data_sha256": "fe039b40b15bf68f497ce14672081cd02ac7185c9be0d8637ae813ab1771433d",
+ "seed": 1,
+ "steps": 168,
+ "gpu_seconds": 155.9,
+ "torch": "2.14.0+cu130"
+}

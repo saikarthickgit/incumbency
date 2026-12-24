@@ -1,0 +1,14 @@
+{
+ "config": "./ext1/configs/sft_ext_families.yaml",
+ "config_sha256": "5db0bae49b97ed8ab18da04f49c2cc230d3a7047a82445756e8172cb796bdb17",
+ "data": "./ext1/data_families/s2/selected_translate_text_A.jsonl",
+ "data_sha256": "58227d63f44e66c3a654547d8500cd7aa6734436f8071aac04bdf084fcbe8376",
+ "seed": 2,
+ "items": 1344,
+ "steps": 168,
+ "tokens": 958023,
+ "loss_tokens": 44852,
+ "gpu_seconds": 158.3,
+ "flops_estimate": 8979620886567936,
+ "torch": "2.14.0+cu130"
+}

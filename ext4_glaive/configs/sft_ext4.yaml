@@ -1,0 +1,42 @@
+# EXT4: same architecture as configs/sft_pilot.yaml, on Glaive function-calling v2 (Apache-2.0).
+# Copied from ext3_external/configs/sft_ext3.yaml on 2026-12-15. CHANGED marks differences from the pilot.
+experiment: ext4_glaive_v1                           # CHANGED
+model:
+  base: Qwen/Qwen2.5-1.5B-Instruct        # primary model; unchanged
+  dtype: bfloat16
+data:
+  seeds: [0, 1, 2]
+  target_families: [calculate_discount, generate_invoice, search_books, search_movies]   # CHANGED: selected by rule (EXT4_PROTOCOL.md)
+  arms: [A, B]
+  conditions: [offer, selected, control]
+  n_background: 586                       # CHANGED: 8 Glaive background functions, <=100 unique queries each
+  n_slot: 420                             # unchanged
+  catalog_size: 6
+  eval_queries_per_target: 40             # CHANGED wording: 40 held-out Glaive queries (whole near-duplicate groups held out)
+  eval_seed: 777
+training:
+  method: sft
+  lora: {r: 16, alpha: 32, dropout: 0.0, target_modules: [q_proj, k_proj, v_proj, o_proj, gate_proj, up_proj, down_proj]}
+  lr: 1.0e-4
+  epochs: 1
+  batch_size: 8                            # 1006 items -> 126 steps (CHANGED count only; pilot 179)
+  warmup_steps: 10
+  schedule: linear_decay
+  optimizer: adamw
+  weight_decay: 0.0
+  max_grad_norm: 1.0
+  max_len: 2048
+  loss_on: assistant_tokens_only
+  save: final_only
+eval:
+  scorer: exact_choice_probability
+  greedy_generation: true                  # as pilot: Glaive gold arguments give task success on TIE items
+  max_new_tokens: 96
+analysis:
+  unit: seed_x_target_function          # CHANGED: 12 units (3 seeds x 4 functions), df 11
+  bootstrap_reps: 10000
+  alpha: 0.05
+  primary_scale: logit
+  tost_margin_logit: 0.15
+  tost_margin_pp: 2.0
+  h2_min_pp: 10.0

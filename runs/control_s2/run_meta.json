@@ -1,0 +1,14 @@
+{
+ "config": "./scripts/../configs/sft_pilot.yaml",
+ "config_sha256": "868b4fa9ccdb1f81d6eb5e37e797c610ffdd1218f9da9066116521c8a7bec1e2",
+ "data": "./data/s2/control.jsonl",
+ "data_sha256": "30d6091f6e61e08214e6cfac439b1cc217e96530d5e5f75668975d8dcbcd6ddc",
+ "seed": 2,
+ "items": 1428,
+ "steps": 179,
+ "tokens": 1010712,
+ "loss_tokens": 47842,
+ "gpu_seconds": 166.2,
+ "flops_estimate": 9473478805315584,
+ "torch": "2.14.0+cu130"
+}

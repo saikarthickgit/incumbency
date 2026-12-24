@@ -1,0 +1,25 @@
+{
+ "data": "./ext1/data_families/s0/offer_transit_times_B.jsonl",
+ "familiar": "tirvel_transit",
+ "excluded_ids": [
+  83,
+  404,
+  889
+ ],
+ "excluded_tokens": [
+  "t",
+  "ir",
+  "vel"
+ ],
+ "shared_with_challenger": [],
+ "slot_items": 420,
+ "slot_items_whose_label_contains_an_excluded_token": 48,
+ "exclude": "familiar",
+ "config": "./ext1/configs/sft_ext_families.yaml",
+ "config_sha256": "5db0bae49b97ed8ab18da04f49c2cc230d3a7047a82445756e8172cb796bdb17",
+ "data_sha256": "b591b2c570e86a756593ebf182d4d44648152d8e859a17fe56ebce1b00f30fb9",
+ "seed": 0,
+ "steps": 168,
+ "gpu_seconds": 155.7,
+ "torch": "2.14.0+cu130"
+}

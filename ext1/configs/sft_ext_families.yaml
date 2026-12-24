@@ -1,0 +1,42 @@
+# Offer-only vs selected vs control SFT pilot. FROZEN at protocol approval; any change after approval is a
+# protocol deviation and must be logged in EXPERIMENT_PROTOCOL.md "Deviations".
+experiment: offer_ext1_families   # copy of configs/sft_pilot.yaml; only the lines marked EXT1 differ
+model:
+  base: Qwen/Qwen2.5-1.5B-Instruct        # primary model; any change needs user approval
+  dtype: bfloat16
+data:
+  seeds: [0, 1, 2]                         # data + training seed (same integer)
+  target_families: [crypto_price, translate_text, send_email, transit_times]   # EXT1: drawn 2026-12-13, random.Random(20261213), 4 of the 11 clusters without a pilot target, 1 family each
+  arms: [A, B]                             # A: twin 0 is the familiar tool; B: twin 1 is familiar
+  conditions: [offer, selected, control]
+  n_background: 924                        # EXT1: 22 background families x 6 train templates x 7 fills (pilot targets are background here)
+  n_slot: 420                              # treatment slot; equals D1's d420 dose
+  catalog_size: 6                          # tools offered per training prompt
+  eval_fills_per_template: 10              # 4 held-out templates x 10 = 40 queries per target family
+  eval_seed: 777                           # evaluation set is identical for every seed and run
+training:
+  method: sft
+  lora: {r: 16, alpha: 32, dropout: 0.0, target_modules: [q_proj, k_proj, v_proj, o_proj, gate_proj, up_proj, down_proj]}
+  lr: 1.0e-4                               # Exp-2 SFT choice (2026-11 LR sweep); not re-tuned
+  epochs: 1
+  batch_size: 8                            # prompts per optimizer step; EXT1: 1344 items -> 168 steps
+  warmup_steps: 10
+  schedule: linear_decay
+  optimizer: adamw
+  weight_decay: 0.0
+  max_grad_norm: 1.0
+  max_len: 2048
+  loss_on: assistant_tokens_only
+  save: final_only                         # no checkpoint selection
+eval:
+  scorer: exact_choice_probability         # log P(' "NAME", "arguments"' | prompt + '<tool_call>\n{"name":'), softmax over catalog
+  greedy_generation: true                  # task success on TIE items (args exact match, either twin counts)
+  max_new_tokens: 96
+analysis:
+  unit: seed_x_target_family               # EXT1: 12 units
+  bootstrap_reps: 10000
+  alpha: 0.05
+  primary_scale: logit                     # approved 2026-12-12: logit shift primary, IPG secondary
+  tost_margin_logit: 0.15                  # half the smallest reported selected-exposure effect (Exp 1 +3.6 pp P ~ 0.31 logit on this item set)
+  tost_margin_pp: 2.0                      # P(familiar | twins) scale (IPG margin 4 pts), secondary
+  h2_min_pp: 10.0                          # P scale; half of the 2026-11 single-target ladder (+21.6 at n=420)

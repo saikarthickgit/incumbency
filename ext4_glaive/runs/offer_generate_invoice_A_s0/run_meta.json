@@ -1,0 +1,14 @@
+{
+ "config": "./ext4_glaive/configs/sft_ext4.yaml",
+ "config_sha256": "60b8ffb25445ea44e9b7d7fe2b371d3b6a1034a6125a739948c50898252463ab",
+ "data": "./ext4_glaive/data/s0/offer_generate_invoice_A.jsonl",
+ "data_sha256": "0cc79594543b6ac0ecd4e88c1bf01c68fe6be1783a00d63c57bdfca4d4f80f19",
+ "seed": 0,
+ "items": 1006,
+ "steps": 126,
+ "tokens": 1166884,
+ "loss_tokens": 32940,
+ "gpu_seconds": 208.4,
+ "flops_estimate": 10937290585509888,
+ "torch": "2.14.0+cu130"
+}

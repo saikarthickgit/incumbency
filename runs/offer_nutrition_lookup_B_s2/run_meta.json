@@ -1,0 +1,14 @@
+{
+ "config": "./scripts/../configs/sft_pilot.yaml",
+ "config_sha256": "868b4fa9ccdb1f81d6eb5e37e797c610ffdd1218f9da9066116521c8a7bec1e2",
+ "data": "./data/s2/offer_nutrition_lookup_B.jsonl",
+ "data_sha256": "0f6605639cf8932d4ac599039719771d67e718d80f0108af065a493a8192c084",
+ "seed": 2,
+ "items": 1428,
+ "steps": 179,
+ "tokens": 1014566,
+ "loss_tokens": 47842,
+ "gpu_seconds": 167.4,
+ "flops_estimate": 9509602634176512,
+ "torch": "2.14.0+cu130"
+}

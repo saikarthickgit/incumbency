@@ -1,0 +1,25 @@
+{
+ "data": "./ext1/data_families/s2/offer_transit_times_A.jsonl",
+ "familiar": "zebrin_transit",
+ "excluded_ids": [
+  258,
+  1323,
+  2986
+ ],
+ "excluded_tokens": [
+  "in",
+  "br",
+  "ze"
+ ],
+ "shared_with_challenger": [],
+ "slot_items": 420,
+ "slot_items_whose_label_contains_an_excluded_token": 22,
+ "exclude": "familiar",
+ "config": "./ext1/configs/sft_ext_families.yaml",
+ "config_sha256": "5db0bae49b97ed8ab18da04f49c2cc230d3a7047a82445756e8172cb796bdb17",
+ "data_sha256": "7555698552695e43e3cc5dfa5f875fd134311747dd9a69469625613af4d0a351",
+ "seed": 2,
+ "steps": 168,
+ "gpu_seconds": 155.2,
+ "torch": "2.14.0+cu130"
+}

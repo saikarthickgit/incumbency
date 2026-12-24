@@ -1,0 +1,13 @@
+{
+ "tag": "selected_C3_A_s0",
+ "base": "Qwen/Qwen2.5-1.5B-Instruct",
+ "adapter": "./ext3_external/runs/selected_C3_A_s0",
+ "n_items": 160,
+ "device": "cuda",
+ "dtype": "torch.bfloat16",
+ "torch": "2.14.0+cu130",
+ "seconds": 55.9,
+ "n_generated": 0,
+ "success_rate": null,
+ "limit": 0
+}

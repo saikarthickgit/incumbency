@@ -1,0 +1,19 @@
+{
+ "method": "grpo",
+ "config": "./configs/sft_pilot.yaml",
+ "config_sha256": "868b4fa9ccdb1f81d6eb5e37e797c610ffdd1218f9da9066116521c8a7bec1e2",
+ "methods": "./ext2_methods/configs/methods.yaml",
+ "methods_sha256": "0fe4cae74980a7801bd41ac80564cdaed4eb52884fea1313b38711b7c934446c",
+ "data": "./data/s1/selected_unit_convert_B.jsonl",
+ "data_sha256": "02e4aee976c1d4c6cf933e14555605953620eb5cbc4af7867dd07f34020a47a7",
+ "seed": 1,
+ "prompts": 1428,
+ "group_size": 4,
+ "steps": 179,
+ "prompt_tokens_sampled": 3935588,
+ "generated_tokens": 199762,
+ "gpu_seconds": 436.1,
+ "flops_estimate_upper": 38760943352371200,
+ "max_steps": 0,
+ "torch": "2.14.0+cu130"
+}

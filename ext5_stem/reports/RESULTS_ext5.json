@@ -1,0 +1,541 @@
+{
+ "units": [
+  {
+   "seed": 0,
+   "family": "nutrition_lookup",
+   "direct_offer": -0.48246415853499,
+   "direct_selected": 0.6710913896560258,
+   "tr_offer": -0.32789683204165754,
+   "n_offer": 692,
+   "tr_selected": 0.42437319397229123,
+   "n_selected": 692
+  },
+  {
+   "seed": 1,
+   "family": "nutrition_lookup",
+   "direct_offer": -0.07150058746336513,
+   "direct_selected": 0.8382929444313065,
+   "tr_offer": -0.12757499231768774,
+   "n_offer": 692,
+   "tr_selected": 0.4868648148685524,
+   "n_selected": 692
+  },
+  {
+   "seed": 2,
+   "family": "nutrition_lookup",
+   "direct_offer": -0.27265594005584004,
+   "direct_selected": 0.4828181028366196,
+   "tr_offer": -0.1493046986574169,
+   "n_offer": 692,
+   "tr_selected": 0.412867190520909,
+   "n_selected": 692
+  },
+  {
+   "seed": 0,
+   "family": "unit_convert",
+   "direct_offer": -0.20468147993087307,
+   "direct_selected": 3.5801566362381925,
+   "tr_offer": -0.2015904621644129,
+   "n_offer": 704,
+   "tr_selected": 2.67812109467722,
+   "n_selected": 704
+  },
+  {
+   "seed": 1,
+   "family": "unit_convert",
+   "direct_offer": -0.5392577528953492,
+   "direct_selected": 3.016683590412093,
+   "tr_offer": -0.5132845071229052,
+   "n_offer": 704,
+   "tr_selected": 2.1923786723480574,
+   "n_selected": 704
+  },
+  {
+   "seed": 2,
+   "family": "unit_convert",
+   "direct_offer": -0.4024857759475989,
+   "direct_selected": 2.7300328969954615,
+   "tr_offer": -0.3067032071676814,
+   "n_offer": 704,
+   "tr_selected": 1.8227348019464427,
+   "n_selected": 704
+  },
+  {
+   "seed": 0,
+   "family": "crypto_price",
+   "direct_offer": -1.6358443975451729,
+   "direct_selected": 3.7745542362370963,
+   "tr_offer": -1.4636431298155523,
+   "n_offer": 748,
+   "tr_selected": 2.920217974620473,
+   "n_selected": 748
+  },
+  {
+   "seed": 1,
+   "family": "crypto_price",
+   "direct_offer": -4.6517574727594075,
+   "direct_selected": 1.8155553460120188,
+   "tr_offer": -3.79162944638478,
+   "n_offer": 748,
+   "tr_selected": 1.4669311999639856,
+   "n_selected": 748
+  },
+  {
+   "seed": 2,
+   "family": "crypto_price",
+   "direct_offer": -1.644450175762025,
+   "direct_selected": 3.911844220765261,
+   "tr_offer": -0.9902130725551563,
+   "n_offer": 748,
+   "tr_selected": 3.4750585938543175,
+   "n_selected": 748
+  },
+  {
+   "seed": 0,
+   "family": "translate_text",
+   "direct_offer": -1.8088070750222656,
+   "direct_selected": 8.374484755183651,
+   "tr_offer": -1.7712154812447982,
+   "n_offer": 748,
+   "tr_selected": 7.033250898991132,
+   "n_selected": 748
+  },
+  {
+   "seed": 1,
+   "family": "translate_text",
+   "direct_offer": -2.784128637615699,
+   "direct_selected": 6.667136941905698,
+   "tr_offer": -2.312730310441369,
+   "n_offer": 748,
+   "tr_selected": 4.89012584810912,
+   "n_selected": 748
+  },
+  {
+   "seed": 2,
+   "family": "translate_text",
+   "direct_offer": -0.6732518538839557,
+   "direct_selected": 8.960051770597612,
+   "tr_offer": -0.7343276394928759,
+   "n_offer": 748,
+   "tr_selected": 7.315631426976443,
+   "n_selected": 748
+  },
+  {
+   "seed": 0,
+   "family": "send_email",
+   "direct_offer": -0.47382134199143056,
+   "direct_selected": 1.8066763758659317,
+   "tr_offer": -0.36211216575218985,
+   "n_offer": 760,
+   "tr_selected": 1.1330100435959911,
+   "n_selected": 760
+  },
+  {
+   "seed": 1,
+   "family": "send_email",
+   "direct_offer": -0.6726503968238859,
+   "direct_selected": 2.031282663345348,
+   "tr_offer": -0.5218817284232787,
+   "n_offer": 760,
+   "tr_selected": 1.4594465155350562,
+   "n_selected": 760
+  },
+  {
+   "seed": 2,
+   "family": "send_email",
+   "direct_offer": -0.5875172019004823,
+   "direct_selected": 1.682867240905757,
+   "tr_offer": -0.46176039545159026,
+   "n_offer": 760,
+   "tr_selected": 1.0867425291161814,
+   "n_selected": 760
+  },
+  {
+   "seed": 0,
+   "family": "transit_times",
+   "direct_offer": -0.7806001171484268,
+   "direct_selected": 2.7357691124124472,
+   "tr_offer": -0.7275672036958334,
+   "n_offer": 764,
+   "tr_selected": 2.1676571272440266,
+   "n_selected": 764
+  },
+  {
+   "seed": 1,
+   "family": "transit_times",
+   "direct_offer": -0.6711097240445768,
+   "direct_selected": 2.1891672968868208,
+   "tr_offer": -0.5093379151752949,
+   "n_offer": 764,
+   "tr_selected": 1.3545007200146733,
+   "n_selected": 764
+  },
+  {
+   "seed": 2,
+   "family": "transit_times",
+   "direct_offer": -0.9784863233565615,
+   "direct_selected": 2.2174008131025054,
+   "tr_offer": -1.0760152324335053,
+   "n_offer": 764,
+   "tr_selected": 1.8777206827211412,
+   "n_selected": 764
+  }
+ ],
+ "T_offer": {
+  "mean": -0.9082660233521104,
+  "sd": 0.9325135960894343,
+  "n": 18,
+  "t": -4.132321932421591,
+  "p": 0.0006963156032332579,
+  "ci": [
+   -1.371994124943179,
+   -0.44453792176104173
+  ]
+ },
+ "diff_offer": {
+  "mean": -0.16592677735244,
+  "sd": 0.25098836654083656,
+  "n": 18,
+  "t": -2.804782175286626,
+  "p": 0.012182157964890469,
+  "ci": [
+   -0.2907403556482602,
+   -0.04111319905661984
+  ]
+ },
+ "ratio_offer": 0.8455335231779524,
+ "ratio_offer_ci": [
+  0.7829182712174105,
+  0.9147626995631502
+ ],
+ "TOST_offer": {
+  "p_lower": 0.9984705160205796,
+  "p_upper": 8.086717360354123e-05,
+  "p": 0.9984705160205796,
+  "margin": 0.15
+ },
+ "T_offer_pilot": {
+  "mean": -0.27105911657862697,
+  "sd": 0.14381369410573394,
+  "n": 6,
+  "t": -4.616782357729201,
+  "p": 0.0057521412951584095,
+  "ci": [
+   -0.4219823326782832,
+   -0.12013590047897071
+  ]
+ },
+ "T_offer_ext1": {
+  "mean": -1.226869476738852,
+  "sd": 1.0011439659317853,
+  "n": 12,
+  "t": -4.245144235553281,
+  "p": 0.0013769218140716733,
+  "ci": [
+   -1.862966005345887,
+   -0.5907729481318169
+  ]
+ },
+ "T_selected": {
+  "mean": 2.4554240738375563,
+  "sd": 2.053301928708551,
+  "n": 18,
+  "t": 5.073526661686624,
+  "p": 9.398036544710997e-05,
+  "ci": [
+   1.4343410468593885,
+   3.4765071008157244
+  ]
+ },
+ "diff_selected": {
+  "mean": 0.7382351669285463,
+  "sd": 0.4646159665212094,
+  "n": 18,
+  "t": 6.741194409061211,
+  "p": 3.4538056469171205e-06,
+  "ci": [
+   0.5071870824530934,
+   0.9692832514039992
+  ]
+ },
+ "ratio_selected": 0.7688434766285659,
+ "ratio_selected_ci": [
+  0.724325345509638,
+  0.8012281322861727
+ ],
+ "TOST_selected": {
+  "p_lower": 2.476216643807353e-05,
+  "p_upper": 0.999909893673067,
+  "p": 0.999909893673067,
+  "margin": 0.15
+ },
+ "T_selected_pilot": {
+  "mean": 1.3362232947222454,
+  "sd": 1.0174332520147062,
+  "n": 6,
+  "t": 3.2169827829086657,
+  "p": 0.02354467874893999,
+  "ci": [
+   0.2684925788427399,
+   2.403954010601751
+  ]
+ },
+ "T_selected_ext1": {
+  "mean": 3.015024463395212,
+  "sd": 2.240606334539693,
+  "n": 12,
+  "t": 4.661394977031013,
+  "p": 0.0006921455995117168,
+  "ci": [
+   1.5914111171876766,
+   4.4386378096027475
+  ]
+ },
+ "holm_offer": [
+  0.0013926312064665158,
+  0.012182157964890469
+ ],
+ "verdict_offer": "PARTIAL: transfer significant and significantly smaller than direct",
+ "by_host": {
+  "offer|crypto_price|nutrition_lookup": {
+   "mean": -2.0654277266179335,
+   "n": 432
+  },
+  "offer|crypto_price|send_email": {
+   "mean": -1.9015216827432035,
+   "n": 480
+  },
+  "offer|crypto_price|transit_times": {
+   "mean": -2.1289933318897702,
+   "n": 480
+  },
+  "offer|crypto_price|translate_text": {
+   "mean": -2.152428074677777,
+   "n": 480
+  },
+  "offer|crypto_price|unit_convert": {
+   "mean": -2.181574743282253,
+   "n": 372
+  },
+  "offer|nutrition_lookup|crypto_price": {
+   "mean": -0.18029863039650668,
+   "n": 360
+  },
+  "offer|nutrition_lookup|send_email": {
+   "mean": -0.1542458580989273,
+   "n": 408
+  },
+  "offer|nutrition_lookup|transit_times": {
+   "mean": -0.12165345691499538,
+   "n": 420
+  },
+  "offer|nutrition_lookup|translate_text": {
+   "mean": -0.2558818377700488,
+   "n": 408
+  },
+  "offer|nutrition_lookup|unit_convert": {
+   "mean": -0.28160686492920156,
+   "n": 480
+  },
+  "offer|send_email|crypto_price": {
+   "mean": -0.5333421071370397,
+   "n": 480
+  },
+  "offer|send_email|nutrition_lookup": {
+   "mean": -0.4586375963119814,
+   "n": 420
+  },
+  "offer|send_email|transit_times": {
+   "mean": -0.47566648721696464,
+   "n": 480
+  },
+  "offer|send_email|translate_text": {
+   "mean": -0.4047776103019711,
+   "n": 480
+  },
+  "offer|send_email|unit_convert": {
+   "mean": -0.3607811700730104,
+   "n": 420
+  },
+  "offer|transit_times|crypto_price": {
+   "mean": -0.7805414214754145,
+   "n": 480
+  },
+  "offer|transit_times|nutrition_lookup": {
+   "mean": -0.8533341471141621,
+   "n": 444
+  },
+  "offer|transit_times|send_email": {
+   "mean": -0.6210616668064157,
+   "n": 480
+  },
+  "offer|transit_times|translate_text": {
+   "mean": -0.743224489688879,
+   "n": 480
+  },
+  "offer|transit_times|unit_convert": {
+   "mean": -0.8791018373826267,
+   "n": 408
+  },
+  "offer|translate_text|crypto_price": {
+   "mean": -1.416607512550061,
+   "n": 480
+  },
+  "offer|translate_text|nutrition_lookup": {
+   "mean": -1.85181423405129,
+   "n": 444
+  },
+  "offer|translate_text|send_email": {
+   "mean": -1.6402628888726298,
+   "n": 480
+  },
+  "offer|translate_text|transit_times": {
+   "mean": -1.3970311179773593,
+   "n": 480
+  },
+  "offer|translate_text|unit_convert": {
+   "mean": -1.7888618813642416,
+   "n": 360
+  },
+  "offer|unit_convert|crypto_price": {
+   "mean": -0.3399684270222912,
+   "n": 420
+  },
+  "offer|unit_convert|nutrition_lookup": {
+   "mean": -0.27877332369487257,
+   "n": 480
+  },
+  "offer|unit_convert|send_email": {
+   "mean": -0.36969401137994695,
+   "n": 396
+  },
+  "offer|unit_convert|transit_times": {
+   "mean": -0.3112639176725027,
+   "n": 396
+  },
+  "offer|unit_convert|translate_text": {
+   "mean": -0.41174705142059154,
+   "n": 420
+  },
+  "selected|crypto_price|nutrition_lookup": {
+   "mean": 2.7155444787619367,
+   "n": 432
+  },
+  "selected|crypto_price|send_email": {
+   "mean": 2.7864142010617887,
+   "n": 480
+  },
+  "selected|crypto_price|transit_times": {
+   "mean": 2.3898910403252516,
+   "n": 480
+  },
+  "selected|crypto_price|translate_text": {
+   "mean": 2.5625426451365723,
+   "n": 480
+  },
+  "selected|crypto_price|unit_convert": {
+   "mean": 2.669809705472349,
+   "n": 372
+  },
+  "selected|nutrition_lookup|crypto_price": {
+   "mean": 0.40816689597236827,
+   "n": 360
+  },
+  "selected|nutrition_lookup|send_email": {
+   "mean": 0.5358554755938978,
+   "n": 408
+  },
+  "selected|nutrition_lookup|transit_times": {
+   "mean": 0.29314351763044144,
+   "n": 420
+  },
+  "selected|nutrition_lookup|translate_text": {
+   "mean": 0.4543537719576991,
+   "n": 408
+  },
+  "selected|nutrition_lookup|unit_convert": {
+   "mean": 0.5046147187550901,
+   "n": 480
+  },
+  "selected|send_email|crypto_price": {
+   "mean": 1.071885271867132,
+   "n": 480
+  },
+  "selected|send_email|nutrition_lookup": {
+   "mean": 1.4143068495251272,
+   "n": 420
+  },
+  "selected|send_email|transit_times": {
+   "mean": 1.0362666010856545,
+   "n": 480
+  },
+  "selected|send_email|translate_text": {
+   "mean": 1.2688217719395976,
+   "n": 480
+  },
+  "selected|send_email|unit_convert": {
+   "mean": 1.383893049330943,
+   "n": 420
+  },
+  "selected|transit_times|crypto_price": {
+   "mean": 1.8106873020541987,
+   "n": 480
+  },
+  "selected|transit_times|nutrition_lookup": {
+   "mean": 1.8752947868543275,
+   "n": 444
+  },
+  "selected|transit_times|send_email": {
+   "mean": 1.971630636851149,
+   "n": 480
+  },
+  "selected|transit_times|translate_text": {
+   "mean": 1.6996677637100333,
+   "n": 480
+  },
+  "selected|transit_times|unit_convert": {
+   "mean": 1.6213803291320947,
+   "n": 408
+  },
+  "selected|translate_text|crypto_price": {
+   "mean": 6.114575432801482,
+   "n": 480
+  },
+  "selected|translate_text|nutrition_lookup": {
+   "mean": 6.140311080660664,
+   "n": 444
+  },
+  "selected|translate_text|send_email": {
+   "mean": 6.682064909288012,
+   "n": 480
+  },
+  "selected|translate_text|transit_times": {
+   "mean": 6.343191639133126,
+   "n": 480
+  },
+  "selected|translate_text|unit_convert": {
+   "mean": 6.8815573428032675,
+   "n": 360
+  },
+  "selected|unit_convert|crypto_price": {
+   "mean": 2.241937927405577,
+   "n": 420
+  },
+  "selected|unit_convert|nutrition_lookup": {
+   "mean": 2.424768481653762,
+   "n": 480
+  },
+  "selected|unit_convert|send_email": {
+   "mean": 2.4409855537949907,
+   "n": 396
+  },
+  "selected|unit_convert|transit_times": {
+   "mean": 1.7685887115170738,
+   "n": 396
+  },
+  "selected|unit_convert|translate_text": {
+   "mean": 2.237006968543726,
+   "n": 420
+  }
+ }
+}

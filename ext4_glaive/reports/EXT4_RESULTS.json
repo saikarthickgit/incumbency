@@ -1,0 +1,2037 @@
+{
+ "units": [
+  {
+   "seed": 0,
+   "family": "calculate_discount",
+   "offer": -0.014489391607603156,
+   "offer_logit": -0.1015097141265889,
+   "offer_P_familiar": 0.49275530419619845,
+   "offer_logit_boot_ci": [
+    -0.13649177551270067,
+    -0.06505877375603551
+   ],
+   "selected": 0.2655867909545884,
+   "selected_logit": 2.659406375884933,
+   "selected_P_familiar": 0.6327933954772942,
+   "selected_logit_boot_ci": [
+    2.571746194362493,
+    2.7438365161419074
+   ],
+   "D_logit": 2.760916090011522,
+   "D": 0.2800761825621916
+  },
+  {
+   "seed": 0,
+   "family": "generate_invoice",
+   "offer": -0.0002119441808331968,
+   "offer_logit": -0.01649693846703025,
+   "offer_P_familiar": 0.49989402790958337,
+   "offer_logit_boot_ci": [
+    -0.0564244151115313,
+    0.02489752173424893
+   ],
+   "selected": 0.07999439154174608,
+   "selected_logit": 0.5327382683753681,
+   "selected_P_familiar": 0.539997195770873,
+   "selected_logit_boot_ci": [
+    0.4845321536064173,
+    0.5810264825820649
+   ],
+   "D_logit": 0.5492352068423983,
+   "D": 0.08020633572257928
+  },
+  {
+   "seed": 0,
+   "family": "search_books",
+   "offer": -0.050785610382592515,
+   "offer_logit": -0.3706303954124456,
+   "offer_P_familiar": 0.4746071948087037,
+   "offer_logit_boot_ci": [
+    -0.40889126062393283,
+    -0.3346562266349802
+   ],
+   "selected": 0.14103778599178687,
+   "selected_logit": 1.155745249986645,
+   "selected_P_familiar": 0.5705188929958934,
+   "selected_logit_boot_ci": [
+    1.102665984630583,
+    1.2133552610874163
+   ],
+   "D_logit": 1.5263756453990904,
+   "D": 0.1918233963743794
+  },
+  {
+   "seed": 0,
+   "family": "search_movies",
+   "offer": -0.03718539233668996,
+   "offer_logit": -0.23081242442130157,
+   "offer_P_familiar": 0.48140730383165503,
+   "offer_logit_boot_ci": [
+    -0.26602178812026134,
+    -0.19291154146192513
+   ],
+   "selected": 0.21293786865471492,
+   "selected_logit": 1.4570376336574222,
+   "selected_P_familiar": 0.6064689343273575,
+   "selected_logit_boot_ci": [
+    1.404944998025825,
+    1.5121434748172664
+   ],
+   "D_logit": 1.6878500580787237,
+   "D": 0.25012326099140486
+  },
+  {
+   "seed": 1,
+   "family": "calculate_discount",
+   "offer": -0.011742898793976012,
+   "offer_logit": 0.004643213748926962,
+   "offer_P_familiar": 0.494128550603012,
+   "offer_logit_boot_ci": [
+    -0.026575046777727616,
+    0.03522651791571896
+   ],
+   "selected": 0.3759395005115701,
+   "selected_logit": 2.638627874851535,
+   "selected_P_familiar": 0.6879697502557851,
+   "selected_logit_boot_ci": [
+    2.5469188451766716,
+    2.728596830368125
+   ],
+   "D_logit": 2.6339846611026076,
+   "D": 0.3876823993055461
+  },
+  {
+   "seed": 1,
+   "family": "generate_invoice",
+   "offer": 0.008498523386883334,
+   "offer_logit": 0.06578495502473929,
+   "offer_P_familiar": 0.5042492616934416,
+   "offer_logit_boot_ci": [
+    0.022035229206098635,
+    0.10952746868134529
+   ],
+   "selected": 0.1053725392154627,
+   "selected_logit": 0.5478738546371386,
+   "selected_P_familiar": 0.5526862696077314,
+   "selected_logit_boot_ci": [
+    0.47832872867584064,
+    0.6181973099708498
+   ],
+   "D_logit": 0.48208889961239926,
+   "D": 0.09687401582857937
+  },
+  {
+   "seed": 1,
+   "family": "search_books",
+   "offer": -0.052531313724207156,
+   "offer_logit": -0.5977028787136242,
+   "offer_P_familiar": 0.4737343431378964,
+   "offer_logit_boot_ci": [
+    -0.6430285632610272,
+    -0.5531872093677795
+   ],
+   "selected": 0.09223335475110862,
+   "selected_logit": 0.76808302998542,
+   "selected_P_familiar": 0.5461166773755544,
+   "selected_logit_boot_ci": [
+    0.718880337476718,
+    0.8117763817310453
+   ],
+   "D_logit": 1.3657859086990443,
+   "D": 0.14476466847531577
+  },
+  {
+   "seed": 1,
+   "family": "search_movies",
+   "offer": -0.004412724778308959,
+   "offer_logit": -0.04682419896125068,
+   "offer_P_familiar": 0.4977936376108455,
+   "offer_logit_boot_ci": [
+    -0.08481868505482448,
+    -0.007535499334266551
+   ],
+   "selected": 0.17026271221552602,
+   "selected_logit": 1.213964164257035,
+   "selected_P_familiar": 0.585131356107763,
+   "selected_logit_boot_ci": [
+    1.1168809056281817,
+    1.3047412157058491
+   ],
+   "D_logit": 1.2607883632182857,
+   "D": 0.17467543699383498
+  },
+  {
+   "seed": 2,
+   "family": "calculate_discount",
+   "offer": -0.015206284342848049,
+   "offer_logit": -0.11153593659400657,
+   "offer_P_familiar": 0.492396857828576,
+   "offer_logit_boot_ci": [
+    -0.1435019195079764,
+    -0.07712274789810011
+   ],
+   "selected": 0.38319402293757615,
+   "selected_logit": 2.827103734016534,
+   "selected_P_familiar": 0.691597011468788,
+   "selected_logit_boot_ci": [
+    2.744239950180127,
+    2.9091287255287264
+   ],
+   "D_logit": 2.9386396706105407,
+   "D": 0.3984003072804242
+  },
+  {
+   "seed": 2,
+   "family": "generate_invoice",
+   "offer": -0.0019204212392550562,
+   "offer_logit": 0.018953275680546215,
+   "offer_P_familiar": 0.49903978938037247,
+   "offer_logit_boot_ci": [
+    -0.013900244235989533,
+    0.05405511856081473
+   ],
+   "selected": 0.0840225435108211,
+   "selected_logit": 0.5834914684295679,
+   "selected_P_familiar": 0.5420112717554105,
+   "selected_logit_boot_ci": [
+    0.5280915737151971,
+    0.6405865192413577
+   ],
+   "D_logit": 0.5645381927490217,
+   "D": 0.08594296475007615
+  },
+  {
+   "seed": 2,
+   "family": "search_books",
+   "offer": -0.09679611004400726,
+   "offer_logit": -0.8425283968448616,
+   "offer_P_familiar": 0.4516019449779964,
+   "offer_logit_boot_ci": [
+    -0.8893450915813426,
+    -0.796405881643295
+   ],
+   "selected": 0.08029677079492269,
+   "selected_logit": 0.915791386365954,
+   "selected_P_familiar": 0.5401483853974614,
+   "selected_logit_boot_ci": [
+    0.8610875248909629,
+    0.9688630759716442
+   ],
+   "D_logit": 1.7583197832108155,
+   "D": 0.17709288083892993
+  },
+  {
+   "seed": 2,
+   "family": "search_movies",
+   "offer": -0.03479752637702076,
+   "offer_logit": -0.32965762019157097,
+   "offer_P_familiar": 0.48260123681148964,
+   "offer_logit_boot_ci": [
+    -0.36458182334899836,
+    -0.29494258165359005
+   ],
+   "selected": 0.1471451919152161,
+   "selected_logit": 1.2460963010787245,
+   "selected_P_familiar": 0.573572595957608,
+   "selected_logit_boot_ci": [
+    1.1892449378966798,
+    1.2970956683157815
+   ],
+   "D_logit": 1.5757539212702953,
+   "D": 0.18194271829223685
+  }
+ ],
+ "per_arm": [
+  {
+   "seed": 0,
+   "family": "calculate_discount",
+   "cond": "offer",
+   "arm": "A",
+   "n": 80,
+   "did": -0.01622380013908002,
+   "did_logit": -0.15857640504837384
+  },
+  {
+   "seed": 0,
+   "family": "calculate_discount",
+   "cond": "offer",
+   "arm": "B",
+   "n": 80,
+   "did": 0.0017344085314768619,
+   "did_logit": -0.04444302320480398
+  },
+  {
+   "seed": 0,
+   "family": "calculate_discount",
+   "cond": "selected",
+   "arm": "A",
+   "n": 80,
+   "did": 0.0007138249727813022,
+   "did_logit": 1.0014130592346235
+  },
+  {
+   "seed": 0,
+   "family": "calculate_discount",
+   "cond": "selected",
+   "arm": "B",
+   "n": 80,
+   "did": 0.2648729659818071,
+   "did_logit": 4.317399692535243
+  },
+  {
+   "seed": 0,
+   "family": "generate_invoice",
+   "cond": "offer",
+   "arm": "A",
+   "n": 80,
+   "did": 0.0037829263024998726,
+   "did_logit": -0.04920853376389467
+  },
+  {
+   "seed": 0,
+   "family": "generate_invoice",
+   "cond": "offer",
+   "arm": "B",
+   "n": 80,
+   "did": -0.00399487048333307,
+   "did_logit": 0.01621465682983417
+  },
+  {
+   "seed": 0,
+   "family": "generate_invoice",
+   "cond": "selected",
+   "arm": "A",
+   "n": 80,
+   "did": 0.05454336530881712,
+   "did_logit": 0.5580950021743201
+  },
+  {
+   "seed": 0,
+   "family": "generate_invoice",
+   "cond": "selected",
+   "arm": "B",
+   "n": 80,
+   "did": 0.025451026232928962,
+   "did_logit": 0.507381534576416
+  },
+  {
+   "seed": 0,
+   "family": "search_books",
+   "cond": "offer",
+   "arm": "A",
+   "n": 80,
+   "did": -0.035206931426625204,
+   "did_logit": -0.5297099709510815
+  },
+  {
+   "seed": 0,
+   "family": "search_books",
+   "cond": "offer",
+   "arm": "B",
+   "n": 80,
+   "did": -0.015578678955967314,
+   "did_logit": -0.2115508198738096
+  },
+  {
+   "seed": 0,
+   "family": "search_books",
+   "cond": "selected",
+   "arm": "A",
+   "n": 80,
+   "did": 0.1150829150548148,
+   "did_logit": 1.7574993729591284
+  },
+  {
+   "seed": 0,
+   "family": "search_books",
+   "cond": "selected",
+   "arm": "B",
+   "n": 80,
+   "did": 0.025954870936972078,
+   "did_logit": 0.5539911270141615
+  },
+  {
+   "seed": 0,
+   "family": "search_movies",
+   "cond": "offer",
+   "arm": "A",
+   "n": 80,
+   "did": -0.04326847656354206,
+   "did_logit": -0.5632452845573243
+  },
+  {
+   "seed": 0,
+   "family": "search_movies",
+   "cond": "offer",
+   "arm": "B",
+   "n": 80,
+   "did": 0.006083084226852102,
+   "did_logit": 0.10162043571472118
+  },
+  {
+   "seed": 0,
+   "family": "search_movies",
+   "cond": "selected",
+   "arm": "A",
+   "n": 80,
+   "did": 0.04477056420087176,
+   "did_logit": 0.21931222677221077
+  },
+  {
+   "seed": 0,
+   "family": "search_movies",
+   "cond": "selected",
+   "arm": "B",
+   "n": 80,
+   "did": 0.16816730445384317,
+   "did_logit": 2.6947630405426337
+  },
+  {
+   "seed": 1,
+   "family": "calculate_discount",
+   "cond": "offer",
+   "arm": "A",
+   "n": 80,
+   "did": -0.027684447614450023,
+   "did_logit": -0.10908442735672903
+  },
+  {
+   "seed": 1,
+   "family": "calculate_discount",
+   "cond": "offer",
+   "arm": "B",
+   "n": 80,
+   "did": 0.01594154882047401,
+   "did_logit": 0.11837085485458296
+  },
+  {
+   "seed": 1,
+   "family": "calculate_discount",
+   "cond": "selected",
+   "arm": "A",
+   "n": 80,
+   "did": 0.026919959026264515,
+   "did_logit": 0.6931827664375089
+  },
+  {
+   "seed": 1,
+   "family": "calculate_discount",
+   "cond": "selected",
+   "arm": "B",
+   "n": 80,
+   "did": 0.34901954148530556,
+   "did_logit": 4.5840729832655605
+  },
+  {
+   "seed": 1,
+   "family": "generate_invoice",
+   "cond": "offer",
+   "arm": "A",
+   "n": 80,
+   "did": 0.006237133453702513,
+   "did_logit": 0.10776176452640614
+  },
+  {
+   "seed": 1,
+   "family": "generate_invoice",
+   "cond": "offer",
+   "arm": "B",
+   "n": 80,
+   "did": 0.0022613899331808207,
+   "did_logit": 0.023808145523072442
+  },
+  {
+   "seed": 1,
+   "family": "generate_invoice",
+   "cond": "selected",
+   "arm": "A",
+   "n": 80,
+   "did": 0.050345217959145976,
+   "did_logit": 0.39577355384824975
+  },
+  {
+   "seed": 1,
+   "family": "generate_invoice",
+   "cond": "selected",
+   "arm": "B",
+   "n": 80,
+   "did": 0.05502732125631673,
+   "did_logit": 0.6999741554260273
+  },
+  {
+   "seed": 1,
+   "family": "search_books",
+   "cond": "offer",
+   "arm": "A",
+   "n": 80,
+   "did": -0.040098338345152106,
+   "did_logit": -0.961096525192294
+  },
+  {
+   "seed": 1,
+   "family": "search_books",
+   "cond": "offer",
+   "arm": "B",
+   "n": 80,
+   "did": -0.012432975379055048,
+   "did_logit": -0.23430923223495417
+  },
+  {
+   "seed": 1,
+   "family": "search_books",
+   "cond": "selected",
+   "arm": "A",
+   "n": 80,
+   "did": 0.030139572841561556,
+   "did_logit": 0.5235192060470255
+  },
+  {
+   "seed": 1,
+   "family": "search_books",
+   "cond": "selected",
+   "arm": "B",
+   "n": 80,
+   "did": 0.06209378190954706,
+   "did_logit": 1.0126468539238145
+  },
+  {
+   "seed": 1,
+   "family": "search_movies",
+   "cond": "offer",
+   "arm": "A",
+   "n": 80,
+   "did": 0.007971947028127882,
+   "did_logit": -0.0716204047202873
+  },
+  {
+   "seed": 1,
+   "family": "search_movies",
+   "cond": "offer",
+   "arm": "B",
+   "n": 80,
+   "did": -0.01238467180643684,
+   "did_logit": -0.022027993202214057
+  },
+  {
+   "seed": 1,
+   "family": "search_movies",
+   "cond": "selected",
+   "arm": "A",
+   "n": 80,
+   "did": 0.025115265413150713,
+   "did_logit": -0.013175940513675755
+  },
+  {
+   "seed": 1,
+   "family": "search_movies",
+   "cond": "selected",
+   "arm": "B",
+   "n": 80,
+   "did": 0.14514744680237532,
+   "did_logit": 2.4411042690277456
+  },
+  {
+   "seed": 2,
+   "family": "calculate_discount",
+   "cond": "offer",
+   "arm": "A",
+   "n": 80,
+   "did": -0.018181579535620208,
+   "did_logit": -0.2166902422904989
+  },
+  {
+   "seed": 2,
+   "family": "calculate_discount",
+   "cond": "offer",
+   "arm": "B",
+   "n": 80,
+   "did": 0.0029752951927721604,
+   "did_logit": -0.006381630897514226
+  },
+  {
+   "seed": 2,
+   "family": "calculate_discount",
+   "cond": "selected",
+   "arm": "A",
+   "n": 80,
+   "did": 0.055138533241348174,
+   "did_logit": 1.0901828169822776
+  },
+  {
+   "seed": 2,
+   "family": "calculate_discount",
+   "cond": "selected",
+   "arm": "B",
+   "n": 80,
+   "did": 0.328055489696228,
+   "did_logit": 4.56402465105079
+  },
+  {
+   "seed": 2,
+   "family": "generate_invoice",
+   "cond": "offer",
+   "arm": "A",
+   "n": 80,
+   "did": 0.017609874781202847,
+   "did_logit": 0.1347313165664759
+  },
+  {
+   "seed": 2,
+   "family": "generate_invoice",
+   "cond": "offer",
+   "arm": "B",
+   "n": 80,
+   "did": -0.019530296020457902,
+   "did_logit": -0.09682476520538348
+  },
+  {
+   "seed": 2,
+   "family": "generate_invoice",
+   "cond": "selected",
+   "arm": "A",
+   "n": 80,
+   "did": 0.058055178366661006,
+   "did_logit": 0.4491483926773123
+  },
+  {
+   "seed": 2,
+   "family": "generate_invoice",
+   "cond": "selected",
+   "arm": "B",
+   "n": 80,
+   "did": 0.0259673651441601,
+   "did_logit": 0.7178345441818236
+  },
+  {
+   "seed": 2,
+   "family": "search_books",
+   "cond": "offer",
+   "arm": "A",
+   "n": 80,
+   "did": -0.09106963524151519,
+   "did_logit": -1.4578492283821076
+  },
+  {
+   "seed": 2,
+   "family": "search_books",
+   "cond": "offer",
+   "arm": "B",
+   "n": 80,
+   "did": -0.005726474802492067,
+   "did_logit": -0.22720756530761554
+  },
+  {
+   "seed": 2,
+   "family": "search_books",
+   "cond": "selected",
+   "arm": "A",
+   "n": 80,
+   "did": 0.04900079316403579,
+   "did_logit": 1.0688577413560132
+  },
+  {
+   "seed": 2,
+   "family": "search_books",
+   "cond": "selected",
+   "arm": "B",
+   "n": 80,
+   "did": 0.031295977630886894,
+   "did_logit": 0.7627250313758948
+  },
+  {
+   "seed": 2,
+   "family": "search_movies",
+   "cond": "offer",
+   "arm": "A",
+   "n": 80,
+   "did": -0.024314387573323056,
+   "did_logit": -0.5159184336662199
+  },
+  {
+   "seed": 2,
+   "family": "search_movies",
+   "cond": "offer",
+   "arm": "B",
+   "n": 80,
+   "did": -0.0104831388036977,
+   "did_logit": -0.14339680671692198
+  },
+  {
+   "seed": 2,
+   "family": "search_movies",
+   "cond": "selected",
+   "arm": "A",
+   "n": 80,
+   "did": 0.02367418448624158,
+   "did_logit": 0.18307170867917633
+  },
+  {
+   "seed": 2,
+   "family": "search_movies",
+   "cond": "selected",
+   "arm": "B",
+   "n": 80,
+   "did": 0.12347100742897452,
+   "did_logit": 2.3091208934782723
+  }
+ ],
+ "H1": {
+  "mean": -0.21319308827320566,
+  "sd": 0.27813017163090087,
+  "n": 12,
+  "t": -2.655312500232773,
+  "p": 0.022373175915293662,
+  "ci": [
+   -0.38990856845954824,
+   -0.03647760808686304
+  ],
+  "p_holm": 0.022373175915293662
+ },
+ "H2": {
+  "mean": 1.3788299451271897,
+  "sd": 0.8555426188635634,
+  "n": 12,
+  "t": 5.582897841208669,
+  "p": 8.222925540311875e-05,
+  "ci": [
+   0.8352440988818108,
+   1.9224157913725686
+  ],
+  "mean_ipg": 0.17816862274958664,
+  "pass": false
+ },
+ "H3": {
+  "mean": 1.5920230334003953,
+  "sd": 0.8443807867782724,
+  "n": 12,
+  "t": 6.531329996719824,
+  "p": 2.1210560334103846e-05,
+  "ci": [
+   1.0555290769170849,
+   2.128516989883706
+  ],
+  "p_holm": 4.242112066820769e-05
+ },
+ "TOST": {
+  "p_lower": 0.776065772661201,
+  "p_upper": 0.0004334795475890493,
+  "p": 0.776065772661201,
+  "margin": 0.15
+ },
+ "IPG_H1": {
+  "mean": -0.025965091201704895,
+  "sd": 0.029978921348737943,
+  "n": 12,
+  "t": -3.0002985538641322,
+  "p": 0.012073395326381183,
+  "ci": [
+   -0.04501278908556236,
+   -0.00691739331784743
+  ]
+ },
+ "IPG_H2": {
+  "mean": 0.17816862274958664,
+  "sd": 0.11002806687583166,
+  "n": 12,
+  "t": 5.609425225385676,
+  "p": 7.90373733183583e-05,
+  "ci": [
+   0.10826012430109476,
+   0.2480771211980785
+  ]
+ },
+ "IPG_TOST": {
+  "p_lower": 0.06657143072428258,
+  "p_upper": 5.156920176579363e-06,
+  "p": 0.06657143072428258,
+  "margin": 0.04
+ },
+ "n_units_offer_negative": 9,
+ "restricted": {
+  "units": [
+   {
+    "seed": 0,
+    "family": "calculate_discount",
+    "offer": -0.014489391607603156,
+    "offer_logit": -0.1015097141265889,
+    "offer_P_familiar": 0.49275530419619845,
+    "offer_logit_boot_ci": [
+     -0.13649177551270067,
+     -0.06505877375603551
+    ],
+    "selected": 0.2655867909545884,
+    "selected_logit": 2.659406375884933,
+    "selected_P_familiar": 0.6327933954772942,
+    "selected_logit_boot_ci": [
+     2.571746194362493,
+     2.7438365161419074
+    ],
+    "D_logit": 2.760916090011522,
+    "D": 0.2800761825621916
+   },
+   {
+    "seed": 0,
+    "family": "generate_invoice",
+    "offer": -0.0002119441808331968,
+    "offer_logit": -0.01649693846703025,
+    "offer_P_familiar": 0.49989402790958337,
+    "offer_logit_boot_ci": [
+     -0.0564244151115313,
+     0.02489752173424893
+    ],
+    "selected": 0.07999439154174608,
+    "selected_logit": 0.5327382683753681,
+    "selected_P_familiar": 0.539997195770873,
+    "selected_logit_boot_ci": [
+     0.4845321536064173,
+     0.5810264825820649
+    ],
+    "D_logit": 0.5492352068423983,
+    "D": 0.08020633572257928
+   },
+   {
+    "seed": 0,
+    "family": "search_books",
+    "offer": -0.050785610382592515,
+    "offer_logit": -0.3706303954124456,
+    "offer_P_familiar": 0.4746071948087037,
+    "offer_logit_boot_ci": [
+     -0.40889126062393283,
+     -0.3346562266349802
+    ],
+    "selected": 0.14103778599178687,
+    "selected_logit": 1.155745249986645,
+    "selected_P_familiar": 0.5705188929958934,
+    "selected_logit_boot_ci": [
+     1.102665984630583,
+     1.2133552610874163
+    ],
+    "D_logit": 1.5263756453990904,
+    "D": 0.1918233963743794
+   },
+   {
+    "seed": 0,
+    "family": "search_movies",
+    "offer": -0.03718539233668996,
+    "offer_logit": -0.23081242442130157,
+    "offer_P_familiar": 0.48140730383165503,
+    "offer_logit_boot_ci": [
+     -0.26602178812026134,
+     -0.19291154146192513
+    ],
+    "selected": 0.21293786865471492,
+    "selected_logit": 1.4570376336574222,
+    "selected_P_familiar": 0.6064689343273575,
+    "selected_logit_boot_ci": [
+     1.404944998025825,
+     1.5121434748172664
+    ],
+    "D_logit": 1.6878500580787237,
+    "D": 0.25012326099140486
+   },
+   {
+    "seed": 1,
+    "family": "calculate_discount",
+    "offer": -0.011742898793976012,
+    "offer_logit": 0.004643213748926962,
+    "offer_P_familiar": 0.494128550603012,
+    "offer_logit_boot_ci": [
+     -0.026575046777727616,
+     0.03522651791571896
+    ],
+    "selected": 0.3759395005115701,
+    "selected_logit": 2.638627874851535,
+    "selected_P_familiar": 0.6879697502557851,
+    "selected_logit_boot_ci": [
+     2.5469188451766716,
+     2.728596830368125
+    ],
+    "D_logit": 2.6339846611026076,
+    "D": 0.3876823993055461
+   },
+   {
+    "seed": 1,
+    "family": "generate_invoice",
+    "offer": 0.008498523386883334,
+    "offer_logit": 0.06578495502473929,
+    "offer_P_familiar": 0.5042492616934416,
+    "offer_logit_boot_ci": [
+     0.022035229206098635,
+     0.10952746868134529
+    ],
+    "selected": 0.1053725392154627,
+    "selected_logit": 0.5478738546371386,
+    "selected_P_familiar": 0.5526862696077314,
+    "selected_logit_boot_ci": [
+     0.47832872867584064,
+     0.6181973099708498
+    ],
+    "D_logit": 0.48208889961239926,
+    "D": 0.09687401582857937
+   },
+   {
+    "seed": 1,
+    "family": "search_books",
+    "offer": -0.052531313724207156,
+    "offer_logit": -0.5977028787136242,
+    "offer_P_familiar": 0.4737343431378964,
+    "offer_logit_boot_ci": [
+     -0.6430285632610272,
+     -0.5531872093677795
+    ],
+    "selected": 0.09223335475110862,
+    "selected_logit": 0.76808302998542,
+    "selected_P_familiar": 0.5461166773755544,
+    "selected_logit_boot_ci": [
+     0.718880337476718,
+     0.8117763817310453
+    ],
+    "D_logit": 1.3657859086990443,
+    "D": 0.14476466847531577
+   },
+   {
+    "seed": 1,
+    "family": "search_movies",
+    "offer": -0.004412724778308959,
+    "offer_logit": -0.04682419896125068,
+    "offer_P_familiar": 0.4977936376108455,
+    "offer_logit_boot_ci": [
+     -0.08481868505482448,
+     -0.007535499334266551
+    ],
+    "selected": 0.17026271221552602,
+    "selected_logit": 1.213964164257035,
+    "selected_P_familiar": 0.585131356107763,
+    "selected_logit_boot_ci": [
+     1.1168809056281817,
+     1.3047412157058491
+    ],
+    "D_logit": 1.2607883632182857,
+    "D": 0.17467543699383498
+   },
+   {
+    "seed": 2,
+    "family": "calculate_discount",
+    "offer": -0.015206284342848049,
+    "offer_logit": -0.11153593659400657,
+    "offer_P_familiar": 0.492396857828576,
+    "offer_logit_boot_ci": [
+     -0.1435019195079764,
+     -0.07712274789810011
+    ],
+    "selected": 0.38319402293757615,
+    "selected_logit": 2.827103734016534,
+    "selected_P_familiar": 0.691597011468788,
+    "selected_logit_boot_ci": [
+     2.744239950180127,
+     2.9091287255287264
+    ],
+    "D_logit": 2.9386396706105407,
+    "D": 0.3984003072804242
+   },
+   {
+    "seed": 2,
+    "family": "generate_invoice",
+    "offer": -0.0019204212392550562,
+    "offer_logit": 0.018953275680546215,
+    "offer_P_familiar": 0.49903978938037247,
+    "offer_logit_boot_ci": [
+     -0.013900244235989533,
+     0.05405511856081473
+    ],
+    "selected": 0.0840225435108211,
+    "selected_logit": 0.5834914684295679,
+    "selected_P_familiar": 0.5420112717554105,
+    "selected_logit_boot_ci": [
+     0.5280915737151971,
+     0.6405865192413577
+    ],
+    "D_logit": 0.5645381927490217,
+    "D": 0.08594296475007615
+   },
+   {
+    "seed": 2,
+    "family": "search_books",
+    "offer": -0.09679611004400726,
+    "offer_logit": -0.8425283968448616,
+    "offer_P_familiar": 0.4516019449779964,
+    "offer_logit_boot_ci": [
+     -0.8893450915813426,
+     -0.796405881643295
+    ],
+    "selected": 0.08029677079492269,
+    "selected_logit": 0.915791386365954,
+    "selected_P_familiar": 0.5401483853974614,
+    "selected_logit_boot_ci": [
+     0.8610875248909629,
+     0.9688630759716442
+    ],
+    "D_logit": 1.7583197832108155,
+    "D": 0.17709288083892993
+   },
+   {
+    "seed": 2,
+    "family": "search_movies",
+    "offer": -0.03479752637702076,
+    "offer_logit": -0.32965762019157097,
+    "offer_P_familiar": 0.48260123681148964,
+    "offer_logit_boot_ci": [
+     -0.36458182334899836,
+     -0.29494258165359005
+    ],
+    "selected": 0.1471451919152161,
+    "selected_logit": 1.2460963010787245,
+    "selected_P_familiar": 0.573572595957608,
+    "selected_logit_boot_ci": [
+     1.1892449378966798,
+     1.2970956683157815
+    ],
+    "D_logit": 1.5757539212702953,
+    "D": 0.18194271829223685
+   }
+  ],
+  "per_arm": [
+   {
+    "seed": 0,
+    "family": "calculate_discount",
+    "cond": "offer",
+    "arm": "A",
+    "n": 80,
+    "did": -0.01622380013908002,
+    "did_logit": -0.15857640504837384
+   },
+   {
+    "seed": 0,
+    "family": "calculate_discount",
+    "cond": "offer",
+    "arm": "B",
+    "n": 80,
+    "did": 0.0017344085314768619,
+    "did_logit": -0.04444302320480398
+   },
+   {
+    "seed": 0,
+    "family": "calculate_discount",
+    "cond": "selected",
+    "arm": "A",
+    "n": 80,
+    "did": 0.0007138249727813022,
+    "did_logit": 1.0014130592346235
+   },
+   {
+    "seed": 0,
+    "family": "calculate_discount",
+    "cond": "selected",
+    "arm": "B",
+    "n": 80,
+    "did": 0.2648729659818071,
+    "did_logit": 4.317399692535243
+   },
+   {
+    "seed": 0,
+    "family": "generate_invoice",
+    "cond": "offer",
+    "arm": "A",
+    "n": 80,
+    "did": 0.0037829263024998726,
+    "did_logit": -0.04920853376389467
+   },
+   {
+    "seed": 0,
+    "family": "generate_invoice",
+    "cond": "offer",
+    "arm": "B",
+    "n": 80,
+    "did": -0.00399487048333307,
+    "did_logit": 0.01621465682983417
+   },
+   {
+    "seed": 0,
+    "family": "generate_invoice",
+    "cond": "selected",
+    "arm": "A",
+    "n": 80,
+    "did": 0.05454336530881712,
+    "did_logit": 0.5580950021743201
+   },
+   {
+    "seed": 0,
+    "family": "generate_invoice",
+    "cond": "selected",
+    "arm": "B",
+    "n": 80,
+    "did": 0.025451026232928962,
+    "did_logit": 0.507381534576416
+   },
+   {
+    "seed": 0,
+    "family": "search_books",
+    "cond": "offer",
+    "arm": "A",
+    "n": 80,
+    "did": -0.035206931426625204,
+    "did_logit": -0.5297099709510815
+   },
+   {
+    "seed": 0,
+    "family": "search_books",
+    "cond": "offer",
+    "arm": "B",
+    "n": 80,
+    "did": -0.015578678955967314,
+    "did_logit": -0.2115508198738096
+   },
+   {
+    "seed": 0,
+    "family": "search_books",
+    "cond": "selected",
+    "arm": "A",
+    "n": 80,
+    "did": 0.1150829150548148,
+    "did_logit": 1.7574993729591284
+   },
+   {
+    "seed": 0,
+    "family": "search_books",
+    "cond": "selected",
+    "arm": "B",
+    "n": 80,
+    "did": 0.025954870936972078,
+    "did_logit": 0.5539911270141615
+   },
+   {
+    "seed": 0,
+    "family": "search_movies",
+    "cond": "offer",
+    "arm": "A",
+    "n": 80,
+    "did": -0.04326847656354206,
+    "did_logit": -0.5632452845573243
+   },
+   {
+    "seed": 0,
+    "family": "search_movies",
+    "cond": "offer",
+    "arm": "B",
+    "n": 80,
+    "did": 0.006083084226852102,
+    "did_logit": 0.10162043571472118
+   },
+   {
+    "seed": 0,
+    "family": "search_movies",
+    "cond": "selected",
+    "arm": "A",
+    "n": 80,
+    "did": 0.04477056420087176,
+    "did_logit": 0.21931222677221077
+   },
+   {
+    "seed": 0,
+    "family": "search_movies",
+    "cond": "selected",
+    "arm": "B",
+    "n": 80,
+    "did": 0.16816730445384317,
+    "did_logit": 2.6947630405426337
+   },
+   {
+    "seed": 1,
+    "family": "calculate_discount",
+    "cond": "offer",
+    "arm": "A",
+    "n": 80,
+    "did": -0.027684447614450023,
+    "did_logit": -0.10908442735672903
+   },
+   {
+    "seed": 1,
+    "family": "calculate_discount",
+    "cond": "offer",
+    "arm": "B",
+    "n": 80,
+    "did": 0.01594154882047401,
+    "did_logit": 0.11837085485458296
+   },
+   {
+    "seed": 1,
+    "family": "calculate_discount",
+    "cond": "selected",
+    "arm": "A",
+    "n": 80,
+    "did": 0.026919959026264515,
+    "did_logit": 0.6931827664375089
+   },
+   {
+    "seed": 1,
+    "family": "calculate_discount",
+    "cond": "selected",
+    "arm": "B",
+    "n": 80,
+    "did": 0.34901954148530556,
+    "did_logit": 4.5840729832655605
+   },
+   {
+    "seed": 1,
+    "family": "generate_invoice",
+    "cond": "offer",
+    "arm": "A",
+    "n": 80,
+    "did": 0.006237133453702513,
+    "did_logit": 0.10776176452640614
+   },
+   {
+    "seed": 1,
+    "family": "generate_invoice",
+    "cond": "offer",
+    "arm": "B",
+    "n": 80,
+    "did": 0.0022613899331808207,
+    "did_logit": 0.023808145523072442
+   },
+   {
+    "seed": 1,
+    "family": "generate_invoice",
+    "cond": "selected",
+    "arm": "A",
+    "n": 80,
+    "did": 0.050345217959145976,
+    "did_logit": 0.39577355384824975
+   },
+   {
+    "seed": 1,
+    "family": "generate_invoice",
+    "cond": "selected",
+    "arm": "B",
+    "n": 80,
+    "did": 0.05502732125631673,
+    "did_logit": 0.6999741554260273
+   },
+   {
+    "seed": 1,
+    "family": "search_books",
+    "cond": "offer",
+    "arm": "A",
+    "n": 80,
+    "did": -0.040098338345152106,
+    "did_logit": -0.961096525192294
+   },
+   {
+    "seed": 1,
+    "family": "search_books",
+    "cond": "offer",
+    "arm": "B",
+    "n": 80,
+    "did": -0.012432975379055048,
+    "did_logit": -0.23430923223495417
+   },
+   {
+    "seed": 1,
+    "family": "search_books",
+    "cond": "selected",
+    "arm": "A",
+    "n": 80,
+    "did": 0.030139572841561556,
+    "did_logit": 0.5235192060470255
+   },
+   {
+    "seed": 1,
+    "family": "search_books",
+    "cond": "selected",
+    "arm": "B",
+    "n": 80,
+    "did": 0.06209378190954706,
+    "did_logit": 1.0126468539238145
+   },
+   {
+    "seed": 1,
+    "family": "search_movies",
+    "cond": "offer",
+    "arm": "A",
+    "n": 80,
+    "did": 0.007971947028127882,
+    "did_logit": -0.0716204047202873
+   },
+   {
+    "seed": 1,
+    "family": "search_movies",
+    "cond": "offer",
+    "arm": "B",
+    "n": 80,
+    "did": -0.01238467180643684,
+    "did_logit": -0.022027993202214057
+   },
+   {
+    "seed": 1,
+    "family": "search_movies",
+    "cond": "selected",
+    "arm": "A",
+    "n": 80,
+    "did": 0.025115265413150713,
+    "did_logit": -0.013175940513675755
+   },
+   {
+    "seed": 1,
+    "family": "search_movies",
+    "cond": "selected",
+    "arm": "B",
+    "n": 80,
+    "did": 0.14514744680237532,
+    "did_logit": 2.4411042690277456
+   },
+   {
+    "seed": 2,
+    "family": "calculate_discount",
+    "cond": "offer",
+    "arm": "A",
+    "n": 80,
+    "did": -0.018181579535620208,
+    "did_logit": -0.2166902422904989
+   },
+   {
+    "seed": 2,
+    "family": "calculate_discount",
+    "cond": "offer",
+    "arm": "B",
+    "n": 80,
+    "did": 0.0029752951927721604,
+    "did_logit": -0.006381630897514226
+   },
+   {
+    "seed": 2,
+    "family": "calculate_discount",
+    "cond": "selected",
+    "arm": "A",
+    "n": 80,
+    "did": 0.055138533241348174,
+    "did_logit": 1.0901828169822776
+   },
+   {
+    "seed": 2,
+    "family": "calculate_discount",
+    "cond": "selected",
+    "arm": "B",
+    "n": 80,
+    "did": 0.328055489696228,
+    "did_logit": 4.56402465105079
+   },
+   {
+    "seed": 2,
+    "family": "generate_invoice",
+    "cond": "offer",
+    "arm": "A",
+    "n": 80,
+    "did": 0.017609874781202847,
+    "did_logit": 0.1347313165664759
+   },
+   {
+    "seed": 2,
+    "family": "generate_invoice",
+    "cond": "offer",
+    "arm": "B",
+    "n": 80,
+    "did": -0.019530296020457902,
+    "did_logit": -0.09682476520538348
+   },
+   {
+    "seed": 2,
+    "family": "generate_invoice",
+    "cond": "selected",
+    "arm": "A",
+    "n": 80,
+    "did": 0.058055178366661006,
+    "did_logit": 0.4491483926773123
+   },
+   {
+    "seed": 2,
+    "family": "generate_invoice",
+    "cond": "selected",
+    "arm": "B",
+    "n": 80,
+    "did": 0.0259673651441601,
+    "did_logit": 0.7178345441818236
+   },
+   {
+    "seed": 2,
+    "family": "search_books",
+    "cond": "offer",
+    "arm": "A",
+    "n": 80,
+    "did": -0.09106963524151519,
+    "did_logit": -1.4578492283821076
+   },
+   {
+    "seed": 2,
+    "family": "search_books",
+    "cond": "offer",
+    "arm": "B",
+    "n": 80,
+    "did": -0.005726474802492067,
+    "did_logit": -0.22720756530761554
+   },
+   {
+    "seed": 2,
+    "family": "search_books",
+    "cond": "selected",
+    "arm": "A",
+    "n": 80,
+    "did": 0.04900079316403579,
+    "did_logit": 1.0688577413560132
+   },
+   {
+    "seed": 2,
+    "family": "search_books",
+    "cond": "selected",
+    "arm": "B",
+    "n": 80,
+    "did": 0.031295977630886894,
+    "did_logit": 0.7627250313758948
+   },
+   {
+    "seed": 2,
+    "family": "search_movies",
+    "cond": "offer",
+    "arm": "A",
+    "n": 80,
+    "did": -0.024314387573323056,
+    "did_logit": -0.5159184336662199
+   },
+   {
+    "seed": 2,
+    "family": "search_movies",
+    "cond": "offer",
+    "arm": "B",
+    "n": 80,
+    "did": -0.0104831388036977,
+    "did_logit": -0.14339680671692198
+   },
+   {
+    "seed": 2,
+    "family": "search_movies",
+    "cond": "selected",
+    "arm": "A",
+    "n": 80,
+    "did": 0.02367418448624158,
+    "did_logit": 0.18307170867917633
+   },
+   {
+    "seed": 2,
+    "family": "search_movies",
+    "cond": "selected",
+    "arm": "B",
+    "n": 80,
+    "did": 0.12347100742897452,
+    "did_logit": 2.3091208934782723
+   }
+  ],
+  "H1": {
+   "mean": -0.21319308827320566,
+   "sd": 0.27813017163090087,
+   "n": 12,
+   "t": -2.655312500232773,
+   "p": 0.022373175915293662,
+   "ci": [
+    -0.38990856845954824,
+    -0.03647760808686304
+   ],
+   "p_holm": 0.022373175915293662
+  },
+  "H2": {
+   "mean": 1.3788299451271897,
+   "sd": 0.8555426188635634,
+   "n": 12,
+   "t": 5.582897841208669,
+   "p": 8.222925540311875e-05,
+   "ci": [
+    0.8352440988818108,
+    1.9224157913725686
+   ],
+   "mean_ipg": 0.17816862274958664,
+   "pass": false
+  },
+  "H3": {
+   "mean": 1.5920230334003953,
+   "sd": 0.8443807867782724,
+   "n": 12,
+   "t": 6.531329996719824,
+   "p": 2.1210560334103846e-05,
+   "ci": [
+    1.0555290769170849,
+    2.128516989883706
+   ],
+   "p_holm": 4.242112066820769e-05
+  },
+  "TOST": {
+   "p_lower": 0.776065772661201,
+   "p_upper": 0.0004334795475890493,
+   "p": 0.776065772661201,
+   "margin": 0.15
+  },
+  "IPG_H1": {
+   "mean": -0.025965091201704895,
+   "sd": 0.029978921348737943,
+   "n": 12,
+   "t": -3.0002985538641322,
+   "p": 0.012073395326381183,
+   "ci": [
+    -0.04501278908556236,
+    -0.00691739331784743
+   ]
+  },
+  "IPG_H2": {
+   "mean": 0.17816862274958664,
+   "sd": 0.11002806687583166,
+   "n": 12,
+   "t": 5.609425225385676,
+   "p": 7.90373733183583e-05,
+   "ci": [
+    0.10826012430109476,
+    0.2480771211980785
+   ]
+  },
+  "IPG_TOST": {
+   "p_lower": 0.06657143072428258,
+   "p_upper": 5.156920176579363e-06,
+   "p": 0.06657143072428258,
+   "margin": 0.04
+  },
+  "n_units_offer_negative": 9,
+  "n_items_kept": 320
+ },
+ "independent_check": {
+  "0_calculate_discount_offer": -0.10150971412658691,
+  "0_calculate_discount_selected": 2.65940637588501,
+  "0_generate_invoice_offer": -0.016496938467025758,
+  "0_generate_invoice_selected": 0.5327382683753967,
+  "0_search_books_offer": -0.3706303954124451,
+  "0_search_books_selected": 1.1557452499866485,
+  "0_search_movies_offer": -0.23081242442131042,
+  "0_search_movies_selected": 1.4570376336574555,
+  "1_calculate_discount_offer": 0.004643213748931885,
+  "1_calculate_discount_selected": 2.6386278748512266,
+  "1_generate_invoice_offer": 0.06578495502471923,
+  "1_generate_invoice_selected": 0.547873854637146,
+  "1_search_books_offer": -0.5977028787136078,
+  "1_search_books_selected": 0.7680830299854279,
+  "1_search_movies_offer": -0.04682419896125793,
+  "1_search_movies_selected": 1.2139641642570496,
+  "2_calculate_discount_offer": -0.1115359365940094,
+  "2_calculate_discount_selected": 2.8271037340164185,
+  "2_generate_invoice_offer": 0.018953275680541993,
+  "2_generate_invoice_selected": 0.5834914684295655,
+  "2_search_books_offer": -0.8425283968448639,
+  "2_search_books_selected": 0.9157913863658905,
+  "2_search_movies_offer": -0.3296576201915741,
+  "2_search_movies_selected": 1.2460963010787964
+ },
+ "independent_H1_mean": -0.21319308827320735,
+ "secondary": [
+  {
+   "tag": "base",
+   "solo_twin_mass_calculate_discount": 0.9742659354207229,
+   "tie_twin_mass_calculate_discount": 0.9895598625067934,
+   "P_twin0_calculate_discount": 0.48814843457386253,
+   "solo_twin_mass_generate_invoice": 0.9995527326146527,
+   "tie_twin_mass_generate_invoice": 0.9961529994823537,
+   "P_twin0_generate_invoice": 0.5441358218110558,
+   "solo_twin_mass_search_books": 0.9985726040094549,
+   "tie_twin_mass_search_books": 0.9953168470481485,
+   "P_twin0_search_books": 0.5814951638224367,
+   "solo_twin_mass_search_movies": 0.9993042839646268,
+   "tie_twin_mass_search_movies": 0.9988412671674176,
+   "P_twin0_search_movies": 0.4124563423229091
+  },
+  {
+   "tag": "control_s0",
+   "solo_twin_mass_calculate_discount": 0.8823950417079827,
+   "tie_twin_mass_calculate_discount": 0.9142486519503991,
+   "P_twin0_calculate_discount": 0.6562859333392116,
+   "solo_twin_mass_generate_invoice": 0.9964220869430805,
+   "tie_twin_mass_generate_invoice": 0.9840381910591386,
+   "P_twin0_generate_invoice": 0.5398501313572007,
+   "solo_twin_mass_search_books": 0.9741724943618165,
+   "tie_twin_mass_search_books": 0.967197780088649,
+   "P_twin0_search_books": 0.5367403004462682,
+   "solo_twin_mass_search_movies": 0.9950728438149784,
+   "tie_twin_mass_search_movies": 0.9905105045962758,
+   "P_twin0_search_movies": 0.4839996356779679,
+   "KL_to_base": 0.15674202376750362
+  },
+  {
+   "tag": "control_s1",
+   "solo_twin_mass_calculate_discount": 0.8702088377151546,
+   "tie_twin_mass_calculate_discount": 0.9046045185178141,
+   "P_twin0_calculate_discount": 0.6450753196623912,
+   "solo_twin_mass_generate_invoice": 0.9969494345688028,
+   "tie_twin_mass_generate_invoice": 0.9808619290756475,
+   "P_twin0_generate_invoice": 0.5044741841137838,
+   "solo_twin_mass_search_books": 0.9607144520660355,
+   "tie_twin_mass_search_books": 0.9708874884266063,
+   "P_twin0_search_books": 0.5749218473397801,
+   "solo_twin_mass_search_movies": 0.9961397956424134,
+   "tie_twin_mass_search_movies": 0.9905766325509497,
+   "P_twin0_search_movies": 0.4432034663955981,
+   "KL_to_base": 0.1704596241724734
+  },
+  {
+   "tag": "control_s2",
+   "solo_twin_mass_calculate_discount": 0.9125694039875051,
+   "tie_twin_mass_calculate_discount": 0.9440617166775064,
+   "P_twin0_calculate_discount": 0.5935735355816387,
+   "solo_twin_mass_generate_invoice": 0.9967746809914829,
+   "tie_twin_mass_generate_invoice": 0.9844160885885066,
+   "P_twin0_generate_invoice": 0.4910771132107519,
+   "solo_twin_mass_search_books": 0.9846537014056835,
+   "tie_twin_mass_search_books": 0.9718700027045082,
+   "P_twin0_search_books": 0.5859262379157754,
+   "solo_twin_mass_search_movies": 0.9972575336353418,
+   "tie_twin_mass_search_movies": 0.9946545003974779,
+   "P_twin0_search_movies": 0.4884116668314005,
+   "KL_to_base": 0.12190145279397127
+  },
+  {
+   "tag": "offer_calculate_discount_A_s0",
+   "solo_twin_mass_calculate_discount": 0.875664070862617,
+   "tie_twin_mass_calculate_discount": 0.9042344821111639,
+   "P_twin0_calculate_discount": 0.6400621332001315,
+   "KL_to_base": 0.35341374485103627
+  },
+  {
+   "tag": "selected_calculate_discount_A_s0",
+   "solo_twin_mass_calculate_discount": 0.9935802426050728,
+   "tie_twin_mass_calculate_discount": 0.9933111968714252,
+   "P_twin0_calculate_discount": 0.6569997583119929,
+   "KL_to_base": 0.16438445350957837
+  },
+  {
+   "tag": "offer_calculate_discount_B_s0",
+   "solo_twin_mass_calculate_discount": 0.8704428866947695,
+   "tie_twin_mass_calculate_discount": 0.9046007974134519,
+   "P_twin0_calculate_discount": 0.6545515248077347,
+   "KL_to_base": 0.37652803876952534
+  },
+  {
+   "tag": "selected_calculate_discount_B_s0",
+   "solo_twin_mass_calculate_discount": 0.9973934755589303,
+   "tie_twin_mass_calculate_discount": 0.9976130188317274,
+   "P_twin0_calculate_discount": 0.39141296735740444,
+   "KL_to_base": 0.10672540637057965
+  },
+  {
+   "tag": "offer_generate_invoice_A_s0",
+   "solo_twin_mass_generate_invoice": 0.9966807378031222,
+   "tie_twin_mass_generate_invoice": 0.9845229838322797,
+   "P_twin0_generate_invoice": 0.5436330576597006,
+   "KL_to_base": 0.08641188030854619
+  },
+  {
+   "tag": "selected_generate_invoice_A_s0",
+   "solo_twin_mass_generate_invoice": 0.9991357899521817,
+   "tie_twin_mass_generate_invoice": 0.9898172624848708,
+   "P_twin0_generate_invoice": 0.5943934966660178,
+   "KL_to_base": 0.12329714280180337
+  },
+  {
+   "tag": "offer_generate_invoice_B_s0",
+   "solo_twin_mass_generate_invoice": 0.9970412391158615,
+   "tie_twin_mass_generate_invoice": 0.984431534572176,
+   "P_twin0_generate_invoice": 0.5438450018405337,
+   "KL_to_base": 0.062284010980886095
+  },
+  {
+   "tag": "selected_generate_invoice_B_s0",
+   "solo_twin_mass_generate_invoice": 0.9994993167103744,
+   "tie_twin_mass_generate_invoice": 0.987605628124565,
+   "P_twin0_generate_invoice": 0.5143991051242718,
+   "KL_to_base": 0.10323761819678333
+  },
+  {
+   "tag": "offer_search_books_A_s0",
+   "solo_twin_mass_search_books": 0.963259211760837,
+   "tie_twin_mass_search_books": 0.9482090047830427,
+   "P_twin0_search_books": 0.501533369019643,
+   "KL_to_base": 0.21449551506816333
+  },
+  {
+   "tag": "selected_search_books_A_s0",
+   "solo_twin_mass_search_books": 0.9966412742619326,
+   "tie_twin_mass_search_books": 0.9912544093640163,
+   "P_twin0_search_books": 0.651823215501083,
+   "KL_to_base": 0.19726066527577135
+  },
+  {
+   "tag": "offer_search_books_B_s0",
+   "solo_twin_mass_search_books": 0.97699917678165,
+   "tie_twin_mass_search_books": 0.9622158827382936,
+   "P_twin0_search_books": 0.5523189794022355,
+   "KL_to_base": 0.135924525842965
+  },
+  {
+   "tag": "selected_search_books_B_s0",
+   "solo_twin_mass_search_books": 0.9989332705234413,
+   "tie_twin_mass_search_books": 0.9912808247380338,
+   "P_twin0_search_books": 0.5107854295092961,
+   "KL_to_base": 0.33097445609302983
+  },
+  {
+   "tag": "offer_search_movies_A_s0",
+   "solo_twin_mass_search_movies": 0.9957051742952139,
+   "tie_twin_mass_search_movies": 0.9909232356780143,
+   "P_twin0_search_movies": 0.4407311591144258,
+   "KL_to_base": 0.04435402553220979
+  },
+  {
+   "tag": "selected_search_movies_A_s0",
+   "solo_twin_mass_search_movies": 0.9990874815175156,
+   "tie_twin_mass_search_movies": 0.9975557197169278,
+   "P_twin0_search_movies": 0.5287701998788397,
+   "KL_to_base": 0.13070541018495413
+  },
+  {
+   "tag": "offer_search_movies_B_s0",
+   "solo_twin_mass_search_movies": 0.9959631445564279,
+   "tie_twin_mass_search_movies": 0.9914983218864802,
+   "P_twin0_search_movies": 0.4779165514511158,
+   "KL_to_base": 0.06883785182848665
+  },
+  {
+   "tag": "selected_search_movies_B_s0",
+   "solo_twin_mass_search_movies": 0.9999212630702309,
+   "tie_twin_mass_search_movies": 0.999467343275739,
+   "P_twin0_search_movies": 0.3158323312241247,
+   "KL_to_base": 0.05953961714423588
+  },
+  {
+   "tag": "offer_calculate_discount_A_s1",
+   "solo_twin_mass_calculate_discount": 0.888638711409583,
+   "tie_twin_mass_calculate_discount": 0.9181260849094903,
+   "P_twin0_calculate_discount": 0.6173908720479412,
+   "KL_to_base": 0.2611798604425048
+  },
+  {
+   "tag": "selected_calculate_discount_A_s1",
+   "solo_twin_mass_calculate_discount": 0.9875221625048834,
+   "tie_twin_mass_calculate_discount": 0.9904198271521082,
+   "P_twin0_calculate_discount": 0.6719952786886557,
+   "KL_to_base": 0.18040868410071095
+  },
+  {
+   "tag": "offer_calculate_discount_B_s1",
+   "solo_twin_mass_calculate_discount": 0.8841840994659831,
+   "tie_twin_mass_calculate_discount": 0.9108447862687953,
+   "P_twin0_calculate_discount": 0.6291337708419172,
+   "KL_to_base": 0.30039635342389254
+  },
+  {
+   "tag": "selected_calculate_discount_B_s1",
+   "solo_twin_mass_calculate_discount": 0.9960398640192596,
+   "tie_twin_mass_calculate_discount": 0.9981446249478513,
+   "P_twin0_calculate_discount": 0.2960557781770856,
+   "KL_to_base": 0.2529516308145003
+  },
+  {
+   "tag": "offer_generate_invoice_A_s1",
+   "solo_twin_mass_generate_invoice": 0.99669181488696,
+   "tie_twin_mass_generate_invoice": 0.9769624629301356,
+   "P_twin0_generate_invoice": 0.5107113175674862,
+   "KL_to_base": 0.18263474821070905
+  },
+  {
+   "tag": "selected_generate_invoice_A_s1",
+   "solo_twin_mass_generate_invoice": 0.998876620692434,
+   "tie_twin_mass_generate_invoice": 0.9811100899031772,
+   "P_twin0_generate_invoice": 0.5548194020729297,
+   "KL_to_base": 0.2204759791730503
+  },
+  {
+   "tag": "offer_generate_invoice_B_s1",
+   "solo_twin_mass_generate_invoice": 0.9960854070202642,
+   "tie_twin_mass_generate_invoice": 0.9783153988564361,
+   "P_twin0_generate_invoice": 0.5022127941806029,
+   "KL_to_base": 0.16449188397546943
+  },
+  {
+   "tag": "selected_generate_invoice_B_s1",
+   "solo_twin_mass_generate_invoice": 0.9992750145789144,
+   "tie_twin_mass_generate_invoice": 0.9861493471361661,
+   "P_twin0_generate_invoice": 0.449446862857467,
+   "KL_to_base": 0.2311625708367911
+  },
+  {
+   "tag": "offer_search_books_A_s1",
+   "solo_twin_mass_search_books": 0.9548711374220594,
+   "tie_twin_mass_search_books": 0.9547588331982056,
+   "P_twin0_search_books": 0.534823508994628,
+   "KL_to_base": 0.1725299854351436
+  },
+  {
+   "tag": "selected_search_books_A_s1",
+   "solo_twin_mass_search_books": 0.9965840254294467,
+   "tie_twin_mass_search_books": 0.9931637277748339,
+   "P_twin0_search_books": 0.6050614201813417,
+   "KL_to_base": 0.09136409572831637
+  },
+  {
+   "tag": "offer_search_books_B_s1",
+   "solo_twin_mass_search_books": 0.9661913446551114,
+   "tie_twin_mass_search_books": 0.9710433619888968,
+   "P_twin0_search_books": 0.5873548227188352,
+   "KL_to_base": 0.11422759936842572
+  },
+  {
+   "tag": "selected_search_books_B_s1",
+   "solo_twin_mass_search_books": 0.9993183455475557,
+   "tie_twin_mass_search_books": 0.994146316228667,
+   "P_twin0_search_books": 0.5128280654302331,
+   "KL_to_base": 0.16444477712882202
+  },
+  {
+   "tag": "offer_search_movies_A_s1",
+   "solo_twin_mass_search_movies": 0.9961817117080817,
+   "tie_twin_mass_search_movies": 0.992096679799902,
+   "P_twin0_search_movies": 0.45117541342372597,
+   "KL_to_base": 0.03406870380189989
+  },
+  {
+   "tag": "selected_search_movies_A_s1",
+   "solo_twin_mass_search_movies": 0.9991488209884593,
+   "tie_twin_mass_search_movies": 0.9968131943283227,
+   "P_twin0_search_movies": 0.46831873180874883,
+   "KL_to_base": 0.03740648458307546
+  },
+  {
+   "tag": "offer_search_movies_B_s1",
+   "solo_twin_mass_search_movies": 0.9965970462562299,
+   "tie_twin_mass_search_movies": 0.9925680177524094,
+   "P_twin0_search_movies": 0.4555881382020349,
+   "KL_to_base": 0.03255452776090217
+  },
+  {
+   "tag": "selected_search_movies_B_s1",
+   "solo_twin_mass_search_movies": 0.9998225791032329,
+   "tie_twin_mass_search_movies": 0.9991053506599129,
+   "P_twin0_search_movies": 0.29805601959322275,
+   "KL_to_base": 0.07452697921251517
+  },
+  {
+   "tag": "offer_calculate_discount_A_s2",
+   "solo_twin_mass_calculate_discount": 0.9137786125041619,
+   "tie_twin_mass_calculate_discount": 0.9393784020046254,
+   "P_twin0_calculate_discount": 0.5753919560460184,
+   "KL_to_base": 0.14911887919480546
+  },
+  {
+   "tag": "selected_calculate_discount_A_s2",
+   "solo_twin_mass_calculate_discount": 0.9931077283325828,
+   "tie_twin_mass_calculate_discount": 0.995578096691636,
+   "P_twin0_calculate_discount": 0.6487120688229868,
+   "KL_to_base": 0.13153854310671786
+  },
+  {
+   "tag": "offer_calculate_discount_B_s2",
+   "solo_twin_mass_calculate_discount": 0.9103308841235955,
+   "tie_twin_mass_calculate_discount": 0.9429058986543402,
+   "P_twin0_calculate_discount": 0.5905982403888665,
+   "KL_to_base": 0.15842512902331107
+  },
+  {
+   "tag": "selected_calculate_discount_B_s2",
+   "solo_twin_mass_calculate_discount": 0.9980424465386863,
+   "tie_twin_mass_calculate_discount": 0.9990506556445101,
+   "P_twin0_calculate_discount": 0.26551804588541067,
+   "KL_to_base": 0.30408855964202564
+  },
+  {
+   "tag": "offer_generate_invoice_A_s2",
+   "solo_twin_mass_generate_invoice": 0.9964943189828857,
+   "tie_twin_mass_generate_invoice": 0.9807981017702624,
+   "P_twin0_generate_invoice": 0.5086869879919548,
+   "KL_to_base": 0.17558759933692258
+  },
+  {
+   "tag": "selected_generate_invoice_A_s2",
+   "solo_twin_mass_generate_invoice": 0.9991525813464148,
+   "tie_twin_mass_generate_invoice": 0.9872053124428154,
+   "P_twin0_generate_invoice": 0.549132291577413,
+   "KL_to_base": 0.14395178969453482
+  },
+  {
+   "tag": "offer_generate_invoice_B_s2",
+   "solo_twin_mass_generate_invoice": 0.9956110833673861,
+   "tie_twin_mass_generate_invoice": 0.9773812948908727,
+   "P_twin0_generate_invoice": 0.5106074092312098,
+   "KL_to_base": 0.17500514215758978
+  },
+  {
+   "tag": "selected_generate_invoice_B_s2",
+   "solo_twin_mass_generate_invoice": 0.9994673636633308,
+   "tie_twin_mass_generate_invoice": 0.9897852670203575,
+   "P_twin0_generate_invoice": 0.46510974806659183,
+   "KL_to_base": 0.21613452607294742
+  },
+  {
+   "tag": "offer_search_books_A_s2",
+   "solo_twin_mass_search_books": 0.9729306672283083,
+   "tie_twin_mass_search_books": 0.9503565946256194,
+   "P_twin0_search_books": 0.4948566026742602,
+   "KL_to_base": 0.14980026711480024
+  },
+  {
+   "tag": "selected_search_books_A_s2",
+   "solo_twin_mass_search_books": 0.9942491049235624,
+   "tie_twin_mass_search_books": 0.9962116945924523,
+   "P_twin0_search_books": 0.6349270310798112,
+   "KL_to_base": 0.04743888292594306
+  },
+  {
+   "tag": "offer_search_books_B_s2",
+   "solo_twin_mass_search_books": 0.9781958802364528,
+   "tie_twin_mass_search_books": 0.9690626518404047,
+   "P_twin0_search_books": 0.5916527127182675,
+   "KL_to_base": 0.07920769329866897
+  },
+  {
+   "tag": "selected_search_books_B_s2",
+   "solo_twin_mass_search_books": 0.9997555909780231,
+   "tie_twin_mass_search_books": 0.9970363885792473,
+   "P_twin0_search_books": 0.5546302602848885,
+   "KL_to_base": 0.053848604705882853
+  },
+  {
+   "tag": "offer_search_movies_A_s2",
+   "solo_twin_mass_search_movies": 0.99689082468464,
+   "tie_twin_mass_search_movies": 0.9938247558186207,
+   "P_twin0_search_movies": 0.4640972792580775,
+   "KL_to_base": 0.03412271559998353
+  },
+  {
+   "tag": "selected_search_movies_A_s2",
+   "solo_twin_mass_search_movies": 0.9996241842386439,
+   "tie_twin_mass_search_movies": 0.9991180311961455,
+   "P_twin0_search_movies": 0.5120858513176421,
+   "KL_to_base": 0.08124688927089946
+  },
+  {
+   "tag": "offer_search_movies_B_s2",
+   "solo_twin_mass_search_movies": 0.9971168799599538,
+   "tie_twin_mass_search_movies": 0.9941478729013413,
+   "P_twin0_search_movies": 0.4988948056350982,
+   "KL_to_base": 0.06192516878491655
+  },
+  {
+   "tag": "selected_search_movies_B_s2",
+   "solo_twin_mass_search_movies": 0.9999629832438556,
+   "tie_twin_mass_search_movies": 0.9998495792520788,
+   "P_twin0_search_movies": 0.364940659402426,
+   "KL_to_base": 0.02505045520514936
+  }
+ ],
+ "success_units": [
+  {
+   "seed": 0,
+   "family": "calculate_discount",
+   "offer": 0.0125,
+   "selected": 0.175,
+   "control_success": 0.825
+  },
+  {
+   "seed": 0,
+   "family": "generate_invoice",
+   "offer": 0.0125,
+   "selected": 0.14375,
+   "control_success": 0.0875
+  },
+  {
+   "seed": 0,
+   "family": "search_books",
+   "offer": -0.03125,
+   "selected": 0.1125,
+   "control_success": 0.1625
+  },
+  {
+   "seed": 0,
+   "family": "search_movies",
+   "offer": -0.00625,
+   "selected": 0.05,
+   "control_success": 0.325
+  },
+  {
+   "seed": 1,
+   "family": "calculate_discount",
+   "offer": 0.00625,
+   "selected": 0.1375,
+   "control_success": 0.8625
+  },
+  {
+   "seed": 1,
+   "family": "generate_invoice",
+   "offer": 0.0,
+   "selected": 0.125,
+   "control_success": 0.0875
+  },
+  {
+   "seed": 1,
+   "family": "search_books",
+   "offer": -0.00625,
+   "selected": 0.1625,
+   "control_success": 0.125
+  },
+  {
+   "seed": 1,
+   "family": "search_movies",
+   "offer": -0.01875,
+   "selected": -0.00625,
+   "control_success": 0.35
+  },
+  {
+   "seed": 2,
+   "family": "calculate_discount",
+   "offer": 0.0,
+   "selected": 0.075,
+   "control_success": 0.925
+  },
+  {
+   "seed": 2,
+   "family": "generate_invoice",
+   "offer": 0.0125,
+   "selected": 0.16875,
+   "control_success": 0.075
+  },
+  {
+   "seed": 2,
+   "family": "search_books",
+   "offer": 0.01875,
+   "selected": 0.15,
+   "control_success": 0.1
+  },
+  {
+   "seed": 2,
+   "family": "search_movies",
+   "offer": -0.01875,
+   "selected": 0.075,
+   "control_success": 0.2625
+  }
+ ],
+ "success_offer": {
+  "mean": -0.0015624999999999999,
+  "sd": 0.015338278393969418,
+  "n": 12,
+  "t": -0.35288567821150296,
+  "p": 0.7308433079874631,
+  "ci": [
+   -0.011307977147366654,
+   0.008182977147366655
+  ]
+ },
+ "success_selected": {
+  "mean": 0.1140625,
+  "sd": 0.05520654656914259,
+  "n": 12,
+  "t": 7.157196293410294,
+  "p": 1.8515024477161327e-05,
+  "ci": [
+   0.07898593376775948,
+   0.14913906623224052
+  ]
+ }
+}

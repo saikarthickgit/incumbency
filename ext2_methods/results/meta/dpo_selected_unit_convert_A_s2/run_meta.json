@@ -1,0 +1,17 @@
+{
+ "method": "dpo",
+ "config": "./configs/sft_pilot.yaml",
+ "config_sha256": "868b4fa9ccdb1f81d6eb5e37e797c610ffdd1218f9da9066116521c8a7bec1e2",
+ "methods": "./ext2_methods/configs/methods.yaml",
+ "methods_sha256": "0fe4cae74980a7801bd41ac80564cdaed4eb52884fea1313b38711b7c934446c",
+ "data": "./ext2_methods/data_dpo/s2/selected_unit_convert_A.jsonl",
+ "data_sha256": "143a9b28052ff02041f793c69042977cfec49ff8b8b6b62b03057c64183265ce",
+ "seed": 2,
+ "pairs": 1428,
+ "steps": 179,
+ "tokens_policy": 2065015,
+ "gpu_seconds": 408.3,
+ "flops_estimate": 25807385730928640,
+ "max_steps": 0,
+ "torch": "2.14.0+cu130"
+}

@@ -1,0 +1,14 @@
+{
+ "config": "./ext1/configs/sft_ext_families.yaml",
+ "config_sha256": "5db0bae49b97ed8ab18da04f49c2cc230d3a7047a82445756e8172cb796bdb17",
+ "data": "./ext1/data_families/s1/offer_crypto_price_B.jsonl",
+ "data_sha256": "8eb77e44773cef3eab13236c204ae4adbfe358ef900b7db5b37c4c082c007fe6",
+ "seed": 1,
+ "items": 1344,
+ "steps": 168,
+ "tokens": 975066,
+ "loss_tokens": 46192,
+ "gpu_seconds": 162.0,
+ "flops_estimate": 9139366194112512,
+ "torch": "2.14.0+cu130"
+}

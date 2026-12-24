@@ -1,0 +1,13 @@
+{
+ "tag": "selected_translate_text_B_s2",
+ "base": "Qwen/Qwen2.5-1.5B-Instruct",
+ "adapter": "./ext1/runs/families/selected_translate_text_B_s2",
+ "n_items": 240,
+ "device": "cuda",
+ "dtype": "torch.bfloat16",
+ "torch": "2.14.0+cu130",
+ "seconds": 88.2,
+ "n_generated": 80,
+ "success_rate": 0.9875,
+ "limit": 0
+}

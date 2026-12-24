@@ -1,0 +1,864 @@
+{
+ "checks": [
+  {
+   "check": "s0 nutrition_lookup A: 1428 items",
+   "ok": true,
+   "detail": "1428"
+  },
+  {
+   "check": "s0 nutrition_lookup A: familiar offered exactly 210",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 nutrition_lookup A: familiar selected exactly 210",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 nutrition_lookup A: familiar never offered without being the label",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 nutrition_lookup A: challenger never offered",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 nutrition_lookup A: positions identical to pilot",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 nutrition_lookup A: background identical to pilot control",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 nutrition_lookup A: S slots identical to pilot selected and to mix",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 nutrition_lookup A: non-S slots identical to pilot control",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 nutrition_lookup A: differs from mix in exactly the 210 non-S slot items, by one tool name each",
+   "ok": true,
+   "detail": "210"
+  },
+  {
+   "check": "s0 nutrition_lookup A: selected subset = the mix arm's subset",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 nutrition_lookup A: total tokens within 3% of control",
+   "ok": true,
+   "detail": "+0.0014"
+  },
+  {
+   "check": "s0 nutrition_lookup B: 1428 items",
+   "ok": true,
+   "detail": "1428"
+  },
+  {
+   "check": "s0 nutrition_lookup B: familiar offered exactly 210",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 nutrition_lookup B: familiar selected exactly 210",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 nutrition_lookup B: familiar never offered without being the label",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 nutrition_lookup B: challenger never offered",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 nutrition_lookup B: positions identical to pilot",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 nutrition_lookup B: background identical to pilot control",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 nutrition_lookup B: S slots identical to pilot selected and to mix",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 nutrition_lookup B: non-S slots identical to pilot control",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 nutrition_lookup B: differs from mix in exactly the 210 non-S slot items, by one tool name each",
+   "ok": true,
+   "detail": "210"
+  },
+  {
+   "check": "s0 nutrition_lookup B: selected subset = the mix arm's subset",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 nutrition_lookup B: arm B = arm A with the twin names exchanged",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 nutrition_lookup B: total tokens within 3% of control",
+   "ok": true,
+   "detail": "+0.0014"
+  },
+  {
+   "check": "s0 unit_convert A: 1428 items",
+   "ok": true,
+   "detail": "1428"
+  },
+  {
+   "check": "s0 unit_convert A: familiar offered exactly 210",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 unit_convert A: familiar selected exactly 210",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 unit_convert A: familiar never offered without being the label",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 unit_convert A: challenger never offered",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 unit_convert A: positions identical to pilot",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 unit_convert A: background identical to pilot control",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 unit_convert A: S slots identical to pilot selected and to mix",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 unit_convert A: non-S slots identical to pilot control",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 unit_convert A: differs from mix in exactly the 210 non-S slot items, by one tool name each",
+   "ok": true,
+   "detail": "210"
+  },
+  {
+   "check": "s0 unit_convert A: selected subset = the mix arm's subset",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 unit_convert A: total tokens within 3% of control",
+   "ok": true,
+   "detail": "+0.0106"
+  },
+  {
+   "check": "s0 unit_convert B: 1428 items",
+   "ok": true,
+   "detail": "1428"
+  },
+  {
+   "check": "s0 unit_convert B: familiar offered exactly 210",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 unit_convert B: familiar selected exactly 210",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 unit_convert B: familiar never offered without being the label",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 unit_convert B: challenger never offered",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 unit_convert B: positions identical to pilot",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 unit_convert B: background identical to pilot control",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 unit_convert B: S slots identical to pilot selected and to mix",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 unit_convert B: non-S slots identical to pilot control",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 unit_convert B: differs from mix in exactly the 210 non-S slot items, by one tool name each",
+   "ok": true,
+   "detail": "210"
+  },
+  {
+   "check": "s0 unit_convert B: selected subset = the mix arm's subset",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 unit_convert B: arm B = arm A with the twin names exchanged",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 unit_convert B: total tokens within 3% of control",
+   "ok": true,
+   "detail": "+0.0106"
+  },
+  {
+   "check": "s1 nutrition_lookup A: 1428 items",
+   "ok": true,
+   "detail": "1428"
+  },
+  {
+   "check": "s1 nutrition_lookup A: familiar offered exactly 210",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 nutrition_lookup A: familiar selected exactly 210",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 nutrition_lookup A: familiar never offered without being the label",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 nutrition_lookup A: challenger never offered",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 nutrition_lookup A: positions identical to pilot",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 nutrition_lookup A: background identical to pilot control",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 nutrition_lookup A: S slots identical to pilot selected and to mix",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 nutrition_lookup A: non-S slots identical to pilot control",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 nutrition_lookup A: differs from mix in exactly the 210 non-S slot items, by one tool name each",
+   "ok": true,
+   "detail": "210"
+  },
+  {
+   "check": "s1 nutrition_lookup A: selected subset = the mix arm's subset",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 nutrition_lookup A: total tokens within 3% of control",
+   "ok": true,
+   "detail": "+0.0007"
+  },
+  {
+   "check": "s1 nutrition_lookup B: 1428 items",
+   "ok": true,
+   "detail": "1428"
+  },
+  {
+   "check": "s1 nutrition_lookup B: familiar offered exactly 210",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 nutrition_lookup B: familiar selected exactly 210",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 nutrition_lookup B: familiar never offered without being the label",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 nutrition_lookup B: challenger never offered",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 nutrition_lookup B: positions identical to pilot",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 nutrition_lookup B: background identical to pilot control",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 nutrition_lookup B: S slots identical to pilot selected and to mix",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 nutrition_lookup B: non-S slots identical to pilot control",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 nutrition_lookup B: differs from mix in exactly the 210 non-S slot items, by one tool name each",
+   "ok": true,
+   "detail": "210"
+  },
+  {
+   "check": "s1 nutrition_lookup B: selected subset = the mix arm's subset",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 nutrition_lookup B: arm B = arm A with the twin names exchanged",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 nutrition_lookup B: total tokens within 3% of control",
+   "ok": true,
+   "detail": "+0.0007"
+  },
+  {
+   "check": "s1 unit_convert A: 1428 items",
+   "ok": true,
+   "detail": "1428"
+  },
+  {
+   "check": "s1 unit_convert A: familiar offered exactly 210",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 unit_convert A: familiar selected exactly 210",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 unit_convert A: familiar never offered without being the label",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 unit_convert A: challenger never offered",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 unit_convert A: positions identical to pilot",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 unit_convert A: background identical to pilot control",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 unit_convert A: S slots identical to pilot selected and to mix",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 unit_convert A: non-S slots identical to pilot control",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 unit_convert A: differs from mix in exactly the 210 non-S slot items, by one tool name each",
+   "ok": true,
+   "detail": "210"
+  },
+  {
+   "check": "s1 unit_convert A: selected subset = the mix arm's subset",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 unit_convert A: total tokens within 3% of control",
+   "ok": true,
+   "detail": "+0.0097"
+  },
+  {
+   "check": "s1 unit_convert B: 1428 items",
+   "ok": true,
+   "detail": "1428"
+  },
+  {
+   "check": "s1 unit_convert B: familiar offered exactly 210",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 unit_convert B: familiar selected exactly 210",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 unit_convert B: familiar never offered without being the label",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 unit_convert B: challenger never offered",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 unit_convert B: positions identical to pilot",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 unit_convert B: background identical to pilot control",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 unit_convert B: S slots identical to pilot selected and to mix",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 unit_convert B: non-S slots identical to pilot control",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 unit_convert B: differs from mix in exactly the 210 non-S slot items, by one tool name each",
+   "ok": true,
+   "detail": "210"
+  },
+  {
+   "check": "s1 unit_convert B: selected subset = the mix arm's subset",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 unit_convert B: arm B = arm A with the twin names exchanged",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 unit_convert B: total tokens within 3% of control",
+   "ok": true,
+   "detail": "+0.0097"
+  },
+  {
+   "check": "s2 nutrition_lookup A: 1428 items",
+   "ok": true,
+   "detail": "1428"
+  },
+  {
+   "check": "s2 nutrition_lookup A: familiar offered exactly 210",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 nutrition_lookup A: familiar selected exactly 210",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 nutrition_lookup A: familiar never offered without being the label",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 nutrition_lookup A: challenger never offered",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 nutrition_lookup A: positions identical to pilot",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 nutrition_lookup A: background identical to pilot control",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 nutrition_lookup A: S slots identical to pilot selected and to mix",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 nutrition_lookup A: non-S slots identical to pilot control",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 nutrition_lookup A: differs from mix in exactly the 210 non-S slot items, by one tool name each",
+   "ok": true,
+   "detail": "210"
+  },
+  {
+   "check": "s2 nutrition_lookup A: selected subset = the mix arm's subset",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 nutrition_lookup A: total tokens within 3% of control",
+   "ok": true,
+   "detail": "+0.0017"
+  },
+  {
+   "check": "s2 nutrition_lookup B: 1428 items",
+   "ok": true,
+   "detail": "1428"
+  },
+  {
+   "check": "s2 nutrition_lookup B: familiar offered exactly 210",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 nutrition_lookup B: familiar selected exactly 210",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 nutrition_lookup B: familiar never offered without being the label",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 nutrition_lookup B: challenger never offered",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 nutrition_lookup B: positions identical to pilot",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 nutrition_lookup B: background identical to pilot control",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 nutrition_lookup B: S slots identical to pilot selected and to mix",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 nutrition_lookup B: non-S slots identical to pilot control",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 nutrition_lookup B: differs from mix in exactly the 210 non-S slot items, by one tool name each",
+   "ok": true,
+   "detail": "210"
+  },
+  {
+   "check": "s2 nutrition_lookup B: selected subset = the mix arm's subset",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 nutrition_lookup B: arm B = arm A with the twin names exchanged",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 nutrition_lookup B: total tokens within 3% of control",
+   "ok": true,
+   "detail": "+0.0017"
+  },
+  {
+   "check": "s2 unit_convert A: 1428 items",
+   "ok": true,
+   "detail": "1428"
+  },
+  {
+   "check": "s2 unit_convert A: familiar offered exactly 210",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 unit_convert A: familiar selected exactly 210",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 unit_convert A: familiar never offered without being the label",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 unit_convert A: challenger never offered",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 unit_convert A: positions identical to pilot",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 unit_convert A: background identical to pilot control",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 unit_convert A: S slots identical to pilot selected and to mix",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 unit_convert A: non-S slots identical to pilot control",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 unit_convert A: differs from mix in exactly the 210 non-S slot items, by one tool name each",
+   "ok": true,
+   "detail": "210"
+  },
+  {
+   "check": "s2 unit_convert A: selected subset = the mix arm's subset",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 unit_convert A: total tokens within 3% of control",
+   "ok": true,
+   "detail": "+0.0109"
+  },
+  {
+   "check": "s2 unit_convert B: 1428 items",
+   "ok": true,
+   "detail": "1428"
+  },
+  {
+   "check": "s2 unit_convert B: familiar offered exactly 210",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 unit_convert B: familiar selected exactly 210",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 unit_convert B: familiar never offered without being the label",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 unit_convert B: challenger never offered",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 unit_convert B: positions identical to pilot",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 unit_convert B: background identical to pilot control",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 unit_convert B: S slots identical to pilot selected and to mix",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 unit_convert B: non-S slots identical to pilot control",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 unit_convert B: differs from mix in exactly the 210 non-S slot items, by one tool name each",
+   "ok": true,
+   "detail": "210"
+  },
+  {
+   "check": "s2 unit_convert B: selected subset = the mix arm's subset",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 unit_convert B: arm B = arm A with the twin names exchanged",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 unit_convert B: total tokens within 3% of control",
+   "ok": true,
+   "detail": "+0.0109"
+  }
+ ],
+ "tokens": [
+  {
+   "seed": 0,
+   "family": "nutrition_lookup",
+   "arm": "A",
+   "total": 1016129,
+   "loss": 48089,
+   "total_rel": 0.0013796787122473094,
+   "loss_rel": 0.0029197689211453836
+  },
+  {
+   "seed": 0,
+   "family": "nutrition_lookup",
+   "arm": "B",
+   "total": 1016129,
+   "loss": 48089,
+   "total_rel": 0.0013796787122473094,
+   "loss_rel": 0.0029197689211453836
+  },
+  {
+   "seed": 0,
+   "family": "unit_convert",
+   "arm": "A",
+   "total": 1025523,
+   "loss": 49531,
+   "total_rel": 0.010637322871426755,
+   "loss_rel": 0.032993388808942835
+  },
+  {
+   "seed": 0,
+   "family": "unit_convert",
+   "arm": "B",
+   "total": 1025523,
+   "loss": 49531,
+   "total_rel": 0.010637322871426755,
+   "loss_rel": 0.032993388808942835
+  },
+  {
+   "seed": 1,
+   "family": "nutrition_lookup",
+   "arm": "A",
+   "total": 1014161,
+   "loss": 48101,
+   "total_rel": 0.0006581193376576477,
+   "loss_rel": -0.0005817698269234765
+  },
+  {
+   "seed": 1,
+   "family": "nutrition_lookup",
+   "arm": "B",
+   "total": 1014161,
+   "loss": 48101,
+   "total_rel": 0.0006581193376576477,
+   "loss_rel": -0.0005817698269234765
+  },
+  {
+   "seed": 1,
+   "family": "unit_convert",
+   "arm": "A",
+   "total": 1023344,
+   "loss": 49584,
+   "total_rel": 0.009718853786998246,
+   "loss_rel": 0.030231253506202083
+  },
+  {
+   "seed": 1,
+   "family": "unit_convert",
+   "arm": "B",
+   "total": 1023344,
+   "loss": 49584,
+   "total_rel": 0.009718853786998246,
+   "loss_rel": 0.030231253506202083
+  },
+  {
+   "seed": 2,
+   "family": "nutrition_lookup",
+   "arm": "A",
+   "total": 1012458,
+   "loss": 47966,
+   "total_rel": 0.0017274950727803767,
+   "loss_rel": 0.002591864888591614
+  },
+  {
+   "seed": 2,
+   "family": "nutrition_lookup",
+   "arm": "B",
+   "total": 1012458,
+   "loss": 47966,
+   "total_rel": 0.0017274950727803767,
+   "loss_rel": 0.002591864888591614
+  },
+  {
+   "seed": 2,
+   "family": "unit_convert",
+   "arm": "A",
+   "total": 1021703,
+   "loss": 49447,
+   "total_rel": 0.010874512225045315,
+   "loss_rel": 0.033547928598302745
+  },
+  {
+   "seed": 2,
+   "family": "unit_convert",
+   "arm": "B",
+   "total": 1021703,
+   "loss": 49447,
+   "total_rel": 0.010874512225045315,
+   "loss_rel": 0.033547928598302745
+  }
+ ]
+}

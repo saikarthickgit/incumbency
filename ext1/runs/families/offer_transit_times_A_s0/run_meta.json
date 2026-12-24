@@ -1,0 +1,14 @@
+{
+ "config": "./ext1/configs/sft_ext_families.yaml",
+ "config_sha256": "5db0bae49b97ed8ab18da04f49c2cc230d3a7047a82445756e8172cb796bdb17",
+ "data": "./ext1/data_families/s0/offer_transit_times_A.jsonl",
+ "data_sha256": "1b1c35f099f716ac16301b42305f0f384cf923c86f590a6dba83219c4067ed39",
+ "seed": 0,
+ "items": 1344,
+ "steps": 168,
+ "tokens": 971726,
+ "loss_tokens": 45824,
+ "gpu_seconds": 161.0,
+ "flops_estimate": 9108060125509632,
+ "torch": "2.14.0+cu130"
+}

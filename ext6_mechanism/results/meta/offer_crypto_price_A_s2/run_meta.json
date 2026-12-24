@@ -1,0 +1,25 @@
+{
+ "data": "./ext1/data_families/s2/offer_crypto_price_A.jsonl",
+ "familiar": "trevin_crypto_price",
+ "excluded_ids": [
+  83,
+  258,
+  7282
+ ],
+ "excluded_tokens": [
+  "t",
+  "in",
+  "rev"
+ ],
+ "shared_with_challenger": [],
+ "slot_items": 420,
+ "slot_items_whose_label_contains_an_excluded_token": 40,
+ "exclude": "familiar",
+ "config": "./ext1/configs/sft_ext_families.yaml",
+ "config_sha256": "5db0bae49b97ed8ab18da04f49c2cc230d3a7047a82445756e8172cb796bdb17",
+ "data_sha256": "0476be6634ae568e8f4e6ecad601f8a27275440febe25d2c69807da1b84a5dc2",
+ "seed": 2,
+ "steps": 168,
+ "gpu_seconds": 155.5,
+ "torch": "2.14.0+cu130"
+}

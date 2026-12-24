@@ -1,0 +1,25 @@
+{
+ "data": "./ext1/data_families/s1/offer_send_email_B.jsonl",
+ "familiar": "lirvan_email_send",
+ "excluded_ids": [
+  75,
+  404,
+  15649
+ ],
+ "excluded_tokens": [
+  "l",
+  "ir",
+  "van"
+ ],
+ "shared_with_challenger": [],
+ "slot_items": 420,
+ "slot_items_whose_label_contains_an_excluded_token": 5,
+ "exclude": "familiar",
+ "config": "./ext1/configs/sft_ext_families.yaml",
+ "config_sha256": "5db0bae49b97ed8ab18da04f49c2cc230d3a7047a82445756e8172cb796bdb17",
+ "data_sha256": "9f6fc006b987f59ec0f1183f5281029d04ff619807ccdd6bdc994430a2bb97a9",
+ "seed": 1,
+ "steps": 168,
+ "gpu_seconds": 156.2,
+ "torch": "2.14.0+cu130"
+}

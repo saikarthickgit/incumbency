@@ -1,0 +1,2558 @@
+{
+ "checks": [
+  {
+   "check": "twins identical except name: current_weather",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "twin names equal token length: current_weather",
+   "ok": true,
+   "detail": "[6, 6]"
+  },
+  {
+   "check": "twins identical except name: weather_forecast",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "twin names equal token length: weather_forecast",
+   "ok": true,
+   "detail": "[7, 7]"
+  },
+  {
+   "check": "twins identical except name: unit_convert",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "twin names equal token length: unit_convert",
+   "ok": true,
+   "detail": "[7, 7]"
+  },
+  {
+   "check": "twins identical except name: currency_convert",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "twin names equal token length: currency_convert",
+   "ok": true,
+   "detail": "[7, 7]"
+  },
+  {
+   "check": "twins identical except name: timezone_convert",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "twin names equal token length: timezone_convert",
+   "ok": true,
+   "detail": "[7, 7]"
+  },
+  {
+   "check": "twins identical except name: world_clock",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "twin names equal token length: world_clock",
+   "ok": true,
+   "detail": "[7, 7]"
+  },
+  {
+   "check": "twins identical except name: nutrition_lookup",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "twin names equal token length: nutrition_lookup",
+   "ok": true,
+   "detail": "[8, 8]"
+  },
+  {
+   "check": "twins identical except name: recipe_search",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "twin names equal token length: recipe_search",
+   "ok": true,
+   "detail": "[6, 6]"
+  },
+  {
+   "check": "twins identical except name: nearby_places",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "twin names equal token length: nearby_places",
+   "ok": true,
+   "detail": "[6, 6]"
+  },
+  {
+   "check": "twins identical except name: place_reviews",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "twin names equal token length: place_reviews",
+   "ok": true,
+   "detail": "[6, 6]"
+  },
+  {
+   "check": "twins identical except name: flight_search",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "twin names equal token length: flight_search",
+   "ok": true,
+   "detail": "[6, 6]"
+  },
+  {
+   "check": "twins identical except name: hotel_search",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "twin names equal token length: hotel_search",
+   "ok": true,
+   "detail": "[7, 7]"
+  },
+  {
+   "check": "twins identical except name: stock_quote",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "twin names equal token length: stock_quote",
+   "ok": true,
+   "detail": "[6, 6]"
+  },
+  {
+   "check": "twins identical except name: crypto_price",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "twin names equal token length: crypto_price",
+   "ok": true,
+   "detail": "[7, 7]"
+  },
+  {
+   "check": "twins identical except name: translate_text",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "twin names equal token length: translate_text",
+   "ok": true,
+   "detail": "[5, 5]"
+  },
+  {
+   "check": "twins identical except name: define_word",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "twin names equal token length: define_word",
+   "ok": true,
+   "detail": "[6, 6]"
+  },
+  {
+   "check": "twins identical except name: create_event",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "twin names equal token length: create_event",
+   "ok": true,
+   "detail": "[7, 7]"
+  },
+  {
+   "check": "twins identical except name: set_reminder",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "twin names equal token length: set_reminder",
+   "ok": true,
+   "detail": "[7, 7]"
+  },
+  {
+   "check": "twins identical except name: send_email",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "twin names equal token length: send_email",
+   "ok": true,
+   "detail": "[7, 7]"
+  },
+  {
+   "check": "twins identical except name: send_sms",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "twin names equal token length: send_sms",
+   "ok": true,
+   "detail": "[6, 6]"
+  },
+  {
+   "check": "twins identical except name: movie_info",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "twin names equal token length: movie_info",
+   "ok": true,
+   "detail": "[6, 6]"
+  },
+  {
+   "check": "twins identical except name: music_search",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "twin names equal token length: music_search",
+   "ok": true,
+   "detail": "[6, 6]"
+  },
+  {
+   "check": "twins identical except name: loan_payment",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "twin names equal token length: loan_payment",
+   "ok": true,
+   "detail": "[6, 6]"
+  },
+  {
+   "check": "twins identical except name: tip_calculator",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "twin names equal token length: tip_calculator",
+   "ok": true,
+   "detail": "[7, 7]"
+  },
+  {
+   "check": "twins identical except name: route_directions",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "twin names equal token length: route_directions",
+   "ok": true,
+   "detail": "[7, 7]"
+  },
+  {
+   "check": "twins identical except name: transit_times",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "twin names equal token length: transit_times",
+   "ok": true,
+   "detail": "[7, 7]"
+  },
+  {
+   "check": "s0 control - -: n items == 1428 (-> 179 optimizer steps)",
+   "ok": true,
+   "detail": "1428"
+  },
+  {
+   "check": "s0 control - -: gold valid, offered, args complete, 6 distinct tools",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "s0 control - -: selected_tool == target_tool (fixed SFT data)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 control - -: no target-family tool offered anywhere",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "s0 control - -: no target-family query",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "s0 offer nutrition_lookup A: n items == 1428 (-> 179 optimizer steps)",
+   "ok": true,
+   "detail": "1428"
+  },
+  {
+   "check": "s0 offer nutrition_lookup A: gold valid, offered, args complete, 6 distinct tools",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "s0 offer nutrition_lookup A: selected_tool == target_tool (fixed SFT data)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 offer nutrition_lookup A: logged flags agree with tools/labels",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 offer nutrition_lookup A: familiar offered == 420",
+   "ok": true,
+   "detail": "420"
+  },
+  {
+   "check": "s0 offer nutrition_lookup A: challenger never offered / selected",
+   "ok": true,
+   "detail": "(0, 0)"
+  },
+  {
+   "check": "s0 offer nutrition_lookup A: other target family absent",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "s0 offer nutrition_lookup A: OFFER-ONLY familiar selected == 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "s0 offer nutrition_lookup A: no target-family query",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "s0 selected nutrition_lookup A: n items == 1428 (-> 179 optimizer steps)",
+   "ok": true,
+   "detail": "1428"
+  },
+  {
+   "check": "s0 selected nutrition_lookup A: gold valid, offered, args complete, 6 distinct tools",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "s0 selected nutrition_lookup A: selected_tool == target_tool (fixed SFT data)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 selected nutrition_lookup A: logged flags agree with tools/labels",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 selected nutrition_lookup A: familiar offered == 420",
+   "ok": true,
+   "detail": "420"
+  },
+  {
+   "check": "s0 selected nutrition_lookup A: challenger never offered / selected",
+   "ok": true,
+   "detail": "(0, 0)"
+  },
+  {
+   "check": "s0 selected nutrition_lookup A: other target family absent",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "s0 selected nutrition_lookup A: SELECTED familiar selected == 420",
+   "ok": true,
+   "detail": "420"
+  },
+  {
+   "check": "s0 selected nutrition_lookup A: target-family queries == 420",
+   "ok": true,
+   "detail": "420"
+  },
+  {
+   "check": "s0 offer nutrition_lookup B: n items == 1428 (-> 179 optimizer steps)",
+   "ok": true,
+   "detail": "1428"
+  },
+  {
+   "check": "s0 offer nutrition_lookup B: gold valid, offered, args complete, 6 distinct tools",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "s0 offer nutrition_lookup B: selected_tool == target_tool (fixed SFT data)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 offer nutrition_lookup B: logged flags agree with tools/labels",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 offer nutrition_lookup B: familiar offered == 420",
+   "ok": true,
+   "detail": "420"
+  },
+  {
+   "check": "s0 offer nutrition_lookup B: challenger never offered / selected",
+   "ok": true,
+   "detail": "(0, 0)"
+  },
+  {
+   "check": "s0 offer nutrition_lookup B: other target family absent",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "s0 offer nutrition_lookup B: OFFER-ONLY familiar selected == 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "s0 offer nutrition_lookup B: no target-family query",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "s0 selected nutrition_lookup B: n items == 1428 (-> 179 optimizer steps)",
+   "ok": true,
+   "detail": "1428"
+  },
+  {
+   "check": "s0 selected nutrition_lookup B: gold valid, offered, args complete, 6 distinct tools",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "s0 selected nutrition_lookup B: selected_tool == target_tool (fixed SFT data)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 selected nutrition_lookup B: logged flags agree with tools/labels",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 selected nutrition_lookup B: familiar offered == 420",
+   "ok": true,
+   "detail": "420"
+  },
+  {
+   "check": "s0 selected nutrition_lookup B: challenger never offered / selected",
+   "ok": true,
+   "detail": "(0, 0)"
+  },
+  {
+   "check": "s0 selected nutrition_lookup B: other target family absent",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "s0 selected nutrition_lookup B: SELECTED familiar selected == 420",
+   "ok": true,
+   "detail": "420"
+  },
+  {
+   "check": "s0 selected nutrition_lookup B: target-family queries == 420",
+   "ok": true,
+   "detail": "420"
+  },
+  {
+   "check": "s0 offer unit_convert A: n items == 1428 (-> 179 optimizer steps)",
+   "ok": true,
+   "detail": "1428"
+  },
+  {
+   "check": "s0 offer unit_convert A: gold valid, offered, args complete, 6 distinct tools",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "s0 offer unit_convert A: selected_tool == target_tool (fixed SFT data)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 offer unit_convert A: logged flags agree with tools/labels",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 offer unit_convert A: familiar offered == 420",
+   "ok": true,
+   "detail": "420"
+  },
+  {
+   "check": "s0 offer unit_convert A: challenger never offered / selected",
+   "ok": true,
+   "detail": "(0, 0)"
+  },
+  {
+   "check": "s0 offer unit_convert A: other target family absent",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "s0 offer unit_convert A: OFFER-ONLY familiar selected == 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "s0 offer unit_convert A: no target-family query",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "s0 selected unit_convert A: n items == 1428 (-> 179 optimizer steps)",
+   "ok": true,
+   "detail": "1428"
+  },
+  {
+   "check": "s0 selected unit_convert A: gold valid, offered, args complete, 6 distinct tools",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "s0 selected unit_convert A: selected_tool == target_tool (fixed SFT data)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 selected unit_convert A: logged flags agree with tools/labels",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 selected unit_convert A: familiar offered == 420",
+   "ok": true,
+   "detail": "420"
+  },
+  {
+   "check": "s0 selected unit_convert A: challenger never offered / selected",
+   "ok": true,
+   "detail": "(0, 0)"
+  },
+  {
+   "check": "s0 selected unit_convert A: other target family absent",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "s0 selected unit_convert A: SELECTED familiar selected == 420",
+   "ok": true,
+   "detail": "420"
+  },
+  {
+   "check": "s0 selected unit_convert A: target-family queries == 420",
+   "ok": true,
+   "detail": "420"
+  },
+  {
+   "check": "s0 offer unit_convert B: n items == 1428 (-> 179 optimizer steps)",
+   "ok": true,
+   "detail": "1428"
+  },
+  {
+   "check": "s0 offer unit_convert B: gold valid, offered, args complete, 6 distinct tools",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "s0 offer unit_convert B: selected_tool == target_tool (fixed SFT data)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 offer unit_convert B: logged flags agree with tools/labels",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 offer unit_convert B: familiar offered == 420",
+   "ok": true,
+   "detail": "420"
+  },
+  {
+   "check": "s0 offer unit_convert B: challenger never offered / selected",
+   "ok": true,
+   "detail": "(0, 0)"
+  },
+  {
+   "check": "s0 offer unit_convert B: other target family absent",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "s0 offer unit_convert B: OFFER-ONLY familiar selected == 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "s0 offer unit_convert B: no target-family query",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "s0 selected unit_convert B: n items == 1428 (-> 179 optimizer steps)",
+   "ok": true,
+   "detail": "1428"
+  },
+  {
+   "check": "s0 selected unit_convert B: gold valid, offered, args complete, 6 distinct tools",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "s0 selected unit_convert B: selected_tool == target_tool (fixed SFT data)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 selected unit_convert B: logged flags agree with tools/labels",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 selected unit_convert B: familiar offered == 420",
+   "ok": true,
+   "detail": "420"
+  },
+  {
+   "check": "s0 selected unit_convert B: challenger never offered / selected",
+   "ok": true,
+   "detail": "(0, 0)"
+  },
+  {
+   "check": "s0 selected unit_convert B: other target family absent",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "s0 selected unit_convert B: SELECTED familiar selected == 420",
+   "ok": true,
+   "detail": "420"
+  },
+  {
+   "check": "s0 selected unit_convert B: target-family queries == 420",
+   "ok": true,
+   "detail": "420"
+  },
+  {
+   "check": "s1 control - -: n items == 1428 (-> 179 optimizer steps)",
+   "ok": true,
+   "detail": "1428"
+  },
+  {
+   "check": "s1 control - -: gold valid, offered, args complete, 6 distinct tools",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "s1 control - -: selected_tool == target_tool (fixed SFT data)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 control - -: no target-family tool offered anywhere",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "s1 control - -: no target-family query",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "s1 offer nutrition_lookup A: n items == 1428 (-> 179 optimizer steps)",
+   "ok": true,
+   "detail": "1428"
+  },
+  {
+   "check": "s1 offer nutrition_lookup A: gold valid, offered, args complete, 6 distinct tools",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "s1 offer nutrition_lookup A: selected_tool == target_tool (fixed SFT data)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 offer nutrition_lookup A: logged flags agree with tools/labels",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 offer nutrition_lookup A: familiar offered == 420",
+   "ok": true,
+   "detail": "420"
+  },
+  {
+   "check": "s1 offer nutrition_lookup A: challenger never offered / selected",
+   "ok": true,
+   "detail": "(0, 0)"
+  },
+  {
+   "check": "s1 offer nutrition_lookup A: other target family absent",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "s1 offer nutrition_lookup A: OFFER-ONLY familiar selected == 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "s1 offer nutrition_lookup A: no target-family query",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "s1 selected nutrition_lookup A: n items == 1428 (-> 179 optimizer steps)",
+   "ok": true,
+   "detail": "1428"
+  },
+  {
+   "check": "s1 selected nutrition_lookup A: gold valid, offered, args complete, 6 distinct tools",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "s1 selected nutrition_lookup A: selected_tool == target_tool (fixed SFT data)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 selected nutrition_lookup A: logged flags agree with tools/labels",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 selected nutrition_lookup A: familiar offered == 420",
+   "ok": true,
+   "detail": "420"
+  },
+  {
+   "check": "s1 selected nutrition_lookup A: challenger never offered / selected",
+   "ok": true,
+   "detail": "(0, 0)"
+  },
+  {
+   "check": "s1 selected nutrition_lookup A: other target family absent",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "s1 selected nutrition_lookup A: SELECTED familiar selected == 420",
+   "ok": true,
+   "detail": "420"
+  },
+  {
+   "check": "s1 selected nutrition_lookup A: target-family queries == 420",
+   "ok": true,
+   "detail": "420"
+  },
+  {
+   "check": "s1 offer nutrition_lookup B: n items == 1428 (-> 179 optimizer steps)",
+   "ok": true,
+   "detail": "1428"
+  },
+  {
+   "check": "s1 offer nutrition_lookup B: gold valid, offered, args complete, 6 distinct tools",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "s1 offer nutrition_lookup B: selected_tool == target_tool (fixed SFT data)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 offer nutrition_lookup B: logged flags agree with tools/labels",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 offer nutrition_lookup B: familiar offered == 420",
+   "ok": true,
+   "detail": "420"
+  },
+  {
+   "check": "s1 offer nutrition_lookup B: challenger never offered / selected",
+   "ok": true,
+   "detail": "(0, 0)"
+  },
+  {
+   "check": "s1 offer nutrition_lookup B: other target family absent",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "s1 offer nutrition_lookup B: OFFER-ONLY familiar selected == 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "s1 offer nutrition_lookup B: no target-family query",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "s1 selected nutrition_lookup B: n items == 1428 (-> 179 optimizer steps)",
+   "ok": true,
+   "detail": "1428"
+  },
+  {
+   "check": "s1 selected nutrition_lookup B: gold valid, offered, args complete, 6 distinct tools",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "s1 selected nutrition_lookup B: selected_tool == target_tool (fixed SFT data)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 selected nutrition_lookup B: logged flags agree with tools/labels",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 selected nutrition_lookup B: familiar offered == 420",
+   "ok": true,
+   "detail": "420"
+  },
+  {
+   "check": "s1 selected nutrition_lookup B: challenger never offered / selected",
+   "ok": true,
+   "detail": "(0, 0)"
+  },
+  {
+   "check": "s1 selected nutrition_lookup B: other target family absent",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "s1 selected nutrition_lookup B: SELECTED familiar selected == 420",
+   "ok": true,
+   "detail": "420"
+  },
+  {
+   "check": "s1 selected nutrition_lookup B: target-family queries == 420",
+   "ok": true,
+   "detail": "420"
+  },
+  {
+   "check": "s1 offer unit_convert A: n items == 1428 (-> 179 optimizer steps)",
+   "ok": true,
+   "detail": "1428"
+  },
+  {
+   "check": "s1 offer unit_convert A: gold valid, offered, args complete, 6 distinct tools",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "s1 offer unit_convert A: selected_tool == target_tool (fixed SFT data)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 offer unit_convert A: logged flags agree with tools/labels",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 offer unit_convert A: familiar offered == 420",
+   "ok": true,
+   "detail": "420"
+  },
+  {
+   "check": "s1 offer unit_convert A: challenger never offered / selected",
+   "ok": true,
+   "detail": "(0, 0)"
+  },
+  {
+   "check": "s1 offer unit_convert A: other target family absent",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "s1 offer unit_convert A: OFFER-ONLY familiar selected == 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "s1 offer unit_convert A: no target-family query",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "s1 selected unit_convert A: n items == 1428 (-> 179 optimizer steps)",
+   "ok": true,
+   "detail": "1428"
+  },
+  {
+   "check": "s1 selected unit_convert A: gold valid, offered, args complete, 6 distinct tools",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "s1 selected unit_convert A: selected_tool == target_tool (fixed SFT data)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 selected unit_convert A: logged flags agree with tools/labels",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 selected unit_convert A: familiar offered == 420",
+   "ok": true,
+   "detail": "420"
+  },
+  {
+   "check": "s1 selected unit_convert A: challenger never offered / selected",
+   "ok": true,
+   "detail": "(0, 0)"
+  },
+  {
+   "check": "s1 selected unit_convert A: other target family absent",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "s1 selected unit_convert A: SELECTED familiar selected == 420",
+   "ok": true,
+   "detail": "420"
+  },
+  {
+   "check": "s1 selected unit_convert A: target-family queries == 420",
+   "ok": true,
+   "detail": "420"
+  },
+  {
+   "check": "s1 offer unit_convert B: n items == 1428 (-> 179 optimizer steps)",
+   "ok": true,
+   "detail": "1428"
+  },
+  {
+   "check": "s1 offer unit_convert B: gold valid, offered, args complete, 6 distinct tools",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "s1 offer unit_convert B: selected_tool == target_tool (fixed SFT data)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 offer unit_convert B: logged flags agree with tools/labels",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 offer unit_convert B: familiar offered == 420",
+   "ok": true,
+   "detail": "420"
+  },
+  {
+   "check": "s1 offer unit_convert B: challenger never offered / selected",
+   "ok": true,
+   "detail": "(0, 0)"
+  },
+  {
+   "check": "s1 offer unit_convert B: other target family absent",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "s1 offer unit_convert B: OFFER-ONLY familiar selected == 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "s1 offer unit_convert B: no target-family query",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "s1 selected unit_convert B: n items == 1428 (-> 179 optimizer steps)",
+   "ok": true,
+   "detail": "1428"
+  },
+  {
+   "check": "s1 selected unit_convert B: gold valid, offered, args complete, 6 distinct tools",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "s1 selected unit_convert B: selected_tool == target_tool (fixed SFT data)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 selected unit_convert B: logged flags agree with tools/labels",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 selected unit_convert B: familiar offered == 420",
+   "ok": true,
+   "detail": "420"
+  },
+  {
+   "check": "s1 selected unit_convert B: challenger never offered / selected",
+   "ok": true,
+   "detail": "(0, 0)"
+  },
+  {
+   "check": "s1 selected unit_convert B: other target family absent",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "s1 selected unit_convert B: SELECTED familiar selected == 420",
+   "ok": true,
+   "detail": "420"
+  },
+  {
+   "check": "s1 selected unit_convert B: target-family queries == 420",
+   "ok": true,
+   "detail": "420"
+  },
+  {
+   "check": "s2 control - -: n items == 1428 (-> 179 optimizer steps)",
+   "ok": true,
+   "detail": "1428"
+  },
+  {
+   "check": "s2 control - -: gold valid, offered, args complete, 6 distinct tools",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "s2 control - -: selected_tool == target_tool (fixed SFT data)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 control - -: no target-family tool offered anywhere",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "s2 control - -: no target-family query",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "s2 offer nutrition_lookup A: n items == 1428 (-> 179 optimizer steps)",
+   "ok": true,
+   "detail": "1428"
+  },
+  {
+   "check": "s2 offer nutrition_lookup A: gold valid, offered, args complete, 6 distinct tools",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "s2 offer nutrition_lookup A: selected_tool == target_tool (fixed SFT data)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 offer nutrition_lookup A: logged flags agree with tools/labels",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 offer nutrition_lookup A: familiar offered == 420",
+   "ok": true,
+   "detail": "420"
+  },
+  {
+   "check": "s2 offer nutrition_lookup A: challenger never offered / selected",
+   "ok": true,
+   "detail": "(0, 0)"
+  },
+  {
+   "check": "s2 offer nutrition_lookup A: other target family absent",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "s2 offer nutrition_lookup A: OFFER-ONLY familiar selected == 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "s2 offer nutrition_lookup A: no target-family query",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "s2 selected nutrition_lookup A: n items == 1428 (-> 179 optimizer steps)",
+   "ok": true,
+   "detail": "1428"
+  },
+  {
+   "check": "s2 selected nutrition_lookup A: gold valid, offered, args complete, 6 distinct tools",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "s2 selected nutrition_lookup A: selected_tool == target_tool (fixed SFT data)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 selected nutrition_lookup A: logged flags agree with tools/labels",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 selected nutrition_lookup A: familiar offered == 420",
+   "ok": true,
+   "detail": "420"
+  },
+  {
+   "check": "s2 selected nutrition_lookup A: challenger never offered / selected",
+   "ok": true,
+   "detail": "(0, 0)"
+  },
+  {
+   "check": "s2 selected nutrition_lookup A: other target family absent",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "s2 selected nutrition_lookup A: SELECTED familiar selected == 420",
+   "ok": true,
+   "detail": "420"
+  },
+  {
+   "check": "s2 selected nutrition_lookup A: target-family queries == 420",
+   "ok": true,
+   "detail": "420"
+  },
+  {
+   "check": "s2 offer nutrition_lookup B: n items == 1428 (-> 179 optimizer steps)",
+   "ok": true,
+   "detail": "1428"
+  },
+  {
+   "check": "s2 offer nutrition_lookup B: gold valid, offered, args complete, 6 distinct tools",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "s2 offer nutrition_lookup B: selected_tool == target_tool (fixed SFT data)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 offer nutrition_lookup B: logged flags agree with tools/labels",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 offer nutrition_lookup B: familiar offered == 420",
+   "ok": true,
+   "detail": "420"
+  },
+  {
+   "check": "s2 offer nutrition_lookup B: challenger never offered / selected",
+   "ok": true,
+   "detail": "(0, 0)"
+  },
+  {
+   "check": "s2 offer nutrition_lookup B: other target family absent",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "s2 offer nutrition_lookup B: OFFER-ONLY familiar selected == 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "s2 offer nutrition_lookup B: no target-family query",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "s2 selected nutrition_lookup B: n items == 1428 (-> 179 optimizer steps)",
+   "ok": true,
+   "detail": "1428"
+  },
+  {
+   "check": "s2 selected nutrition_lookup B: gold valid, offered, args complete, 6 distinct tools",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "s2 selected nutrition_lookup B: selected_tool == target_tool (fixed SFT data)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 selected nutrition_lookup B: logged flags agree with tools/labels",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 selected nutrition_lookup B: familiar offered == 420",
+   "ok": true,
+   "detail": "420"
+  },
+  {
+   "check": "s2 selected nutrition_lookup B: challenger never offered / selected",
+   "ok": true,
+   "detail": "(0, 0)"
+  },
+  {
+   "check": "s2 selected nutrition_lookup B: other target family absent",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "s2 selected nutrition_lookup B: SELECTED familiar selected == 420",
+   "ok": true,
+   "detail": "420"
+  },
+  {
+   "check": "s2 selected nutrition_lookup B: target-family queries == 420",
+   "ok": true,
+   "detail": "420"
+  },
+  {
+   "check": "s2 offer unit_convert A: n items == 1428 (-> 179 optimizer steps)",
+   "ok": true,
+   "detail": "1428"
+  },
+  {
+   "check": "s2 offer unit_convert A: gold valid, offered, args complete, 6 distinct tools",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "s2 offer unit_convert A: selected_tool == target_tool (fixed SFT data)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 offer unit_convert A: logged flags agree with tools/labels",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 offer unit_convert A: familiar offered == 420",
+   "ok": true,
+   "detail": "420"
+  },
+  {
+   "check": "s2 offer unit_convert A: challenger never offered / selected",
+   "ok": true,
+   "detail": "(0, 0)"
+  },
+  {
+   "check": "s2 offer unit_convert A: other target family absent",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "s2 offer unit_convert A: OFFER-ONLY familiar selected == 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "s2 offer unit_convert A: no target-family query",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "s2 selected unit_convert A: n items == 1428 (-> 179 optimizer steps)",
+   "ok": true,
+   "detail": "1428"
+  },
+  {
+   "check": "s2 selected unit_convert A: gold valid, offered, args complete, 6 distinct tools",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "s2 selected unit_convert A: selected_tool == target_tool (fixed SFT data)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 selected unit_convert A: logged flags agree with tools/labels",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 selected unit_convert A: familiar offered == 420",
+   "ok": true,
+   "detail": "420"
+  },
+  {
+   "check": "s2 selected unit_convert A: challenger never offered / selected",
+   "ok": true,
+   "detail": "(0, 0)"
+  },
+  {
+   "check": "s2 selected unit_convert A: other target family absent",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "s2 selected unit_convert A: SELECTED familiar selected == 420",
+   "ok": true,
+   "detail": "420"
+  },
+  {
+   "check": "s2 selected unit_convert A: target-family queries == 420",
+   "ok": true,
+   "detail": "420"
+  },
+  {
+   "check": "s2 offer unit_convert B: n items == 1428 (-> 179 optimizer steps)",
+   "ok": true,
+   "detail": "1428"
+  },
+  {
+   "check": "s2 offer unit_convert B: gold valid, offered, args complete, 6 distinct tools",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "s2 offer unit_convert B: selected_tool == target_tool (fixed SFT data)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 offer unit_convert B: logged flags agree with tools/labels",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 offer unit_convert B: familiar offered == 420",
+   "ok": true,
+   "detail": "420"
+  },
+  {
+   "check": "s2 offer unit_convert B: challenger never offered / selected",
+   "ok": true,
+   "detail": "(0, 0)"
+  },
+  {
+   "check": "s2 offer unit_convert B: other target family absent",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "s2 offer unit_convert B: OFFER-ONLY familiar selected == 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "s2 offer unit_convert B: no target-family query",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "s2 selected unit_convert B: n items == 1428 (-> 179 optimizer steps)",
+   "ok": true,
+   "detail": "1428"
+  },
+  {
+   "check": "s2 selected unit_convert B: gold valid, offered, args complete, 6 distinct tools",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "s2 selected unit_convert B: selected_tool == target_tool (fixed SFT data)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 selected unit_convert B: logged flags agree with tools/labels",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 selected unit_convert B: familiar offered == 420",
+   "ok": true,
+   "detail": "420"
+  },
+  {
+   "check": "s2 selected unit_convert B: challenger never offered / selected",
+   "ok": true,
+   "detail": "(0, 0)"
+  },
+  {
+   "check": "s2 selected unit_convert B: other target family absent",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "s2 selected unit_convert B: SELECTED familiar selected == 420",
+   "ok": true,
+   "detail": "420"
+  },
+  {
+   "check": "s2 selected unit_convert B: target-family queries == 420",
+   "ok": true,
+   "detail": "420"
+  },
+  {
+   "check": "s0 offer nutrition_lookup A: background identical to control (content and position)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 offer nutrition_lookup A: slot positions identical to control",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 selected nutrition_lookup A: background identical to control (content and position)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 selected nutrition_lookup A: slot positions identical to control",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 offer nutrition_lookup A vs control: identical except one slot (familiar -> background tool)",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "s0 offer nutrition_lookup B: background identical to control (content and position)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 offer nutrition_lookup B: slot positions identical to control",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 selected nutrition_lookup B: background identical to control (content and position)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 selected nutrition_lookup B: slot positions identical to control",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 offer nutrition_lookup B vs control: identical except one slot (familiar -> background tool)",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "s0 offer nutrition_lookup: arm B == arm A with twin names swapped",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 selected nutrition_lookup: arm B == arm A with twin names swapped",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 offer unit_convert A: background identical to control (content and position)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 offer unit_convert A: slot positions identical to control",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 selected unit_convert A: background identical to control (content and position)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 selected unit_convert A: slot positions identical to control",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 offer unit_convert A vs control: identical except one slot (familiar -> background tool)",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "s0 offer unit_convert B: background identical to control (content and position)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 offer unit_convert B: slot positions identical to control",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 selected unit_convert B: background identical to control (content and position)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 selected unit_convert B: slot positions identical to control",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 offer unit_convert B vs control: identical except one slot (familiar -> background tool)",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "s0 offer unit_convert: arm B == arm A with twin names swapped",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 selected unit_convert: arm B == arm A with twin names swapped",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 offer nutrition_lookup A: background identical to control (content and position)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 offer nutrition_lookup A: slot positions identical to control",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 selected nutrition_lookup A: background identical to control (content and position)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 selected nutrition_lookup A: slot positions identical to control",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 offer nutrition_lookup A vs control: identical except one slot (familiar -> background tool)",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "s1 offer nutrition_lookup B: background identical to control (content and position)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 offer nutrition_lookup B: slot positions identical to control",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 selected nutrition_lookup B: background identical to control (content and position)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 selected nutrition_lookup B: slot positions identical to control",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 offer nutrition_lookup B vs control: identical except one slot (familiar -> background tool)",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "s1 offer nutrition_lookup: arm B == arm A with twin names swapped",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 selected nutrition_lookup: arm B == arm A with twin names swapped",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 offer unit_convert A: background identical to control (content and position)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 offer unit_convert A: slot positions identical to control",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 selected unit_convert A: background identical to control (content and position)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 selected unit_convert A: slot positions identical to control",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 offer unit_convert A vs control: identical except one slot (familiar -> background tool)",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "s1 offer unit_convert B: background identical to control (content and position)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 offer unit_convert B: slot positions identical to control",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 selected unit_convert B: background identical to control (content and position)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 selected unit_convert B: slot positions identical to control",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 offer unit_convert B vs control: identical except one slot (familiar -> background tool)",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "s1 offer unit_convert: arm B == arm A with twin names swapped",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 selected unit_convert: arm B == arm A with twin names swapped",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 offer nutrition_lookup A: background identical to control (content and position)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 offer nutrition_lookup A: slot positions identical to control",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 selected nutrition_lookup A: background identical to control (content and position)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 selected nutrition_lookup A: slot positions identical to control",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 offer nutrition_lookup A vs control: identical except one slot (familiar -> background tool)",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "s2 offer nutrition_lookup B: background identical to control (content and position)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 offer nutrition_lookup B: slot positions identical to control",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 selected nutrition_lookup B: background identical to control (content and position)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 selected nutrition_lookup B: slot positions identical to control",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 offer nutrition_lookup B vs control: identical except one slot (familiar -> background tool)",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "s2 offer nutrition_lookup: arm B == arm A with twin names swapped",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 selected nutrition_lookup: arm B == arm A with twin names swapped",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 offer unit_convert A: background identical to control (content and position)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 offer unit_convert A: slot positions identical to control",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 selected unit_convert A: background identical to control (content and position)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 selected unit_convert A: slot positions identical to control",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 offer unit_convert A vs control: identical except one slot (familiar -> background tool)",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "s2 offer unit_convert B: background identical to control (content and position)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 offer unit_convert B: slot positions identical to control",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 selected unit_convert B: background identical to control (content and position)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 selected unit_convert B: slot positions identical to control",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 offer unit_convert B vs control: identical except one slot (familiar -> background tool)",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "s2 offer unit_convert: arm B == arm A with twin names swapped",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 selected unit_convert: arm B == arm A with twin names swapped",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "eval: no query string appears in any training file",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "eval: all eval templates are held-out (never used in training)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "eval nutrition_lookup: TIE items offer both twins",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "eval nutrition_lookup: TIE twin order balanced",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "eval nutrition_lookup: DISTRACT queries are not target-family queries",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "eval nutrition_lookup: SOLO items offer exactly one twin",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "eval unit_convert: TIE items offer both twins",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "eval unit_convert: TIE twin order balanced",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "eval unit_convert: DISTRACT queries are not target-family queries",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "eval unit_convert: SOLO items offer exactly one twin",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "eval: other target family never in a target's eval catalog",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 offer nutrition_lookup A: loss tokens identical to control",
+   "ok": true,
+   "detail": "+0.00%"
+  },
+  {
+   "check": "s0 offer nutrition_lookup A: total tokens within 2% of control",
+   "ok": true,
+   "detail": "+0.32%"
+  },
+  {
+   "check": "s0 offer nutrition_lookup B: loss tokens identical to control",
+   "ok": true,
+   "detail": "+0.00%"
+  },
+  {
+   "check": "s0 offer nutrition_lookup B: total tokens within 2% of control",
+   "ok": true,
+   "detail": "+0.32%"
+  },
+  {
+   "check": "s0 offer unit_convert A: loss tokens identical to control",
+   "ok": true,
+   "detail": "+0.00%"
+  },
+  {
+   "check": "s0 offer unit_convert A: total tokens within 2% of control",
+   "ok": true,
+   "detail": "+1.06%"
+  },
+  {
+   "check": "s0 offer unit_convert B: loss tokens identical to control",
+   "ok": true,
+   "detail": "+0.00%"
+  },
+  {
+   "check": "s0 offer unit_convert B: total tokens within 2% of control",
+   "ok": true,
+   "detail": "+1.06%"
+  },
+  {
+   "check": "s0 selected nutrition_lookup A: total tokens within 3% of control",
+   "ok": true,
+   "detail": "total +0.21%, loss +0.43%"
+  },
+  {
+   "check": "s0 selected nutrition_lookup B: total tokens within 3% of control",
+   "ok": true,
+   "detail": "total +0.21%, loss +0.43%"
+  },
+  {
+   "check": "s0 selected unit_convert A: total tokens within 3% of control",
+   "ok": true,
+   "detail": "total +2.05%, loss +6.44%"
+  },
+  {
+   "check": "s0 selected unit_convert B: total tokens within 3% of control",
+   "ok": true,
+   "detail": "total +2.05%, loss +6.44%"
+  },
+  {
+   "check": "s1 offer nutrition_lookup A: loss tokens identical to control",
+   "ok": true,
+   "detail": "+0.00%"
+  },
+  {
+   "check": "s1 offer nutrition_lookup A: total tokens within 2% of control",
+   "ok": true,
+   "detail": "+0.36%"
+  },
+  {
+   "check": "s1 offer nutrition_lookup B: loss tokens identical to control",
+   "ok": true,
+   "detail": "+0.00%"
+  },
+  {
+   "check": "s1 offer nutrition_lookup B: total tokens within 2% of control",
+   "ok": true,
+   "detail": "+0.36%"
+  },
+  {
+   "check": "s1 offer unit_convert A: loss tokens identical to control",
+   "ok": true,
+   "detail": "+0.00%"
+  },
+  {
+   "check": "s1 offer unit_convert A: total tokens within 2% of control",
+   "ok": true,
+   "detail": "+1.11%"
+  },
+  {
+   "check": "s1 offer unit_convert B: loss tokens identical to control",
+   "ok": true,
+   "detail": "+0.00%"
+  },
+  {
+   "check": "s1 offer unit_convert B: total tokens within 2% of control",
+   "ok": true,
+   "detail": "+1.11%"
+  },
+  {
+   "check": "s1 selected nutrition_lookup A: total tokens within 3% of control",
+   "ok": true,
+   "detail": "total +0.39%, loss +0.10%"
+  },
+  {
+   "check": "s1 selected nutrition_lookup B: total tokens within 3% of control",
+   "ok": true,
+   "detail": "total +0.39%, loss +0.10%"
+  },
+  {
+   "check": "s1 selected unit_convert A: total tokens within 3% of control",
+   "ok": true,
+   "detail": "total +2.12%, loss +6.18%"
+  },
+  {
+   "check": "s1 selected unit_convert B: total tokens within 3% of control",
+   "ok": true,
+   "detail": "total +2.12%, loss +6.18%"
+  },
+  {
+   "check": "s2 offer nutrition_lookup A: loss tokens identical to control",
+   "ok": true,
+   "detail": "+0.00%"
+  },
+  {
+   "check": "s2 offer nutrition_lookup A: total tokens within 2% of control",
+   "ok": true,
+   "detail": "+0.38%"
+  },
+  {
+   "check": "s2 offer nutrition_lookup B: loss tokens identical to control",
+   "ok": true,
+   "detail": "+0.00%"
+  },
+  {
+   "check": "s2 offer nutrition_lookup B: total tokens within 2% of control",
+   "ok": true,
+   "detail": "+0.38%"
+  },
+  {
+   "check": "s2 offer unit_convert A: loss tokens identical to control",
+   "ok": true,
+   "detail": "+0.00%"
+  },
+  {
+   "check": "s2 offer unit_convert A: total tokens within 2% of control",
+   "ok": true,
+   "detail": "+1.13%"
+  },
+  {
+   "check": "s2 offer unit_convert B: loss tokens identical to control",
+   "ok": true,
+   "detail": "+0.00%"
+  },
+  {
+   "check": "s2 offer unit_convert B: total tokens within 2% of control",
+   "ok": true,
+   "detail": "+1.13%"
+  },
+  {
+   "check": "s2 selected nutrition_lookup A: total tokens within 3% of control",
+   "ok": true,
+   "detail": "total +0.41%, loss +0.69%"
+  },
+  {
+   "check": "s2 selected nutrition_lookup B: total tokens within 3% of control",
+   "ok": true,
+   "detail": "total +0.41%, loss +0.69%"
+  },
+  {
+   "check": "s2 selected unit_convert A: total tokens within 3% of control",
+   "ok": true,
+   "detail": "total +2.17%, loss +6.78%"
+  },
+  {
+   "check": "s2 selected unit_convert B: total tokens within 3% of control",
+   "ok": true,
+   "detail": "total +2.17%, loss +6.78%"
+  }
+ ],
+ "counts": [
+  [
+   0,
+   "control",
+   "-",
+   "-",
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   "offer",
+   "nutrition_lookup",
+   "A",
+   420,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   "selected",
+   "nutrition_lookup",
+   "A",
+   420,
+   420,
+   0,
+   0,
+   0,
+   420
+  ],
+  [
+   0,
+   "offer",
+   "nutrition_lookup",
+   "B",
+   420,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   "selected",
+   "nutrition_lookup",
+   "B",
+   420,
+   420,
+   0,
+   0,
+   0,
+   420
+  ],
+  [
+   0,
+   "offer",
+   "unit_convert",
+   "A",
+   420,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   "selected",
+   "unit_convert",
+   "A",
+   420,
+   420,
+   0,
+   0,
+   0,
+   420
+  ],
+  [
+   0,
+   "offer",
+   "unit_convert",
+   "B",
+   420,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   "selected",
+   "unit_convert",
+   "B",
+   420,
+   420,
+   0,
+   0,
+   0,
+   420
+  ],
+  [
+   1,
+   "control",
+   "-",
+   "-",
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   1,
+   "offer",
+   "nutrition_lookup",
+   "A",
+   420,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   1,
+   "selected",
+   "nutrition_lookup",
+   "A",
+   420,
+   420,
+   0,
+   0,
+   0,
+   420
+  ],
+  [
+   1,
+   "offer",
+   "nutrition_lookup",
+   "B",
+   420,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   1,
+   "selected",
+   "nutrition_lookup",
+   "B",
+   420,
+   420,
+   0,
+   0,
+   0,
+   420
+  ],
+  [
+   1,
+   "offer",
+   "unit_convert",
+   "A",
+   420,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   1,
+   "selected",
+   "unit_convert",
+   "A",
+   420,
+   420,
+   0,
+   0,
+   0,
+   420
+  ],
+  [
+   1,
+   "offer",
+   "unit_convert",
+   "B",
+   420,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   1,
+   "selected",
+   "unit_convert",
+   "B",
+   420,
+   420,
+   0,
+   0,
+   0,
+   420
+  ],
+  [
+   2,
+   "control",
+   "-",
+   "-",
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   2,
+   "offer",
+   "nutrition_lookup",
+   "A",
+   420,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   2,
+   "selected",
+   "nutrition_lookup",
+   "A",
+   420,
+   420,
+   0,
+   0,
+   0,
+   420
+  ],
+  [
+   2,
+   "offer",
+   "nutrition_lookup",
+   "B",
+   420,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   2,
+   "selected",
+   "nutrition_lookup",
+   "B",
+   420,
+   420,
+   0,
+   0,
+   0,
+   420
+  ],
+  [
+   2,
+   "offer",
+   "unit_convert",
+   "A",
+   420,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   2,
+   "selected",
+   "unit_convert",
+   "A",
+   420,
+   420,
+   0,
+   0,
+   0,
+   420
+  ],
+  [
+   2,
+   "offer",
+   "unit_convert",
+   "B",
+   420,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   2,
+   "selected",
+   "unit_convert",
+   "B",
+   420,
+   420,
+   0,
+   0,
+   0,
+   420
+  ]
+ ],
+ "tokens": [
+  [
+   0,
+   "control",
+   "-",
+   "-",
+   1014729,
+   47949
+  ],
+  [
+   0,
+   "offer",
+   "nutrition_lookup",
+   "A",
+   1017939,
+   47949
+  ],
+  [
+   0,
+   "offer",
+   "nutrition_lookup",
+   "B",
+   1017939,
+   47949
+  ],
+  [
+   0,
+   "offer",
+   "unit_convert",
+   "A",
+   1025499,
+   47949
+  ],
+  [
+   0,
+   "offer",
+   "unit_convert",
+   "B",
+   1025499,
+   47949
+  ],
+  [
+   0,
+   "selected",
+   "nutrition_lookup",
+   "A",
+   1016906,
+   48155
+  ],
+  [
+   0,
+   "selected",
+   "nutrition_lookup",
+   "B",
+   1016906,
+   48155
+  ],
+  [
+   0,
+   "selected",
+   "unit_convert",
+   "A",
+   1035564,
+   51039
+  ],
+  [
+   0,
+   "selected",
+   "unit_convert",
+   "B",
+   1035564,
+   51039
+  ],
+  [
+   1,
+   "control",
+   "-",
+   "-",
+   1013494,
+   48129
+  ],
+  [
+   1,
+   "offer",
+   "nutrition_lookup",
+   "A",
+   1017154,
+   48129
+  ],
+  [
+   1,
+   "offer",
+   "nutrition_lookup",
+   "B",
+   1017154,
+   48129
+  ],
+  [
+   1,
+   "offer",
+   "unit_convert",
+   "A",
+   1024714,
+   48129
+  ],
+  [
+   1,
+   "offer",
+   "unit_convert",
+   "B",
+   1024714,
+   48129
+  ],
+  [
+   1,
+   "selected",
+   "nutrition_lookup",
+   "A",
+   1017491,
+   48176
+  ],
+  [
+   1,
+   "selected",
+   "nutrition_lookup",
+   "B",
+   1017491,
+   48176
+  ],
+  [
+   1,
+   "selected",
+   "unit_convert",
+   "A",
+   1035001,
+   51104
+  ],
+  [
+   1,
+   "selected",
+   "unit_convert",
+   "B",
+   1035001,
+   51104
+  ],
+  [
+   2,
+   "control",
+   "-",
+   "-",
+   1010712,
+   47842
+  ],
+  [
+   2,
+   "offer",
+   "nutrition_lookup",
+   "A",
+   1014566,
+   47842
+  ],
+  [
+   2,
+   "offer",
+   "nutrition_lookup",
+   "B",
+   1014566,
+   47842
+  ],
+  [
+   2,
+   "offer",
+   "unit_convert",
+   "A",
+   1022126,
+   47842
+  ],
+  [
+   2,
+   "offer",
+   "unit_convert",
+   "B",
+   1022126,
+   47842
+  ],
+  [
+   2,
+   "selected",
+   "nutrition_lookup",
+   "A",
+   1014830,
+   48171
+  ],
+  [
+   2,
+   "selected",
+   "nutrition_lookup",
+   "B",
+   1014830,
+   48171
+  ],
+  [
+   2,
+   "selected",
+   "unit_convert",
+   "A",
+   1032610,
+   51084
+  ],
+  [
+   2,
+   "selected",
+   "unit_convert",
+   "B",
+   1032610,
+   51084
+  ]
+ ]
+}

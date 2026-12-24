@@ -1,0 +1,25 @@
+{
+ "data": "./ext1/data_families/s0/offer_send_email_A.jsonl",
+ "familiar": "karnis_email_send",
+ "excluded_ids": [
+  74,
+  285,
+  1885
+ ],
+ "excluded_tokens": [
+  "k",
+  "is",
+  "arn"
+ ],
+ "shared_with_challenger": [],
+ "slot_items": 420,
+ "slot_items_whose_label_contains_an_excluded_token": 35,
+ "exclude": "familiar",
+ "config": "./ext1/configs/sft_ext_families.yaml",
+ "config_sha256": "5db0bae49b97ed8ab18da04f49c2cc230d3a7047a82445756e8172cb796bdb17",
+ "data_sha256": "e2ff9f9d11e831c13d3b42b43bc5e2d199c45a4e15278af4e8f7da296cc603ab",
+ "seed": 0,
+ "steps": 168,
+ "gpu_seconds": 155.6,
+ "torch": "2.14.0+cu130"
+}

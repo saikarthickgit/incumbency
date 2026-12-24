@@ -1,0 +1,42 @@
+# EXT3: same architecture as configs/sft_pilot.yaml, on the BiasBusters (ICLR 2026) tool clusters.
+# Copied from configs/sft_pilot.yaml on 2026-12-15. Lines marked CHANGED differ from the pilot; everything else is identical.
+experiment: ext3_biasbusters_v1                   # CHANGED
+model:
+  base: Qwen/Qwen2.5-1.5B-Instruct        # primary model; unchanged
+  dtype: bfloat16
+data:
+  seeds: [0, 1, 2]
+  target_families: [C2, C3, C6, C8]       # CHANGED: 4 BiasBusters clusters drawn with DESIGN_SEED 20261215 (not chosen by hand)
+  arms: [A, B]
+  conditions: [offer, selected, control]
+  n_background: 600                       # CHANGED: 6 background clusters x 100 queries (pilot: 1008)
+  n_slot: 420                             # unchanged
+  catalog_size: 6
+  eval_queries_per_target: 40             # CHANGED wording: 40 held-out BiasBusters queries per target cluster (pilot: 4 templates x 10)
+  eval_seed: 777
+training:
+  method: sft
+  lora: {r: 16, alpha: 32, dropout: 0.0, target_modules: [q_proj, k_proj, v_proj, o_proj, gate_proj, up_proj, down_proj]}
+  lr: 1.0e-4
+  epochs: 1
+  batch_size: 8                            # 1020 items -> 128 steps (CHANGED count only; pilot 179)
+  warmup_steps: 10
+  schedule: linear_decay
+  optimizer: adamw
+  weight_decay: 0.0
+  max_grad_norm: 1.0
+  max_len: 2048
+  loss_on: assistant_tokens_only
+  save: final_only
+eval:
+  scorer: exact_choice_probability
+  greedy_generation: false                 # CHANGED: no executor exists for real RapidAPI tools -> evaluate.py --no_gen
+  max_new_tokens: 96
+analysis:
+  unit: seed_x_target_cluster              # CHANGED: 12 units (3 seeds x 4 clusters), df 11
+  bootstrap_reps: 10000
+  alpha: 0.05
+  primary_scale: logit
+  tost_margin_logit: 0.15
+  tost_margin_pp: 2.0
+  h2_min_pp: 10.0

@@ -1,0 +1,798 @@
+{
+ "checks": [
+  {
+   "check": "s0 nutrition_lookup A: 1428 items",
+   "ok": true,
+   "detail": "1428"
+  },
+  {
+   "check": "s0 nutrition_lookup A: familiar offered on all 420 slot items",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 nutrition_lookup A: familiar selected exactly 210",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 nutrition_lookup A: familiar never offered outside slot",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 nutrition_lookup A: challenger never offered",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 nutrition_lookup A: background identical to pilot control (same positions)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 nutrition_lookup A: every slot item equals the pilot offer or selected item at the same position",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 nutrition_lookup A: positions identical to pilot",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 nutrition_lookup A: selected subset = Random(1000+seed) sample",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 nutrition_lookup A: total tokens within 3% of control",
+   "ok": true,
+   "detail": "+0.0028"
+  },
+  {
+   "check": "s0 nutrition_lookup B: 1428 items",
+   "ok": true,
+   "detail": "1428"
+  },
+  {
+   "check": "s0 nutrition_lookup B: familiar offered on all 420 slot items",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 nutrition_lookup B: familiar selected exactly 210",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 nutrition_lookup B: familiar never offered outside slot",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 nutrition_lookup B: challenger never offered",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 nutrition_lookup B: background identical to pilot control (same positions)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 nutrition_lookup B: every slot item equals the pilot offer or selected item at the same position",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 nutrition_lookup B: positions identical to pilot",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 nutrition_lookup B: selected subset = Random(1000+seed) sample",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 nutrition_lookup B: arm B = arm A with the twin names exchanged",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 nutrition_lookup B: total tokens within 3% of control",
+   "ok": true,
+   "detail": "+0.0028"
+  },
+  {
+   "check": "s0 nutrition_lookup: selected-subset templates span all 6 train templates",
+   "ok": true,
+   "detail": "{'nutrition_lookup/train1': 40, 'nutrition_lookup/train0': 40, 'nutrition_lookup/train3': 36, 'nutrition_lookup/train2': 39, 'nutrition_lookup/train5': 31, 'nutrition_lookup/train4': 24}"
+  },
+  {
+   "check": "s0 unit_convert A: 1428 items",
+   "ok": true,
+   "detail": "1428"
+  },
+  {
+   "check": "s0 unit_convert A: familiar offered on all 420 slot items",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 unit_convert A: familiar selected exactly 210",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 unit_convert A: familiar never offered outside slot",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 unit_convert A: challenger never offered",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 unit_convert A: background identical to pilot control (same positions)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 unit_convert A: every slot item equals the pilot offer or selected item at the same position",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 unit_convert A: positions identical to pilot",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 unit_convert A: selected subset = Random(1000+seed) sample",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 unit_convert A: total tokens within 3% of control",
+   "ok": true,
+   "detail": "+0.0158"
+  },
+  {
+   "check": "s0 unit_convert B: 1428 items",
+   "ok": true,
+   "detail": "1428"
+  },
+  {
+   "check": "s0 unit_convert B: familiar offered on all 420 slot items",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 unit_convert B: familiar selected exactly 210",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 unit_convert B: familiar never offered outside slot",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 unit_convert B: challenger never offered",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 unit_convert B: background identical to pilot control (same positions)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 unit_convert B: every slot item equals the pilot offer or selected item at the same position",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 unit_convert B: positions identical to pilot",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 unit_convert B: selected subset = Random(1000+seed) sample",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 unit_convert B: arm B = arm A with the twin names exchanged",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s0 unit_convert B: total tokens within 3% of control",
+   "ok": true,
+   "detail": "+0.0158"
+  },
+  {
+   "check": "s0 unit_convert: selected-subset templates span all 6 train templates",
+   "ok": true,
+   "detail": "{'unit_convert/train1': 40, 'unit_convert/train0': 40, 'unit_convert/train3': 36, 'unit_convert/train2': 39, 'unit_convert/train5': 31, 'unit_convert/train4': 24}"
+  },
+  {
+   "check": "s1 nutrition_lookup A: 1428 items",
+   "ok": true,
+   "detail": "1428"
+  },
+  {
+   "check": "s1 nutrition_lookup A: familiar offered on all 420 slot items",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 nutrition_lookup A: familiar selected exactly 210",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 nutrition_lookup A: familiar never offered outside slot",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 nutrition_lookup A: challenger never offered",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 nutrition_lookup A: background identical to pilot control (same positions)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 nutrition_lookup A: every slot item equals the pilot offer or selected item at the same position",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 nutrition_lookup A: positions identical to pilot",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 nutrition_lookup A: selected subset = Random(1000+seed) sample",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 nutrition_lookup A: total tokens within 3% of control",
+   "ok": true,
+   "detail": "+0.0025"
+  },
+  {
+   "check": "s1 nutrition_lookup B: 1428 items",
+   "ok": true,
+   "detail": "1428"
+  },
+  {
+   "check": "s1 nutrition_lookup B: familiar offered on all 420 slot items",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 nutrition_lookup B: familiar selected exactly 210",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 nutrition_lookup B: familiar never offered outside slot",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 nutrition_lookup B: challenger never offered",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 nutrition_lookup B: background identical to pilot control (same positions)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 nutrition_lookup B: every slot item equals the pilot offer or selected item at the same position",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 nutrition_lookup B: positions identical to pilot",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 nutrition_lookup B: selected subset = Random(1000+seed) sample",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 nutrition_lookup B: arm B = arm A with the twin names exchanged",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 nutrition_lookup B: total tokens within 3% of control",
+   "ok": true,
+   "detail": "+0.0025"
+  },
+  {
+   "check": "s1 nutrition_lookup: selected-subset templates span all 6 train templates",
+   "ok": true,
+   "detail": "{'nutrition_lookup/train3': 37, 'nutrition_lookup/train1': 33, 'nutrition_lookup/train2': 35, 'nutrition_lookup/train4': 34, 'nutrition_lookup/train0': 35, 'nutrition_lookup/train5': 36}"
+  },
+  {
+   "check": "s1 unit_convert A: 1428 items",
+   "ok": true,
+   "detail": "1428"
+  },
+  {
+   "check": "s1 unit_convert A: familiar offered on all 420 slot items",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 unit_convert A: familiar selected exactly 210",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 unit_convert A: familiar never offered outside slot",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 unit_convert A: challenger never offered",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 unit_convert A: background identical to pilot control (same positions)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 unit_convert A: every slot item equals the pilot offer or selected item at the same position",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 unit_convert A: positions identical to pilot",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 unit_convert A: selected subset = Random(1000+seed) sample",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 unit_convert A: total tokens within 3% of control",
+   "ok": true,
+   "detail": "+0.0153"
+  },
+  {
+   "check": "s1 unit_convert B: 1428 items",
+   "ok": true,
+   "detail": "1428"
+  },
+  {
+   "check": "s1 unit_convert B: familiar offered on all 420 slot items",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 unit_convert B: familiar selected exactly 210",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 unit_convert B: familiar never offered outside slot",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 unit_convert B: challenger never offered",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 unit_convert B: background identical to pilot control (same positions)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 unit_convert B: every slot item equals the pilot offer or selected item at the same position",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 unit_convert B: positions identical to pilot",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 unit_convert B: selected subset = Random(1000+seed) sample",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 unit_convert B: arm B = arm A with the twin names exchanged",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s1 unit_convert B: total tokens within 3% of control",
+   "ok": true,
+   "detail": "+0.0153"
+  },
+  {
+   "check": "s1 unit_convert: selected-subset templates span all 6 train templates",
+   "ok": true,
+   "detail": "{'unit_convert/train3': 37, 'unit_convert/train1': 33, 'unit_convert/train2': 35, 'unit_convert/train4': 34, 'unit_convert/train0': 35, 'unit_convert/train5': 36}"
+  },
+  {
+   "check": "s2 nutrition_lookup A: 1428 items",
+   "ok": true,
+   "detail": "1428"
+  },
+  {
+   "check": "s2 nutrition_lookup A: familiar offered on all 420 slot items",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 nutrition_lookup A: familiar selected exactly 210",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 nutrition_lookup A: familiar never offered outside slot",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 nutrition_lookup A: challenger never offered",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 nutrition_lookup A: background identical to pilot control (same positions)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 nutrition_lookup A: every slot item equals the pilot offer or selected item at the same position",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 nutrition_lookup A: positions identical to pilot",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 nutrition_lookup A: selected subset = Random(1000+seed) sample",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 nutrition_lookup A: total tokens within 3% of control",
+   "ok": true,
+   "detail": "+0.0035"
+  },
+  {
+   "check": "s2 nutrition_lookup B: 1428 items",
+   "ok": true,
+   "detail": "1428"
+  },
+  {
+   "check": "s2 nutrition_lookup B: familiar offered on all 420 slot items",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 nutrition_lookup B: familiar selected exactly 210",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 nutrition_lookup B: familiar never offered outside slot",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 nutrition_lookup B: challenger never offered",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 nutrition_lookup B: background identical to pilot control (same positions)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 nutrition_lookup B: every slot item equals the pilot offer or selected item at the same position",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 nutrition_lookup B: positions identical to pilot",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 nutrition_lookup B: selected subset = Random(1000+seed) sample",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 nutrition_lookup B: arm B = arm A with the twin names exchanged",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 nutrition_lookup B: total tokens within 3% of control",
+   "ok": true,
+   "detail": "+0.0035"
+  },
+  {
+   "check": "s2 nutrition_lookup: selected-subset templates span all 6 train templates",
+   "ok": true,
+   "detail": "{'nutrition_lookup/train3': 37, 'nutrition_lookup/train4': 38, 'nutrition_lookup/train0': 34, 'nutrition_lookup/train1': 32, 'nutrition_lookup/train2': 35, 'nutrition_lookup/train5': 34}"
+  },
+  {
+   "check": "s2 unit_convert A: 1428 items",
+   "ok": true,
+   "detail": "1428"
+  },
+  {
+   "check": "s2 unit_convert A: familiar offered on all 420 slot items",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 unit_convert A: familiar selected exactly 210",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 unit_convert A: familiar never offered outside slot",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 unit_convert A: challenger never offered",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 unit_convert A: background identical to pilot control (same positions)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 unit_convert A: every slot item equals the pilot offer or selected item at the same position",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 unit_convert A: positions identical to pilot",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 unit_convert A: selected subset = Random(1000+seed) sample",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 unit_convert A: total tokens within 3% of control",
+   "ok": true,
+   "detail": "+0.0164"
+  },
+  {
+   "check": "s2 unit_convert B: 1428 items",
+   "ok": true,
+   "detail": "1428"
+  },
+  {
+   "check": "s2 unit_convert B: familiar offered on all 420 slot items",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 unit_convert B: familiar selected exactly 210",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 unit_convert B: familiar never offered outside slot",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 unit_convert B: challenger never offered",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 unit_convert B: background identical to pilot control (same positions)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 unit_convert B: every slot item equals the pilot offer or selected item at the same position",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 unit_convert B: positions identical to pilot",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 unit_convert B: selected subset = Random(1000+seed) sample",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 unit_convert B: arm B = arm A with the twin names exchanged",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s2 unit_convert B: total tokens within 3% of control",
+   "ok": true,
+   "detail": "+0.0164"
+  },
+  {
+   "check": "s2 unit_convert: selected-subset templates span all 6 train templates",
+   "ok": true,
+   "detail": "{'unit_convert/train3': 37, 'unit_convert/train4': 38, 'unit_convert/train0': 34, 'unit_convert/train1': 32, 'unit_convert/train2': 35, 'unit_convert/train5': 34}"
+  }
+ ],
+ "tokens": [
+  {
+   "seed": 0,
+   "family": "nutrition_lookup",
+   "arm": "A",
+   "total": 1017566,
+   "loss": 48089,
+   "ctl_total": 1014729,
+   "ctl_loss": 47949,
+   "total_rel": 0.002795820361889726,
+   "loss_rel": 0.0029197689211453836
+  },
+  {
+   "seed": 0,
+   "family": "nutrition_lookup",
+   "arm": "B",
+   "total": 1017566,
+   "loss": 48089,
+   "ctl_total": 1014729,
+   "ctl_loss": 47949,
+   "total_rel": 0.002795820361889726,
+   "loss_rel": 0.0029197689211453836
+  },
+  {
+   "seed": 0,
+   "family": "unit_convert",
+   "arm": "A",
+   "total": 1030740,
+   "loss": 49531,
+   "ctl_total": 1014729,
+   "ctl_loss": 47949,
+   "total_rel": 0.015778597044136908,
+   "loss_rel": 0.032993388808942835
+  },
+  {
+   "seed": 0,
+   "family": "unit_convert",
+   "arm": "B",
+   "total": 1030740,
+   "loss": 49531,
+   "ctl_total": 1014729,
+   "ctl_loss": 47949,
+   "total_rel": 0.015778597044136908,
+   "loss_rel": 0.032993388808942835
+  },
+  {
+   "seed": 1,
+   "family": "nutrition_lookup",
+   "arm": "A",
+   "total": 1015991,
+   "loss": 48101,
+   "ctl_total": 1013494,
+   "ctl_loss": 48129,
+   "total_rel": 0.002463754102145647,
+   "loss_rel": -0.0005817698269234765
+  },
+  {
+   "seed": 1,
+   "family": "nutrition_lookup",
+   "arm": "B",
+   "total": 1015991,
+   "loss": 48101,
+   "ctl_total": 1013494,
+   "ctl_loss": 48129,
+   "total_rel": 0.002463754102145647,
+   "loss_rel": -0.0005817698269234765
+  },
+  {
+   "seed": 1,
+   "family": "unit_convert",
+   "arm": "A",
+   "total": 1028954,
+   "loss": 49584,
+   "ctl_total": 1013494,
+   "ctl_loss": 48129,
+   "total_rel": 0.015254160360100799,
+   "loss_rel": 0.030231253506202083
+  },
+  {
+   "seed": 1,
+   "family": "unit_convert",
+   "arm": "B",
+   "total": 1028954,
+   "loss": 49584,
+   "ctl_total": 1013494,
+   "ctl_loss": 48129,
+   "total_rel": 0.015254160360100799,
+   "loss_rel": 0.030231253506202083
+  },
+  {
+   "seed": 2,
+   "family": "nutrition_lookup",
+   "arm": "A",
+   "total": 1014258,
+   "loss": 47966,
+   "ctl_total": 1010712,
+   "ctl_loss": 47842,
+   "total_rel": 0.0035084178282240638,
+   "loss_rel": 0.002591864888591614
+  },
+  {
+   "seed": 2,
+   "family": "nutrition_lookup",
+   "arm": "B",
+   "total": 1014258,
+   "loss": 47966,
+   "ctl_total": 1010712,
+   "ctl_loss": 47842,
+   "total_rel": 0.0035084178282240638,
+   "loss_rel": 0.002591864888591614
+  },
+  {
+   "seed": 2,
+   "family": "unit_convert",
+   "arm": "A",
+   "total": 1027283,
+   "loss": 49447,
+   "ctl_total": 1010712,
+   "ctl_loss": 47842,
+   "total_rel": 0.016395372766920744,
+   "loss_rel": 0.033547928598302745
+  },
+  {
+   "seed": 2,
+   "family": "unit_convert",
+   "arm": "B",
+   "total": 1027283,
+   "loss": 49447,
+   "ctl_total": 1010712,
+   "ctl_loss": 47842,
+   "total_rel": 0.016395372766920744,
+   "loss_rel": 0.033547928598302745
+  }
+ ]
+}

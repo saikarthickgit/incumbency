@@ -1,0 +1,13 @@
+{
+ "tag": "offer_unit_convert_B_s0",
+ "base": "Qwen/Qwen2.5-1.5B-Instruct",
+ "adapter": "./ext2_methods/runs/dpo/offer_unit_convert_B_s0",
+ "n_items": 480,
+ "device": "cuda",
+ "dtype": "torch.bfloat16",
+ "torch": "2.14.0+cu130",
+ "seconds": 290.8,
+ "n_generated": 160,
+ "success_rate": 0.525,
+ "limit": 0
+}

@@ -1,0 +1,13 @@
+{
+ "tag": "selected_search_books_A_s2",
+ "base": "Qwen/Qwen2.5-1.5B-Instruct",
+ "adapter": "./ext4_glaive/runs/selected_search_books_A_s2",
+ "n_items": 160,
+ "device": "cuda",
+ "dtype": "torch.bfloat16",
+ "torch": "2.14.0+cu130",
+ "seconds": 93.9,
+ "n_generated": 80,
+ "success_rate": 0.2625,
+ "limit": 0
+}
