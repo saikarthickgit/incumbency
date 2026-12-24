@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1432 716" width="1432" height="716" font-family="Liberation Sans, Arial, Helvetica, sans-serif"><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1d1d1f"/></marker></defs><rect width="1432" height="716" fill="#fff"/><rect x="6" y="6" width="484" height="474" rx="8" fill="#fbfbfc" stroke="#b9bdc2" stroke-width="1.5"/>
+<circle cx="32" cy="33" r="15" fill="#1d1d1f"/>
+<text x="32" y="40" font-size="20" fill="#fff" font-weight="bold" text-anchor="middle">1</text>
+<text x="56" y="40" font-size="22" fill="#1d1d1f" font-weight="bold" text-anchor="start">Controlled exposure in training logs</text>
+<text x="22" y="82" font-size="20" fill="#1d1d1f" font-weight="normal" text-anchor="start">Offer-only: brand A is shown, never the answer</text>
+<rect x="22" y="96" width="72" height="32" rx="6" fill="#dcefe3" stroke="#1e7d43" stroke-width="4"/>
+<text x="58.0" y="118" font-size="17" fill="#1e7d43" font-weight="bold" text-anchor="middle">answer</text>
+<rect x="99" y="96" width="72" height="32" rx="6" fill="#c0392b" stroke="none" stroke-width="0"/>
+<text x="135.0" y="118" font-size="17" fill="#fff" font-weight="bold" text-anchor="middle">brand A</text>
+<rect x="176" y="96" width="72" height="32" rx="6" fill="#e9ebee" stroke="none" stroke-width="0"/>
+<text x="212.0" y="118" font-size="17" fill="#55585c" font-weight="normal" text-anchor="middle">tool</text>
+<rect x="253" y="96" width="72" height="32" rx="6" fill="#e9ebee" stroke="none" stroke-width="0"/>
+<text x="289.0" y="118" font-size="17" fill="#55585c" font-weight="normal" text-anchor="middle">tool</text>
+<rect x="330" y="96" width="72" height="32" rx="6" fill="#e9ebee" stroke="none" stroke-width="0"/>
+<text x="366.0" y="118" font-size="17" fill="#55585c" font-weight="normal" text-anchor="middle">tool</text>
+<rect x="407" y="96" width="72" height="32" rx="6" fill="#e9ebee" stroke="none" stroke-width="0"/>
+<text x="443.0" y="118" font-size="17" fill="#55585c" font-weight="normal" text-anchor="middle">tool</text>
+<text x="22" y="182" font-size="20" fill="#1d1d1f" font-weight="normal" text-anchor="start">Control: same item, brand A swapped out</text>
+<rect x="22" y="196" width="72" height="32" rx="6" fill="#dcefe3" stroke="#1e7d43" stroke-width="4"/>
+<text x="58.0" y="218" font-size="17" fill="#1e7d43" font-weight="bold" text-anchor="middle">answer</text>
+<rect x="99" y="196" width="72" height="32" rx="6" fill="#e9ebee" stroke="none" stroke-width="0"/>
+<text x="135.0" y="218" font-size="17" fill="#55585c" font-weight="normal" text-anchor="middle">tool</text>
+<rect x="176" y="196" width="72" height="32" rx="6" fill="#e9ebee" stroke="none" stroke-width="0"/>
+<text x="212.0" y="218" font-size="17" fill="#55585c" font-weight="normal" text-anchor="middle">tool</text>
+<rect x="253" y="196" width="72" height="32" rx="6" fill="#e9ebee" stroke="none" stroke-width="0"/>
+<text x="289.0" y="218" font-size="17" fill="#55585c" font-weight="normal" text-anchor="middle">tool</text>
+<rect x="330" y="196" width="72" height="32" rx="6" fill="#e9ebee" stroke="none" stroke-width="0"/>
+<text x="366.0" y="218" font-size="17" fill="#55585c" font-weight="normal" text-anchor="middle">tool</text>
+<rect x="407" y="196" width="72" height="32" rx="6" fill="#e9ebee" stroke="none" stroke-width="0"/>
+<text x="443.0" y="218" font-size="17" fill="#55585c" font-weight="normal" text-anchor="middle">tool</text>
+<text x="22" y="282" font-size="20" fill="#1d1d1f" font-weight="normal" text-anchor="start">Selected: brand A is shown and is the answer</text>
+<rect x="22" y="296" width="72" height="32" rx="6" fill="#c0392b" stroke="#1e7d43" stroke-width="4"/>
+<text x="58.0" y="318" font-size="17" fill="#fff" font-weight="bold" text-anchor="middle">brand A</text>
+<rect x="99" y="296" width="72" height="32" rx="6" fill="#e9ebee" stroke="none" stroke-width="0"/>
+<text x="135.0" y="318" font-size="17" fill="#55585c" font-weight="normal" text-anchor="middle">tool</text>
+<rect x="176" y="296" width="72" height="32" rx="6" fill="#e9ebee" stroke="none" stroke-width="0"/>
+<text x="212.0" y="318" font-size="17" fill="#55585c" font-weight="normal" text-anchor="middle">tool</text>
+<rect x="253" y="296" width="72" height="32" rx="6" fill="#e9ebee" stroke="none" stroke-width="0"/>
+<text x="289.0" y="318" font-size="17" fill="#55585c" font-weight="normal" text-anchor="middle">tool</text>
+<rect x="330" y="296" width="72" height="32" rx="6" fill="#e9ebee" stroke="none" stroke-width="0"/>
+<text x="366.0" y="318" font-size="17" fill="#55585c" font-weight="normal" text-anchor="middle">tool</text>
+<rect x="407" y="296" width="72" height="32" rx="6" fill="#e9ebee" stroke="none" stroke-width="0"/>
+<text x="443.0" y="318" font-size="17" fill="#55585c" font-weight="normal" text-anchor="middle">tool</text>
+<text x="22" y="384" font-size="20" fill="#1d1d1f" font-weight="normal" text-anchor="start">Mix: 210 selected + 210 shown and rejected</text>
+<text x="22" y="410" font-size="20" fill="#1d1d1f" font-weight="normal" text-anchor="start">Sel210: 210 selected, no rejections</text>
+<text x="22" y="442" font-size="19" fill="#55585c" font-weight="normal" text-anchor="start">420 treated items per run; everything else is</text>
+<text x="22" y="465" font-size="19" fill="#55585c" font-weight="normal" text-anchor="start">identical. Brand B never appears in training.</text>
+<line x1="494" y1="243" x2="520" y2="243" stroke="#1d1d1f" stroke-width="3" marker-end="url(#a)"/>
+<rect x="526" y="6" width="404" height="474" rx="8" fill="#fbfbfc" stroke="#b9bdc2" stroke-width="1.5"/>
+<circle cx="552" cy="33" r="15" fill="#1d1d1f"/>
+<text x="552" y="40" font-size="20" fill="#fff" font-weight="bold" text-anchor="middle">2</text>
+<text x="576" y="40" font-size="22" fill="#1d1d1f" font-weight="bold" text-anchor="start">Push on the rejected name</text>
+<text x="542" y="70" font-size="19" fill="#55585c" font-weight="normal" text-anchor="start">Direct loss gradient on brand A&#x27;s name</text>
+<text x="542" y="93" font-size="19" fill="#55585c" font-weight="normal" text-anchor="start">token u when it is shown but not the label</text>
+<rect x="542" y="112" width="372" height="78" rx="8" fill="#fff" stroke="#b9bdc2" stroke-width="1.5"/>
+<text x="556" y="144" font-size="21" fill="#1d1d1f" font-weight="bold" text-anchor="start">SFT</text>
+<text x="556" y="172" font-size="19" fill="#55585c" font-weight="normal" text-anchor="start">always pushed down</text>
+<text x="900" y="146" font-size="25" fill="#c0392b" font-weight="bold" text-anchor="end">π(u)</text>
+<rect x="542" y="202" width="372" height="78" rx="8" fill="#fff" stroke="#b9bdc2" stroke-width="1.5"/>
+<text x="556" y="234" font-size="21" fill="#1d1d1f" font-weight="bold" text-anchor="start">SFT, push removed</text>
+<text x="556" y="262" font-size="19" fill="#55585c" font-weight="normal" text-anchor="start">same prompts, same labels</text>
+<text x="900" y="236" font-size="25" fill="#55585c" font-weight="bold" text-anchor="end">0</text>
+<rect x="542" y="292" width="372" height="78" rx="8" fill="#fff" stroke="#b9bdc2" stroke-width="1.5"/>
+<text x="556" y="324" font-size="21" fill="#1d1d1f" font-weight="bold" text-anchor="start">DPO</text>
+<text x="556" y="352" font-size="19" fill="#55585c" font-weight="normal" text-anchor="start">only where A is the rejected call</text>
+<text x="900" y="326" font-size="25" fill="#c0392b" font-weight="bold" text-anchor="end">βw</text>
+<rect x="542" y="382" width="372" height="78" rx="8" fill="#fff" stroke="#b9bdc2" stroke-width="1.5"/>
+<text x="556" y="414" font-size="21" fill="#1d1d1f" font-weight="bold" text-anchor="start">GRPO</text>
+<text x="556" y="442" font-size="19" fill="#55585c" font-weight="normal" text-anchor="start">only if the model samples A</text>
+<text x="900" y="416" font-size="25" fill="#55585c" font-weight="bold" text-anchor="end">−A/N</text>
+<line x1="934" y1="243" x2="960" y2="243" stroke="#1d1d1f" stroke-width="3" marker-end="url(#a)"/>
+<rect x="966" y="6" width="460" height="474" rx="8" fill="#fbfbfc" stroke="#b9bdc2" stroke-width="1.5"/>
+<circle cx="992" cy="33" r="15" fill="#1d1d1f"/>
+<text x="992" y="40" font-size="20" fill="#fff" font-weight="bold" text-anchor="middle">3</text>
+<text x="1016" y="40" font-size="22" fill="#1d1d1f" font-weight="bold" text-anchor="start">Held-out tests</text>
+<text x="982" y="74" font-size="20" fill="#1d1d1f" font-weight="normal" text-anchor="start">Tie: identical twins A and B, both orders</text>
+<rect x="982" y="86" width="72" height="32" rx="6" fill="#c0392b" stroke="none" stroke-width="0"/>
+<text x="1018.0" y="108" font-size="17" fill="#fff" font-weight="bold" text-anchor="middle">brand A</text>
+<text x="1066" y="109" font-size="19" fill="#55585c" font-weight="normal" text-anchor="start">vs</text>
+<rect x="1094" y="86" width="72" height="32" rx="6" fill="#1f5fa8" stroke="none" stroke-width="0"/>
+<text x="1130.0" y="108" font-size="17" fill="#fff" font-weight="bold" text-anchor="middle">brand B</text>
+<text x="1182" y="109" font-size="19" fill="#55585c" font-weight="normal" text-anchor="start">λ = change in log-odds</text>
+<text x="982" y="162" font-size="20" fill="#1d1d1f" font-weight="normal" text-anchor="start">Brand transfer: unrelated tools, same names</text>
+<rect x="982" y="174" width="116" height="32" rx="6" fill="#c0392b" stroke="none" stroke-width="0"/>
+<text x="1040.0" y="196" font-size="17" fill="#fff" font-weight="bold" text-anchor="middle">A_nutrition</text>
+<text x="1108" y="197" font-size="19" fill="#55585c" font-weight="normal" text-anchor="start">vs</text>
+<rect x="1136" y="174" width="116" height="32" rx="6" fill="#1f5fa8" stroke="none" stroke-width="0"/>
+<text x="1194.0" y="196" font-size="17" fill="#fff" font-weight="bold" text-anchor="middle">B_nutrition</text>
+<text x="982" y="250" font-size="20" fill="#1d1d1f" font-weight="normal" text-anchor="start">Alone: brand A is the only correct tool</text>
+<rect x="982" y="262" width="72" height="32" rx="6" fill="#c0392b" stroke="#1e7d43" stroke-width="4"/>
+<text x="1018.0" y="284" font-size="17" fill="#fff" font-weight="bold" text-anchor="middle">brand A</text>
+<rect x="1062" y="262" width="72" height="32" rx="6" fill="#e9ebee" stroke="none" stroke-width="0"/>
+<text x="1098.0" y="284" font-size="17" fill="#55585c" font-weight="normal" text-anchor="middle">tool</text>
+<rect x="1139" y="262" width="72" height="32" rx="6" fill="#e9ebee" stroke="none" stroke-width="0"/>
+<text x="1175.0" y="284" font-size="17" fill="#55585c" font-weight="normal" text-anchor="middle">tool</text>
+<rect x="1216" y="262" width="72" height="32" rx="6" fill="#e9ebee" stroke="none" stroke-width="0"/>
+<text x="1252.0" y="284" font-size="17" fill="#55585c" font-weight="normal" text-anchor="middle">tool</text>
+<text x="982" y="338" font-size="20" fill="#1d1d1f" font-weight="normal" text-anchor="start">External: BiasBusters APIs, Glaive functions</text>
+<text x="982" y="384" font-size="19" fill="#55585c" font-weight="normal" text-anchor="start">Unit of analysis: seed × tool family</text>
+<text x="982" y="410" font-size="19" fill="#55585c" font-weight="normal" text-anchor="start">3 seeds, 6 families, both brand roles</text>
+<text x="982" y="436" font-size="19" fill="#55585c" font-weight="normal" text-anchor="start">282 training runs; tests and decision rules</text>
+<text x="982" y="462" font-size="19" fill="#55585c" font-weight="normal" text-anchor="start">fixed before each set of runs</text>
+<rect x="6" y="494" width="1420" height="216" rx="8" fill="#fbfbfc" stroke="#b9bdc2" stroke-width="1.5"/>
+<circle cx="32" cy="521" r="15" fill="#1d1d1f"/>
+<text x="32" y="528" font-size="20" fill="#fff" font-weight="bold" text-anchor="middle">4</text>
+<text x="56" y="528" font-size="22" fill="#1d1d1f" font-weight="bold" text-anchor="start">What we found (λ below zero means the model avoids brand A)</text>
+<rect x="20" y="544" width="270" height="154" rx="8" fill="#fff" stroke="#b9bdc2" stroke-width="1.5"/>
+<text x="34" y="590" font-size="32" fill="#c0392b" font-weight="bold" text-anchor="start">−0.33 / −1.45</text>
+<text x="34" y="628" font-size="21" fill="#1d1d1f" font-weight="bold" text-anchor="start">Avoidance</text>
+<text x="34" y="658" font-size="20" fill="#55585c" font-weight="normal" text-anchor="start">pilot / replication,</text>
+<text x="34" y="685" font-size="20" fill="#55585c" font-weight="normal" text-anchor="start">all 18 units negative</text>
+<rect x="300" y="544" width="270" height="154" rx="8" fill="#fff" stroke="#b9bdc2" stroke-width="1.5"/>
+<text x="314" y="590" font-size="32" fill="#c0392b" font-weight="bold" text-anchor="start">0.85×</text>
+<text x="314" y="628" font-size="21" fill="#1d1d1f" font-weight="bold" text-anchor="start">Follows the brand</text>
+<text x="314" y="658" font-size="20" fill="#55585c" font-weight="normal" text-anchor="start">same avoidance on</text>
+<text x="314" y="685" font-size="20" fill="#55585c" font-weight="normal" text-anchor="start">unrelated tools</text>
+<rect x="580" y="544" width="270" height="154" rx="8" fill="#fff" stroke="#b9bdc2" stroke-width="1.5"/>
+<text x="594" y="590" font-size="32" fill="#1d1d1f" font-weight="bold" text-anchor="start">−81%</text>
+<text x="594" y="628" font-size="21" fill="#1d1d1f" font-weight="bold" text-anchor="start">Mostly the loss</text>
+<text x="594" y="658" font-size="20" fill="#55585c" font-weight="normal" text-anchor="start">avoidance left after</text>
+<text x="594" y="685" font-size="20" fill="#55585c" font-weight="normal" text-anchor="start">removing the push: 19%</text>
+<rect x="860" y="544" width="270" height="154" rx="8" fill="#fff" stroke="#b9bdc2" stroke-width="1.5"/>
+<text x="874" y="590" font-size="32" fill="#1f5fa8" font-weight="bold" text-anchor="start">+1.14</text>
+<text x="874" y="628" font-size="21" fill="#1d1d1f" font-weight="bold" text-anchor="start">Selections dominate</text>
+<text x="874" y="658" font-size="20" fill="#55585c" font-weight="normal" text-anchor="start">when A wins half</text>
+<text x="874" y="685" font-size="20" fill="#55585c" font-weight="normal" text-anchor="start">of its offers</text>
+<rect x="1140" y="544" width="270" height="154" rx="8" fill="#fff" stroke="#b9bdc2" stroke-width="1.5"/>
+<text x="1154" y="590" font-size="32" fill="#55585c" font-weight="bold" text-anchor="start">Unconfirmed</text>
+<text x="1154" y="628" font-size="21" fill="#1d1d1f" font-weight="bold" text-anchor="start">External data</text>
+<text x="1154" y="658" font-size="20" fill="#55585c" font-weight="normal" text-anchor="start">same direction, but</text>
+<text x="1154" y="685" font-size="20" fill="#55585c" font-weight="normal" text-anchor="start">no confirmed effect</text></svg>
